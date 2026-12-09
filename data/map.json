@@ -282,7 +282,7 @@
     },
     {
       "id": "mirilashvili",
-      "name": "mirilashvili",
+      "name": "Yitzchak Mirilashvili",
       "kind": "person",
       "camp": "R",
       "x": 0.2555,
@@ -338,7 +338,7 @@
       "id": "amrousi",
       "name": "amrousi",
       "kind": "person",
-      "camp": "N",
+      "camp": "NR",
       "x": 0.4839,
       "y": 0.6066,
       "ring": 2
@@ -347,7 +347,7 @@
       "id": "hsegal",
       "name": "hsegal",
       "kind": "person",
-      "camp": "N",
+      "camp": "NR",
       "x": 0.3716,
       "y": 0.5542,
       "ring": 2
@@ -574,19 +574,23 @@
       "id": "ngo_s",
       "name": "Yesha Council",
       "kind": "organization",
-      "camp": "N",
+      "camp": "NR",
       "x": 1.14,
       "y": 0.6584,
-      "ring": null
+      "ring": null,
+      "placement": "Near Right through its roots in Gush Emunim, the religious Zionist settlement movement.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yesha_Council"
     },
     {
       "id": "ngo_j",
       "name": "Jewish Underground",
       "kind": "historical group",
-      "camp": "N",
+      "camp": "NR",
       "x": 1.14,
       "y": 0.6077,
-      "ring": null
+      "ring": null,
+      "placement": "Historical group on the radical right, active from 1979 to 1984.",
+      "placementSource": "https://en.wikipedia.org/wiki/Jewish_Underground"
     },
     {
       "id": "Ch12",
@@ -790,19 +794,23 @@
       "id": "el_haprat",
       "name": "El Haprat",
       "kind": "ngo",
-      "camp": "N",
+      "camp": "NR",
       "x": 0.8,
       "y": 0.58,
-      "ring": 1
+      "ring": 1,
+      "placement": "Near Right through its leadership. Likud activists served on its board and Ran Baratz, a former Netanyahu adviser, ran the nonprofit.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%93%D7%94_(%D7%90%D7%AA%D7%A8_%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98)"
     },
     {
       "id": "histadrut",
       "name": "Histadrut",
       "kind": "trade union",
-      "camp": "N",
+      "camp": "NL",
       "x": 0.8,
       "y": 0.52,
-      "ring": 1
+      "ring": 1,
+      "placement": "Near Left for its historical leadership ties to Labor, which lost control of the federation in 1994.",
+      "placementSource": "https://en.wikipedia.org/wiki/Histadrut"
     },
     {
       "id": "Davar",
@@ -814,6 +822,26 @@
       "r": 0.016,
       "na": true,
       "metric": "n/a"
+    },
+    {
+      "id": "idi",
+      "name": "Israel Democracy Institute",
+      "kind": "organization",
+      "camp": "NC",
+      "ring": 1,
+      "x": 0.95,
+      "y": 0.55,
+      "placement": "Near Center through institute president Yohanan Plesner, a former Kadima MK. The institute is nonpartisan.",
+      "placementSource": "https://en.wikipedia.org/wiki/Israel_Democracy_Institute"
+    },
+    {
+      "id": "plesner",
+      "name": "Yohanan Plesner",
+      "kind": "person",
+      "camp": "NC",
+      "ring": 2,
+      "x": 0.95,
+      "y": 0.58
     }
   ],
   "links": [
@@ -1339,6 +1367,34 @@
       "type": "role",
       "word": "Worked at Yedioth Ahronoth from 1986 to 1999.",
       "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C"
+    },
+    {
+      "s": "plesner",
+      "t": "idi",
+      "type": "role",
+      "word": "President of the Israel Democracy Institute.",
+      "src": "https://en.wikipedia.org/wiki/Yohanan_Plesner"
+    },
+    {
+      "s": "plesner",
+      "t": "p_kad",
+      "type": "party",
+      "word": "Served as a Kadima MK from 2007 to 2013.",
+      "src": "https://en.wikipedia.org/wiki/Yohanan_Plesner"
+    },
+    {
+      "s": "plesner",
+      "t": "Maariv",
+      "type": "role",
+      "word": "Writes opinion articles for The Jerusalem Post.",
+      "src": "https://www.jpost.com/author/yohanan-plesner"
+    },
+    {
+      "s": "baratz",
+      "t": "el_haprat",
+      "type": "role",
+      "word": "Served as chief executive of El Haprat.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5"
     }
   ],
   "camps": [
@@ -1364,11 +1420,28 @@
       "title": "LEFT - Labor / Meretz / ZU"
     },
     {
-      "id": "N",
-      "cx": 0.85,
-      "cy": 0.565,
-      "r": 0.105,
-      "title": "POLITICAL NGOs & GROUPS"
+      "id": "NR",
+      "parent": "R",
+      "cx": 0.38,
+      "cy": 0.355,
+      "r": 0.095,
+      "title": "Right · NGOs & groups"
+    },
+    {
+      "id": "NC",
+      "parent": "C",
+      "cx": 0.95,
+      "cy": 0.55,
+      "r": 0.073,
+      "title": "Center · NGOs & groups"
+    },
+    {
+      "id": "NL",
+      "parent": "L",
+      "cx": 1.42,
+      "cy": 0.55,
+      "r": 0.068,
+      "title": "Left · NGOs & groups"
     }
   ]
 }
