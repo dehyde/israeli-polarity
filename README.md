@@ -2,7 +2,7 @@
 
 Open `index.html` or `interactive.html` for the interactive map. Both contain the same snapshot of `data/map.json` and the outlet logos. Each outlet’s detail panel links to its logo source. Drag a shaded camp to move its rings and members. Drag the white background to pan. Reset layout restores the initial positions.
 
-Political groups appear as roots. The source and wording on an outlet link distinguish a publishing relationship from a connection through a named person. Foreign actors appear alongside their documented political connections. The original input is preserved in `data/netdata.json`.
+Political groups appear as roots. Outlet links require a sourced direct role, ownership or funding, a publishing organization, or a formal party-paper relationship. Government actions, litigation alone, and unconfirmed funding claims are excluded. Political and group affiliations remain visible so readers can trace a path through a named person. Shared contributors influence outlet spacing only. Foreign actors appear alongside their documented political connections. The original input is preserved in `data/netdata.json`.
 
 ## Original CSV map
 

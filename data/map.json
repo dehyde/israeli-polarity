@@ -819,22 +819,8 @@
   "links": [
     {
       "s": "netanyahu",
-      "t": "Kan",
-      "type": "reg",
-      "word": "PM: tried to gut Kan '17",
-      "src": "[https://en.wikipedia.org/wiki/Benjamin_Netanyahu](https://en.wikipedia.org/wiki/Benjamin_Netanyahu)"
-    },
-    {
-      "s": "netanyahu",
       "t": "p_likud",
       "type": "party"
-    },
-    {
-      "s": "karhi",
-      "t": "Kan",
-      "type": "reg",
-      "word": "Minister: defund bills '23-26",
-      "src": "[https://en.wikipedia.org/wiki/Shlomo_Karhi](https://en.wikipedia.org/wiki/Shlomo_Karhi)"
     },
     {
       "s": "karhi",
@@ -843,22 +829,8 @@
     },
     {
       "s": "kara",
-      "t": "Ch14",
-      "type": "reg",
-      "word": "Minister: 'Channel 20 Law' 2018",
-      "src": "[https://en.wikipedia.org/wiki/Ayoob_Kara](https://en.wikipedia.org/wiki/Ayoob_Kara)"
-    },
-    {
-      "s": "kara",
       "t": "p_likud",
       "type": "party"
-    },
-    {
-      "s": "erdan",
-      "t": "Ch12",
-      "type": "reg",
-      "word": "Minister: Ch2 split law 2017",
-      "src": "[https://en.wikipedia.org/wiki/Gilad_Erdan](https://en.wikipedia.org/wiki/Gilad_Erdan)"
     },
     {
       "s": "erdan",
@@ -870,7 +842,7 @@
       "t": "IH",
       "type": "role",
       "word": "Editor-in-chief > Likud MK",
-      "src": "[https://en.wikipedia.org/wiki/Boaz_Bismuth](https://en.wikipedia.org/wiki/Boaz_Bismuth)"
+      "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth"
     },
     {
       "s": "bismuth",
@@ -882,14 +854,14 @@
       "t": "Ch14",
       "type": "role",
       "word": "Host > Likud MK '26",
-      "src": "[https://en.wikipedia.org/wiki/Yaakov_Bardugo](https://en.wikipedia.org/wiki/Yaakov_Bardugo)"
+      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
     },
     {
       "s": "bardugo",
       "t": "Galatz",
-      "type": "rep",
-      "word": "Slot via PM (affidavit, allegation)",
-      "src": "[https://en.wikipedia.org/wiki/Yaakov_Bardugo](https://en.wikipedia.org/wiki/Yaakov_Bardugo)"
+      "type": "role",
+      "word": "Hosted a current-affairs program and worked as a political commentator for Army Radio.",
+      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
     },
     {
       "s": "bardugo",
@@ -901,7 +873,7 @@
       "t": "IH",
       "type": "role",
       "word": "Columnist > Likud minister",
-      "src": "[https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan](https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan)"
+      "src": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
     },
     {
       "s": "distel",
@@ -913,62 +885,63 @@
       "t": "Yedioth",
       "type": "role",
       "word": "Senior editor > PM media chief",
-      "src": "[https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5](https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5)"
+      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
     },
     {
       "s": "hefetz",
       "t": "Maariv",
       "type": "role",
       "word": "Editor-in-chief '11-12",
-      "src": "[https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5](https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5)"
+      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
     },
     {
       "s": "hefetz",
       "t": "netanyahu",
-      "type": "party"
+      "type": "staff",
+      "word": "Served as Netanyahu’s media adviser.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
     },
     {
       "s": "heinrich",
       "t": "Ch14",
       "type": "role",
       "word": "Correspondent > PM spokesperson",
-      "src": "[https://en.wikipedia.org/wiki/Tal_Heinrich](https://en.wikipedia.org/wiki/Tal_Heinrich)"
+      "src": "https://en.wikipedia.org/wiki/Tal_Heinrich"
     },
     {
       "s": "heinrich",
       "t": "netanyahu",
-      "type": "party"
+      "type": "staff",
+      "word": "Served as a spokesperson for Netanyahu.",
+      "src": "https://en.wikipedia.org/wiki/Tal_Heinrich"
     },
     {
       "s": "baratz",
       "t": "Mida",
       "type": "role",
       "word": "Founder > PMO diplomacy head",
-      "src": "[https://en.wikipedia.org/wiki/Ran_Baratz](https://en.wikipedia.org/wiki/Ran_Baratz)"
+      "src": "https://en.wikipedia.org/wiki/Ran_Baratz"
     },
     {
       "s": "baratz",
       "t": "netanyahu",
-      "type": "party"
-    },
-    {
-      "s": "filber",
-      "t": "Walla",
-      "type": "court",
-      "word": "PM's Comms DG, state witness",
-      "src": "[https://en.wikipedia.org/wiki/Shlomo_Filber](https://en.wikipedia.org/wiki/Shlomo_Filber)"
+      "type": "staff",
+      "word": "Headed public diplomacy in the Prime Minister’s Office.",
+      "src": "https://en.wikipedia.org/wiki/Ran_Baratz"
     },
     {
       "s": "filber",
       "t": "netanyahu",
-      "type": "party"
+      "type": "staff",
+      "word": "Communications Ministry director-general under Netanyahu.",
+      "src": "https://en.wikipedia.org/wiki/Shlomo_Filber"
     },
     {
       "s": "magal",
       "t": "Ch14",
       "type": "role",
       "word": "Former MK > host",
-      "src": "[https://en.wikipedia.org/wiki/Yinon_Magal](https://en.wikipedia.org/wiki/Yinon_Magal)"
+      "src": "https://en.wikipedia.org/wiki/Yinon_Magal"
     },
     {
       "s": "magal",
@@ -979,8 +952,8 @@
       "s": "chetboun",
       "t": "Ch14",
       "type": "role",
-      "word": "Former MK > panelist",
-      "src": "[https://en.wikipedia.org/wiki/Yoni_Chetboun](https://en.wikipedia.org/wiki/Yoni_Chetboun)"
+      "word": "Panelist on Channel 14’s The Patriots.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F"
     },
     {
       "s": "chetboun",
@@ -992,7 +965,7 @@
       "t": "Galatz",
       "type": "role",
       "word": "Journalist > minister",
-      "src": "[https://en.wikipedia.org/wiki/Uri_Orbach](https://en.wikipedia.org/wiki/Uri_Orbach)"
+      "src": "https://en.wikipedia.org/wiki/Uri_Orbach"
     },
     {
       "s": "orbach",
@@ -1003,8 +976,8 @@
       "s": "glick",
       "t": "Maariv",
       "type": "role",
-      "word": "Columnist > Knesset candidate",
-      "src": "[https://en.wikipedia.org/wiki/Caroline_Glick](https://en.wikipedia.org/wiki/Caroline_Glick)"
+      "word": "Wrote for Maariv and The Jerusalem Post.",
+      "src": "https://en.wikipedia.org/wiki/Caroline_Glick"
     },
     {
       "s": "glick",
@@ -1014,9 +987,9 @@
     {
       "s": "riklin",
       "t": "Ch14",
-      "type": "rep",
-      "word": "Anchor, sought Knesset seat (rep.)",
-      "src": "[https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F](https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F)"
+      "type": "role",
+      "word": "Anchor at Channel 14.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F"
     },
     {
       "s": "riklin",
@@ -1027,8 +1000,8 @@
       "s": "sgal",
       "t": "Ch13",
       "type": "role",
-      "word": "Editor > Yisrael Beiteinu MK",
-      "src": "[https://en.wikipedia.org/wiki/Sharon_Gal](https://en.wikipedia.org/wiki/Sharon_Gal)"
+      "word": "Hosted Five with Sharon Gal on Channel 13.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C"
     },
     {
       "s": "sgal",
@@ -1040,19 +1013,12 @@
       "t": "Arutz",
       "type": "role",
       "word": "Founder > National Union MK",
-      "src": "[https://en.wikipedia.org/wiki/Ya](https://en.wikipedia.org/wiki/Ya)'akov_Katz_(politician_born_1951)"
+      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
     },
     {
       "s": "ketzaleh",
       "t": "p_nu",
       "type": "party"
-    },
-    {
-      "s": "eichler",
-      "t": "Yated",
-      "type": "role",
-      "word": "Editor > UTJ MK",
-      "src": "[https://en.wikipedia.org/wiki/Yisrael_Eichler](https://en.wikipedia.org/wiki/Yisrael_Eichler)"
     },
     {
       "s": "eichler",
@@ -1062,128 +1028,114 @@
     {
       "s": "p_shas",
       "t": "YomLeYom",
-      "type": "own",
-      "word": "Controlling owner of Channel 14 (verified Dec 9)",
-      "src": ""
+      "type": "organ",
+      "word": "Former party paper. Shas ended its formal affiliation in 2017.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D"
     },
     {
       "s": "p_agudat",
       "t": "Hamodia",
-      "type": "own",
-      "word": "Controlling owner of Channel 14 (verified Dec 9)",
-      "src": ""
+      "type": "organ",
+      "word": "Hamodia is the newspaper of Agudat Yisrael.",
+      "src": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2"
     },
     {
       "s": "p_degel",
       "t": "Yated",
-      "type": "own",
-      "word": "Controlling owner of Channel 14 (verified Dec 9)",
-      "src": ""
+      "type": "organ",
+      "word": "Yated Ne’eman is the newspaper of Degel HaTorah.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F"
     },
     {
       "s": "mozes",
       "t": "Yedioth",
-      "type": "court",
-      "word": "Owner, indicted Case 2000",
-      "src": "[https://en.wikipedia.org/wiki/Arnon_Mozes](https://en.wikipedia.org/wiki/Arnon_Mozes)"
+      "type": "own",
+      "word": "Owner of Yedioth Ahronoth.",
+      "src": "https://en.wikipedia.org/wiki/Arnon_Mozes"
     },
     {
       "s": "elovitch",
       "t": "Walla",
-      "type": "court",
-      "word": "Owners, indicted Case 4000",
-      "src": "[https://en.wikipedia.org/wiki/Shaul_Elovitch](https://en.wikipedia.org/wiki/Shaul_Elovitch)"
+      "type": "own",
+      "word": "Former owners of Walla.",
+      "src": "https://en.wikipedia.org/wiki/Shaul_Elovitch"
     },
     {
       "s": "yeshua",
       "t": "Walla",
-      "type": "court",
-      "word": "CEO, key testimony",
-      "src": "[https://en.wikipedia.org/wiki/Ilan_Yeshua](https://en.wikipedia.org/wiki/Ilan_Yeshua)"
+      "type": "role",
+      "word": "Former CEO of Walla.",
+      "src": "https://en.wikipedia.org/wiki/Ilan_Yeshua"
     },
     {
       "s": "azur",
       "t": "Walla",
       "type": "own",
-      "word": "Owner, Case 2000 witness",
-      "src": "[https://en.wikipedia.org/wiki/Walla](https://en.wikipedia.org/wiki/Walla)!"
+      "word": "Owner of Walla.",
+      "src": "https://en.wikipedia.org/wiki/Walla!"
     },
     {
       "s": "adelson",
       "t": "IH",
       "type": "own",
       "word": "Owners, funders (USD 190M losses)",
-      "src": "[https://en.wikipedia.org/wiki/Israel_Hayom](https://en.wikipedia.org/wiki/Israel_Hayom)"
-    },
-    {
-      "s": "adelson",
-      "t": "Mida",
-      "type": "own",
-      "word": "Reported funder",
-      "src": "[https://en.wikipedia.org/wiki/Sheldon_Adelson](https://en.wikipedia.org/wiki/Sheldon_Adelson)"
+      "src": "https://en.wikipedia.org/wiki/Israel_Hayom"
     },
     {
       "s": "regev",
       "t": "IH",
-      "type": "rep",
-      "word": "Editor, 5 daily calls w/ PM (rep.)",
-      "src": "[https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91](https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91)"
+      "type": "role",
+      "word": "Former editor of Israel Hayom.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91"
     },
     {
       "s": "amrousi",
       "t": "IH",
-      "type": "rep",
-      "word": "Columnist, settler figure (rep.)",
-      "src": "[https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%90%D7%9E%D7%A8%D7%95%D7%A1%D7%99](https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%90%D7%9E%D7%A8%D7%95%D7%A1%D7%99)"
+      "type": "role",
+      "word": "Wrote a weekend column for Israel Hayom.",
+      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99"
     },
     {
       "s": "hsegal",
       "t": "MakorRishon",
-      "type": "court",
-      "word": "Editor, convicted '85",
-      "src": "[https://en.wikipedia.org/wiki/Hagai_Segal](https://en.wikipedia.org/wiki/Hagai_Segal)"
+      "type": "role",
+      "word": "Former editor of Makor Rishon.",
+      "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
     },
     {
       "s": "hsegal",
       "t": "Arutz",
-      "type": "court",
-      "word": "Convicted '03 broadcasts",
-      "src": "[https://en.wikipedia.org/wiki/Hagai_Segal](https://en.wikipedia.org/wiki/Hagai_Segal)"
+      "type": "role",
+      "word": "Directed the news department at Arutz Sheva.",
+      "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
     },
     {
       "s": "esegal",
       "t": "Ch14",
-      "type": "rep",
-      "word": "Anchor, courted by Likud (rep.)",
-      "src": "[https://en.wikipedia.org/wiki/Erel_Segal](https://en.wikipedia.org/wiki/Erel_Segal)"
+      "type": "role",
+      "word": "Anchor at Channel 14.",
+      "src": "https://en.wikipedia.org/wiki/Erel_Segal"
     },
     {
       "s": "drahi",
       "t": "i24",
-      "type": "rep",
-      "word": "Owner, license tilt (Haaretz inv.)",
-      "src": "[https://en.wikipedia.org/wiki/Patrick_Drahi](https://en.wikipedia.org/wiki/Patrick_Drahi)"
+      "type": "own",
+      "word": "Owner of i24NEWS.",
+      "src": "https://en.wikipedia.org/wiki/Patrick_Drahi"
     },
     {
       "s": "asegal",
       "t": "Ch12",
-      "type": "own",
-      "word": "Commentator (family tie)",
-      "src": "[https://en.wikipedia.org/wiki/Amit_Segal](https://en.wikipedia.org/wiki/Amit_Segal)"
+      "type": "role",
+      "word": "Political commentator for Channel 12.",
+      "src": "https://en.wikipedia.org/wiki/Amit_Segal"
     },
     {
       "s": "ylapid",
       "t": "Yedioth",
       "type": "role",
       "word": "Columnist > founded Yesh Atid",
-      "src": "[https://en.wikipedia.org/wiki/Yair_Lapid](https://en.wikipedia.org/wiki/Yair_Lapid)"
-    },
-    {
-      "s": "ylapid",
-      "t": "Ch12",
-      "type": "role",
-      "word": "'Ulpan Shishi' host",
-      "src": "[https://en.wikipedia.org/wiki/Yair_Lapid](https://en.wikipedia.org/wiki/Yair_Lapid)"
+      "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
     },
     {
       "s": "ylapid",
@@ -1195,19 +1147,12 @@
       "t": "Yedioth",
       "type": "role",
       "word": "Journalist > Yesh Atid MK",
-      "src": "[https://en.wikipedia.org/wiki/Ofer_Shelah](https://en.wikipedia.org/wiki/Ofer_Shelah)"
+      "src": "https://en.wikipedia.org/wiki/Ofer_Shelah"
     },
     {
       "s": "shelah",
       "t": "p_ya",
       "type": "party"
-    },
-    {
-      "s": "bensasson",
-      "t": "Kan",
-      "type": "role",
-      "word": "Ex-Kadima MK > council member",
-      "src": "[https://en.wikipedia.org/wiki/Menahem_Ben-Sasson](https://en.wikipedia.org/wiki/Menahem_Ben-Sasson)"
     },
     {
       "s": "bensasson",
@@ -1219,7 +1164,7 @@
       "t": "Galatz",
       "type": "role",
       "word": "Commander > Kadima MK",
-      "src": "[https://en.wikipedia.org/wiki/Nachman_Shai](https://en.wikipedia.org/wiki/Nachman_Shai)"
+      "src": "https://en.wikipedia.org/wiki/Nachman_Shai"
     },
     {
       "s": "shai",
@@ -1228,22 +1173,8 @@
     },
     {
       "s": "haimovich",
-      "t": "Ch13",
-      "type": "role",
-      "word": "Anchor > Blue & White MK",
-      "src": "[https://en.wikipedia.org/wiki/Miki_Haimovich](https://en.wikipedia.org/wiki/Miki_Haimovich)"
-    },
-    {
-      "s": "haimovich",
       "t": "p_bw",
       "type": "party"
-    },
-    {
-      "s": "tlapid",
-      "t": "Kan",
-      "type": "role",
-      "word": "IBA DG > Shinui leader",
-      "src": "[https://en.wikipedia.org/wiki/Tommy_Lapid](https://en.wikipedia.org/wiki/Tommy_Lapid)"
     },
     {
       "s": "tlapid",
@@ -1253,23 +1184,16 @@
     {
       "s": "even",
       "t": "Kan",
-      "type": "own",
-      "word": "Anchor, married to Sa'ar",
-      "src": "[https://en.wikipedia.org/wiki/Kan_11](https://en.wikipedia.org/wiki/Kan_11)"
+      "type": "role",
+      "word": "Presented the evening news on Kan 11.",
+      "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8"
     },
     {
       "s": "yachimovich",
       "t": "Kan",
       "type": "role",
-      "word": "Journalist > Labor leader",
-      "src": "[https://en.wikipedia.org/wiki/Shelly_Yachimovich](https://en.wikipedia.org/wiki/Shelly_Yachimovich)"
-    },
-    {
-      "s": "yachimovich",
-      "t": "Ch12",
-      "type": "role",
-      "word": "Channel 2 commentator",
-      "src": "[https://en.wikipedia.org/wiki/Shelly_Yachimovich](https://en.wikipedia.org/wiki/Shelly_Yachimovich)"
+      "word": "Co-hosted a Kan Reshet Bet radio program from 2020 to 2022.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5"
     },
     {
       "s": "yachimovich",
@@ -1281,7 +1205,7 @@
       "t": "Haaretz",
       "type": "role",
       "word": "Columnist > Labor leader",
-      "src": "[https://en.wikipedia.org/wiki/Merav_Michaeli](https://en.wikipedia.org/wiki/Merav_Michaeli)"
+      "src": "https://en.wikipedia.org/wiki/Merav_Michaeli"
     },
     {
       "s": "michaeli",
@@ -1293,7 +1217,7 @@
       "t": "Haaretz",
       "type": "role",
       "word": "Journalist > Labor MK '09",
-      "src": "[https://en.wikipedia.org/wiki/Daniel_Ben-Simon](https://en.wikipedia.org/wiki/Daniel_Ben-Simon)"
+      "src": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon"
     },
     {
       "s": "bensimon",
@@ -1302,22 +1226,8 @@
     },
     {
       "s": "rosenthal",
-      "t": "Ch13",
-      "type": "role",
-      "word": "Journalist > Labor MK '13",
-      "src": "[https://en.wikipedia.org/wiki/Mickey_Rosenthal](https://en.wikipedia.org/wiki/Mickey_Rosenthal)"
-    },
-    {
-      "s": "rosenthal",
       "t": "p_labor",
       "type": "party"
-    },
-    {
-      "s": "bahloul",
-      "t": "Kan",
-      "type": "role",
-      "word": "Sportscaster > Labor MK '15",
-      "src": "[https://en.wikipedia.org/wiki/Zouheir_Bahloul](https://en.wikipedia.org/wiki/Zouheir_Bahloul)"
     },
     {
       "s": "bahloul",
@@ -1329,14 +1239,7 @@
       "t": "Haaretz",
       "type": "role",
       "word": "Correspondent > Meretz leader",
-      "src": "[https://en.wikipedia.org/wiki/Nitzan_Horowitz](https://en.wikipedia.org/wiki/Nitzan_Horowitz)"
-    },
-    {
-      "s": "horowitz",
-      "t": "Ch13",
-      "type": "role",
-      "word": "Channel 10 commentator",
-      "src": "[https://en.wikipedia.org/wiki/Nitzan_Horowitz](https://en.wikipedia.org/wiki/Nitzan_Horowitz)"
+      "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
     },
     {
       "s": "horowitz",
@@ -1348,7 +1251,7 @@
       "t": "Haaretz",
       "type": "role",
       "word": "Meretz leader > columnist",
-      "src": "[https://en.wikipedia.org/wiki/Yossi_Sarid](https://en.wikipedia.org/wiki/Yossi_Sarid)"
+      "src": "https://en.wikipedia.org/wiki/Yossi_Sarid"
     },
     {
       "s": "sarid",
@@ -1360,7 +1263,7 @@
       "t": "Ch9",
       "type": "role",
       "word": "Journalist > Zionist Union MK",
-      "src": "[https://en.wikipedia.org/wiki/Ksenia_Svetlova](https://en.wikipedia.org/wiki/Ksenia_Svetlova)"
+      "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova"
     },
     {
       "s": "svetlova",
@@ -1372,56 +1275,14 @@
       "t": "Ch13",
       "type": "own",
       "word": "Majority owner until 2025",
-      "src": "[https://en.wikipedia.org/wiki/Channel_13_(Israel)](https://en.wikipedia.org/wiki/Channel_13_(Israel))"
+      "src": "https://en.wikipedia.org/wiki/Channel_13_(Israel)"
     },
     {
       "s": "mirilashvili",
       "t": "Ch14",
       "type": "own",
       "word": "Controlling owner of Channel 14 (verified Dec 9)",
-      "src": "[https://en.wikipedia.org/wiki/Channel_14_(Israel)](https://en.wikipedia.org/wiki/Channel_14_(Israel))"
-    },
-    {
-      "s": "Ch12",
-      "t": "Kan",
-      "type": "affinity",
-      "word": "shared documented-tie person: yachimovich"
-    },
-    {
-      "s": "Ch12",
-      "t": "Yedioth",
-      "type": "affinity",
-      "word": "shared documented-tie person: ylapid"
-    },
-    {
-      "s": "Ch14",
-      "t": "Galatz",
-      "type": "affinity",
-      "word": "shared documented-tie person: bardugo"
-    },
-    {
-      "s": "Ch13",
-      "t": "Haaretz",
-      "type": "affinity",
-      "word": "shared documented-tie person: horowitz"
-    },
-    {
-      "s": "IH",
-      "t": "Mida",
-      "type": "affinity",
-      "word": "shared documented-tie person: adelson"
-    },
-    {
-      "s": "Yedioth",
-      "t": "Maariv",
-      "type": "affinity",
-      "word": "shared documented-tie person: hefetz"
-    },
-    {
-      "s": "MakorRishon",
-      "t": "Arutz",
-      "type": "affinity",
-      "word": "shared documented-tie person: hsegal"
+      "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)"
     },
     {
       "s": "ngo_s",
@@ -1431,24 +1292,10 @@
       "src": "https://he.wikipedia.org/wiki/אמילי_עמרוסי"
     },
     {
-      "s": "ngo_s",
-      "t": "IH",
-      "type": "via",
-      "word": "Via Emily Amrousi, a former council spokesperson and Israel Hayom weekend columnist.",
-      "src": "https://he.wikipedia.org/wiki/אמילי_עמרוסי"
-    },
-    {
       "s": "ngo_j",
       "t": "hsegal",
       "type": "group",
       "word": "Historical membership in the Jewish Underground.",
-      "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
-    },
-    {
-      "s": "ngo_j",
-      "t": "MakorRishon",
-      "type": "via",
-      "word": "Via Hagai Segal, a former group member who later edited Makor Rishon.",
       "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
     },
     {
@@ -1478,6 +1325,20 @@
       "type": "donation",
       "word": "Contributed $1 million to Trump’s 2017 inaugural committee.",
       "src": "https://en.wikipedia.org/wiki/Len_Blavatnik"
+    },
+    {
+      "s": "tlapid",
+      "t": "Maariv",
+      "type": "role",
+      "word": "Wrote for Maariv and served as an editor there.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93"
+    },
+    {
+      "s": "rosenthal",
+      "t": "Yedioth",
+      "type": "role",
+      "word": "Worked at Yedioth Ahronoth from 1986 to 1999.",
+      "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C"
     }
   ],
   "camps": [
