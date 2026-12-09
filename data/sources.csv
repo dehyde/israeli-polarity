@@ -1,0 +1,13 @@
+source_name,url,kind,used_for
+"TGI/Kantar 2025 via Israel National News (Jan 28, 2026)",https://www.israelnationalnews.com/news/421596,audience - print exposure,"IH, Yedioth, Haaretz, Maariv print %"
+"TGI/Kantar 2025 via ICE (Jan 28, 2026)",https://www.ice.co.il/media/news/article/1101457,audience - print + radio,"sectoral print %, Reshet Bet 936K/day"
+ICE 2025 annual TV ratings,https://www.ice.co.il/tv-rating/news/article/1097838,audience - TV,"Ch12 15.2%, Ch14 7.6%, Ch13 5.9%, i24 0.9%"
+bizportal ratings table (Nov 2025),https://www.bizportal.co.il/additives/48/rateing2311.html,audience - TV,Kan 11 top program 3.5%; cross-check Ch12/14/13
+ICE research - TGI Jul 2025 radio,https://www.ice.co.il/research/news/article/1076966,audience - radio,Galatz/Galgalatz flagship shows ~250-500K/day
+SimilarWeb top news sites Israel,https://www.similarweb.com/top-websites/israel/news-and-media/,audience - web ranks,"ynet #1, mako #2, walla #3, maariv #4, c14 #5"
+SimilarWeb walla.co.il,https://www.similarweb.com/website/walla.co.il/,audience - web visits,Walla 25.2M visits/mo (estimate)
+SimilarWeb inn.co.il,https://www.similarweb.com/website/inn.co.il/,audience - web visits,Arutz Sheva 5.7M visits/mo (estimate)
+"English Wikipedia (45 biography/outlet/party pages, verified via API Dec 9, 2026)",https://en.wikipedia.org/wiki/,ties documentation,"person-outlet-politics associations, ownership"
+"Hebrew Wikipedia (5 pages: Hefetz, Regev, Riklin, Amrousi, Yom LeYom)",https://he.wikipedia.org/wiki/,ties documentation,persons/papers without enwiki pages
+Case 2000 (enwiki),https://en.wikipedia.org/wiki/Case_2000,ties documentation,Mozes/Netanyahu indictment context
+Case 4000 (enwiki),https://en.wikipedia.org/wiki/Case_4000,ties documentation,Elovitch/Walla indictment context

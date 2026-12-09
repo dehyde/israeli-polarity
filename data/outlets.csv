@@ -1,0 +1,19 @@
+outlet_key,outlet_name,medium,camp_on_map,metric_medium,audience_value,metric_label,is_estimate,similarweb_news_rank,metric_source_url,outlet_wiki_url
+Ch14,Channel 14,TV,R,TV,7.6,"TV rating %, 2025 annual main news edition",no,5,https://www.ice.co.il/tv-rating/news/article/1097838,https://en.wikipedia.org/wiki/Channel_14_(Israel)
+IH,Israel Hayom,print,R,print,21.8,"daily print exposure %, TGI/Kantar 2025",no,,https://www.israelnationalnews.com/news/421596,https://en.wikipedia.org/wiki/Israel_Hayom
+Walla,Walla,web,R,web,25200000,"visits/month, SimilarWeb Nov 2026 (estimate)",yes,3,https://www.similarweb.com/website/walla.co.il/,https://en.wikipedia.org/wiki/Walla!
+Maariv,Maariv/JPost,print,R,print,2.7,"daily print exposure %, TGI/Kantar 2025",no,4,https://www.israelnationalnews.com/news/421596,https://en.wikipedia.org/wiki/Maariv_(newspaper)
+Arutz,Arutz Sheva,web+radio,R,web,5700000,"visits/month, SimilarWeb Nov 2026 (estimate)",yes,,https://www.similarweb.com/website/inn.co.il/,https://en.wikipedia.org/wiki/Arutz_Sheva
+Mida,Mida,web,R,web,,no audited public figure,n/a,,,https://en.wikipedia.org/wiki/Mida_(website)
+Yated,Yated Ne'eman,print,R,print,,no audited public figure,n/a,,,https://en.wikipedia.org/wiki/Yated_Ne%27eman
+YomLeYom,Yom LeYom,print,R,print,,no audited public figure,n/a,,,https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D
+Hamodia,Hamodia,print,R,print,,no audited public figure,n/a,,,https://en.wikipedia.org/wiki/Hamodia
+MakorRishon,Makor Rishon,print,R,print,4.1,"daily print exposure %, TGI/Kantar 2025 (sectoral)",no,,https://www.ice.co.il/media/news/article/1101457,https://en.wikipedia.org/wiki/Makor_Rishon
+i24,i24NEWS,TV,R,TV,0.9,"TV rating %, 2025 annual main news edition",no,,https://www.ice.co.il/tv-rating/news/article/1097838,https://en.wikipedia.org/wiki/I24NEWS
+Galatz,Galei Tzahal,radio,R,radio,500000,"listeners/day approx, TGI Jul 2025 (estimate)",yes,,https://www.ice.co.il/research/news/article/1076966,https://en.wikipedia.org/wiki/Galei_Tzahal
+Ch12,Channel 12,TV,R,TV,15.2,"TV rating %, 2025 annual main news edition",no,2,https://www.ice.co.il/tv-rating/news/article/1097838,https://en.wikipedia.org/wiki/Keshet_12
+Kan,Kan (public),public broadcast (radio+TV),C,radio,936000,"listeners/day, Reshet Bet (TGI); TV top program 3.5% (bizportal Nov 2025)",no,,https://www.ice.co.il/media/news/article/1101457,https://en.wikipedia.org/wiki/Kan_11
+Yedioth,Yedioth / Ynet,print,C,print,16.1,"daily print exposure %, TGI/Kantar 2025",no,1,https://www.israelnationalnews.com/news/421596,https://en.wikipedia.org/wiki/Yedioth_Ahronoth
+Ch13,Channel 13,TV,L,TV,5.9,"TV rating %, 2025 annual main news edition",no,,https://www.ice.co.il/tv-rating/news/article/1097838,https://en.wikipedia.org/wiki/Channel_13_(Israel)
+Haaretz,Haaretz,print,L,print,4.3,"daily print exposure %, TGI/Kantar 2025",no,,https://www.israelnationalnews.com/news/421596,https://en.wikipedia.org/wiki/Haaretz
+Ch9,Channel 9,TV,L,TV,,no audited public figure,n/a,,,https://en.wikipedia.org/wiki/Channel_9_(Israel)

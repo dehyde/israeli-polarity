@@ -1,0 +1,26 @@
+# Israeli media ties map
+
+A private static app built with HTML, SVG, CSS and JavaScript. The app loads its four CSVs on each visit and fetches no external resources to draw the map. Citation links open on selection.
+
+## Run locally
+
+From this directory run `python3 -m http.server 3000 --bind 127.0.0.1`, then visit `http://127.0.0.1:3000/`. To update the dataset, replace the four UTF-8 CSVs under `data/` and reload. **Open CSVs** also accepts the four originals with their prefixed and suffixed filenames and loads them in browser memory.
+
+## CSV columns
+
+| File | Columns |
+| --- | --- |
+| `people.csv` | `slug` is the stable actor key. `name` is the display name. `kind` identifies people and parties. `group` gives the affiliation recorded by the dataset. `camp` is R (Right), C (Centre), L (Left), F (Foreign) or N (Political NGOs). `role_summary` records the relevant role. `bio_url` cites the biography or actor background. Optional `ring` (1–4) and `short_name` override the generated ring and display label. |
+| `outlets.csv` | `outlet_key` is the stable outlet key. `outlet_name` and `medium` identify the outlet and its format. `camp_on_map` is retained in the CSV for reference. Outlets are placed by shared ties. `metric_medium` gives the medium for `audience_value`. `metric_label` gives the unit, period and context. Blank values appear hollow. `is_estimate` flags estimates. `similarweb_news_rank` supplies supplementary web rank. `metric_source_url` cites the measurement, and `outlet_wiki_url` cites outlet background. |
+| `ties.csv` | `tie_id` identifies the record. `person_slug` and `outlet_key` resolve the line endpoints. `person_name`, `person_group`, `camp` and `outlet_name` duplicate endpoint metadata for reference. `tie_type_code` is the short category code and `tie_type` is its descriptive label. `tie_wording` records the claim. `is_allegation` marks reported claims. `source_url` and `source_note` identify the citation and its scope. Future actor-to-actor ties can use `from_id` and `to_id`, with optional `from_type` and `to_type` set to `actor` or `outlet`. |
+| `sources.csv` | `source_name` labels the citation. `url` links to it. `kind` identifies its purpose and `used_for` describes its use. Optional `source_id` supports links from a row's `source_id` or `source_ids` field. |
+
+Stable endpoint keys should be unique across the two node tables. The application accepts common header aliases listed in `data.js`. It matches row citations to the source catalog by URL or ID. Direct URLs are shown even when they have no corresponding catalog entry.
+
+## How the map works
+
+- The CSV supplies camp assignments. Since this version of the people file lacks a ring column, the app estimates it from `kind` and `role_summary`: parties and documented political actions in the core, moves between media and politics in ring 2, owners and appointees in ring 3, and remaining actors in ring 4. An explicit `ring` takes priority. The compact NGO and Foreign circles use a single band.
+- Outlet layout uses a deterministic simulation. Repulsion spreads the outlets, springs draw outlets with shared actor IDs together, and a short-range force separates bubbles. Dotted lines show shared actor IDs.
+- Outlet area grows with the audience value relative to the largest value in its metric medium, with a minimum visible radius. The map draws five hollow bubbles from the current CSV. Estimates and web rank are labeled when supplied.
+- The line legend supports filtering. Select a node or line to open its citations and evidence. The source catalog lists the audience and tie references in the source CSV, including TGI/Kantar, ICE, bizportal, SimilarWeb and the Wikipedia pages used by the dataset.
+- This CSV snapshot contains 50 actors, 18 outlets and 57 ties. The Political NGOs circle is empty because there are no NGO actors in the people CSV. The tie CSV contains court, role, regulatory, ownership and reported entries. Party and NGO membership categories are supported when supplied.

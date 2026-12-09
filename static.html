@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Israeli media ties map</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="map.js"></script>
+</head>
+<body>
+<header>
+  <h1>Political camps as circles, outlets outside</h1>
+  <p>Political actors sit inside camp circles. Inner rings indicate closer ties to a political party.</p>
+  <p>Lines show relationships recorded in the dataset. Select a node or line to inspect its sources.</p>
+</header>
+<section class="legends" aria-label="Map legend">
+  <div>
+    <h2>Ring criteria</h2>
+    <ol>
+      <li>Core: parties, party papers and politicians with documented media moves</li>
+      <li>Crossovers between media and political roles</li>
+      <li>Owners, funders and appointees with documented ties</li>
+      <li>Journalists with family or reported ties</li>
+    </ol>
+  </div>
+  <div>
+    <h2>Tie types</h2>
+    <fieldset id="types" aria-label="Filter tie types"></fieldset>
+  </div>
+  <div>
+    <h2>How to read the map</h2>
+    <p>Outlet proximity reflects shared actors in the tie data. Dotted gray lines mark those shared actors.</p>
+    <p>Bubble size shows audience within each metric and medium. Hollow circles indicate unavailable figures.</p>
+    <p>Reported allegations retain their own line type.</p>
+  </div>
+</section>
+<div class="toolbar">
+  <span id="status" role="status">Loading CSVs…</span>
+  <button id="sources" type="button" hidden>Source catalog</button>
+  <button id="reset" type="button" hidden>Clear selection</button>
+  <label for="files">Open CSVs</label>
+  <input type="file" id="files" multiple accept=".csv,text/csv">
+</div>
+<div class="viewport">
+  <svg id="map" viewBox="0 0 1540 1035" aria-label="Political camps and media outlet ties"></svg>
+</div>
+<aside id="details" aria-label="Selection details" hidden>
+  <button type="button" id="close" aria-label="Close details">×</button>
+  <div id="content"></div>
+</aside>
+</body>
+</html>

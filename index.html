@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who is tied to whom in Israeli news</title>
+<style>
+:root { color-scheme: light; font: 15px/1.5 system-ui, sans-serif; color: #1c2c3e; background: #f5f7fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100%, 1450px); margin: auto; padding: clamp(12px, 3vw, 44px); }
+header { border-top: 4px solid #1f4e9c; padding-top: 14px; margin-bottom: 18px; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.03; letter-spacing: -.05em; }
+h2 { margin: 0; font-size: 1rem; }
+p { margin: 0; }
+.intro { margin-top: 10px; font-weight: 650; }
+.caption, .hint, footer { color: #4c6073; }
+.caption { font-size: .88rem; }
+.map-card { background: #fff; border: 1px solid #cdd8e4; border-radius: 12px; overflow: hidden; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px; border-bottom: 1px solid #d9e2ed; background: #f8fafc; }
+.controls { display: flex; flex: 0 0 auto; gap: 6px; }
+button, select { border: 1px solid #bac9da; border-radius: 6px; background: #fff; color: #203754; min-height: 36px; font: inherit; }
+button { min-width: 36px; padding: 4px 9px; cursor: pointer; font-weight: 650; }
+button:hover { background: #eaf1fb; }
+button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid #1f4e9c; outline-offset: 2px; }
+.zoom { font-size: 1.2rem; padding-block: 0; }
+select { width: min(100%, 14rem); flex: 0 1 14rem; min-width: 0; padding-inline: 8px; }
+.hint { flex: 1 1 200px; font-size: .82rem; }
+canvas { display: block; width: 100%; height: clamp(280px, 64vw, 850px); touch-action: none; cursor: grab; }
+canvas.dragging { cursor: grabbing; }
+canvas.pointing { cursor: pointer; }
+.outlet-note { background: #f8fafc; border-top: 1px solid #d9e2ed; padding: 10px 14px; font-size: .85rem; color: #40566d; }
+.legends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.legends section { min-width: 0; border: 1px solid #d5dfea; background: #fff; border-radius: 9px; padding: 12px 14px; }
+ul, ol { margin: 8px 0 0; padding-left: 22px; }
+#types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; gap: 7px 10px; }
+#types li { display: flex; align-items: center; gap: 8px; }
+.swatch { flex: 0 0 20px; border-top: 2px solid var(--ink); }
+.notes { margin: 14px 0 0; padding: 0 1px; }
+.notes p, footer { font-size: .85rem; }
+footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
+#tooltip { position: fixed; z-index: 2; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); width: min(370px, calc(100% - 24px)); max-height: min(58dvh, 460px); display: flex; flex-direction: column; background: #fff; border: 1px solid #a9bbd0; border-radius: 12px; box-shadow: 0 10px 36px #1835502e; }
+#tooltip[hidden] { display: none; }
+.tip-header { display: flex; justify-content: space-between; gap: 10px; align-items: start; padding: 10px 12px 8px; border-bottom: 1px solid #d9e2ed; }
+#name { overflow-wrap: anywhere; font-size: 1.15rem; }
+#meta, .link-meta { color: #4c6073; font-size: .82rem; }
+#ties { overflow: auto; overscroll-behavior: contain; margin: 0; list-style: none; padding: 0 12px; }
+#ties li { padding: 9px 0; border-bottom: 1px solid #e0e8ef; }
+#ties li:last-child { border-bottom: 0; }
+#ties a { color: #18487e; display: inline-flex; align-items: center; min-height: 36px; overflow-wrap: anywhere; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; background: var(--ink); }
+#close { font-size: 1.2rem; line-height: 1; }
+@media (max-width: 650px) {
+  .legends { grid-template-columns: 1fr; }
+  .toolbar { gap: 7px; }
+  .toolbar select { flex: 1 0 128px; width: auto; max-width: 100%; }
+  #types { font-size: .88rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Who is tied to whom in Israeli news</h1>
+    <p class="intro" id="intro"></p>
+    <p class="caption">Camps are grouped by documented ties only, NOT editorial slant.</p>
+  </header>
+  <section class="map-card" aria-label="Interactive ties map">
+    <div class="toolbar">
+      <div class="controls">
+        <button type="button" class="zoom" id="minus" aria-label="Zoom out">−</button>
+        <button type="button" class="zoom" id="plus" aria-label="Zoom in">+</button>
+        <button type="button" id="reset">Reset layout</button>
+      </div>
+      <select id="browse" aria-label="Choose an actor or outlet"><option value="">Find a node</option></select>
+      <p class="hint" id="hint">Select for sources · Drag nodes or background · Scroll or pinch to zoom</p>
+    </div>
+    <canvas id="map" aria-label="Network overview" aria-describedby="hint">Use the Find a node menu to explore ties.</canvas>
+    <p class="outlet-note"><strong>Outlet bubbles</strong> use native audience metrics, comparable within each medium only. Estimates are marked. N/a means no audited public figure.</p>
+  </section>
+  <div class="legends">
+    <section aria-labelledby="types-label">
+      <h2 id="types-label">Line types</h2>
+      <ul id="types"></ul>
+    </section>
+    <section aria-labelledby="ring-label">
+      <h2 id="ring-label">Ring criteria</h2>
+      <ol>
+        <li><strong>Core</strong> · Parties, party papers, politicians with documented media moves</li>
+        <li><strong>Crossovers</strong> · Moved between media and political roles</li>
+        <li><strong>Owners, funders and appointees</strong> with documented ties</li>
+        <li><strong>Journalists</strong> with family or report-level ties</li>
+      </ol>
+    </section>
+  </div>
+  <section class="notes" aria-labelledby="judgment">
+    <h2 id="judgment">Judgment calls</h2>
+    <p>Sitting politicians (Netanyahu, Karhi, Kara, Erdan) are in the core for documented media moves rather than employment. Party papers are treated as party organs. Indictments in Cases 2000/4000 are not convictions. No ties are inferred from coverage slant.</p>
+  </section>
+  <footer>Checked Dec 9, 2026. Sources: TGI/Kantar 2025, ICE 2025 annual TV ratings, bizportal, SimilarWeb, Wikipedia. Prepared by primary AI agents (not ChatGPT).</footer>
+</main>
+<aside id="tooltip" aria-labelledby="name" hidden>
+  <div class="tip-header">
+    <div><h2 id="name"></h2><p id="meta"></p></div>
+    <button type="button" id="close" aria-label="Close details">×</button>
+  </div>
+  <ul id="ties"></ul>
+</aside>
+<script type="text/plain" id="netdata">
+{"nodes": [{"id": "netanyahu", "name": "netanyahu", "kind": "person", "camp": "R", "x": 0.33, "y": 0.79, "ring": 1}, {"id": "karhi", "name": "karhi", "kind": "person", "camp": "R", "x": 0.3363, "y": 0.826, "ring": 1}, {"id": "kara", "name": "kara", "kind": "person", "camp": "R", "x": 0.2957, "y": 0.7775, "ring": 1}, {"id": "erdan", "name": "erdan", "kind": "person", "camp": "R", "x": 0.358, "y": 0.7665, "ring": 1}, {"id": "p_likud", "name": "p_likud", "kind": "party", "camp": "R", "x": 0.3617, "y": 0.8448, "ring": null}, {"id": "p_shas", "name": "p_shas", "kind": "party", "camp": "R", "x": 0.2752, "y": 0.8217, "ring": null}, {"id": "p_agudat", "name": "p_agudat", "kind": "party", "camp": "R", "x": 0.2893, "y": 0.7415, "ring": null}, {"id": "p_degel", "name": "p_degel", "kind": "party", "camp": "R", "x": 0.3663, "y": 0.7381, "ring": null}, {"id": "p_utj", "name": "p_utj", "kind": "party", "camp": "R", "x": 0.293, "y": 0.8694, "ring": null}, {"id": "p_yb", "name": "p_yb", "kind": "party", "camp": "R", "x": 0.2427, "y": 0.7976, "ring": null}, {"id": "p_nu", "name": "p_nu", "kind": "party", "camp": "R", "x": 0.3571, "y": 0.7066, "ring": null}, {"id": "p_by", "name": "p_by", "kind": "party", "camp": "R", "x": 0.4147, "y": 0.8127, "ring": null}, {"id": "bismuth", "name": "bismuth", "kind": "person", "camp": "R", "x": 0.216, "y": 0.8432, "ring": 2}, {"id": "distel", "name": "distel", "kind": "person", "camp": "R", "x": 0.301, "y": 0.9124, "ring": 2}, {"id": "chetboun", "name": "chetboun", "kind": "person", "camp": "R", "x": 0.408, "y": 0.8887, "ring": 2}, {"id": "glick", "name": "glick", "kind": "person", "camp": "R", "x": 0.4558, "y": 0.79, "ring": 2}, {"id": "sgal", "name": "sgal", "kind": "person", "camp": "R", "x": 0.408, "y": 0.6913, "ring": 2}, {"id": "eichler", "name": "eichler", "kind": "person", "camp": "R", "x": 0.301, "y": 0.6676, "ring": 2}, {"id": "heinrich", "name": "heinrich", "kind": "person", "camp": "R", "x": 0.216, "y": 0.7368, "ring": 2}, {"id": "bardugo", "name": "bardugo", "kind": "person", "camp": "R", "x": 0.2264, "y": 0.917, "ring": 2}, {"id": "magal", "name": "magal", "kind": "person", "camp": "R", "x": 0.3654, "y": 0.9501, "ring": 2}, {"id": "orbach", "name": "orbach", "kind": "person", "camp": "R", "x": 0.4775, "y": 0.8615, "ring": 2}, {"id": "riklin", "name": "riklin", "kind": "person", "camp": "R", "x": 0.4776, "y": 0.7186, "ring": 2}, {"id": "ketzaleh", "name": "ketzaleh", "kind": "person", "camp": "R", "x": 0.3656, "y": 0.63, "ring": 2}, {"id": "hefetz", "name": "hefetz", "kind": "person", "camp": "R", "x": 0.2265, "y": 0.6628, "ring": 2}, {"id": "baratz", "name": "baratz", "kind": "person", "camp": "R", "x": 0.1661, "y": 0.7923, "ring": 2}, {"id": "adelson", "name": "adelson", "kind": "person", "camp": "R", "x": 0.1355, "y": 0.8313, "ring": 3}, {"id": "mozes", "name": "mozes", "kind": "person", "camp": "R", "x": 0.2555, "y": 0.9744, "ring": 3}, {"id": "elovitch", "name": "elovitch", "kind": "person", "camp": "R", "x": 0.4412, "y": 0.9548, "ring": 3}, {"id": "azur", "name": "azur", "kind": "person", "camp": "R", "x": 0.5288, "y": 0.79, "ring": 3}, {"id": "drahi", "name": "drahi", "kind": "person", "camp": "R", "x": 0.4412, "y": 0.6252, "ring": 3}, {"id": "mirilashvili", "name": "mirilashvili", "kind": "person", "camp": "R", "x": 0.2555, "y": 0.6056, "ring": 3}, {"id": "filber", "name": "filber", "kind": "person", "camp": "R", "x": 0.1355, "y": 0.7487, "ring": 3}, {"id": "regev", "name": "regev", "kind": "person", "camp": "R", "x": 0.1227, "y": 0.9097, "ring": 4}, {"id": "esegal", "name": "esegal", "kind": "person", "camp": "R", "x": 0.0987, "y": 0.728, "ring": 4}, {"id": "asegal", "name": "asegal", "kind": "person", "camp": "R", "x": 0.1927, "y": 0.5939, "ring": 4}, {"id": "yeshua", "name": "yeshua", "kind": "person", "camp": "R", "x": 0.1859, "y": 0.9812, "ring": 4}, {"id": "amrousi", "name": "amrousi", "kind": "person", "camp": "R", "x": 0.4839, "y": 0.6066, "ring": 4}, {"id": "hsegal", "name": "hsegal", "kind": "person", "camp": "R", "x": 0.3716, "y": 0.5542, "ring": 4}, {"id": "p_ya", "name": "p_ya", "kind": "party", "camp": "C", "x": 0.95, "y": 0.8782, "ring": null}, {"id": "p_kad", "name": "p_kad", "kind": "party", "camp": "C", "x": 0.9118, "y": 0.84, "ring": null}, {"id": "p_bw", "name": "p_bw", "kind": "party", "camp": "C", "x": 0.9882, "y": 0.84, "ring": null}, {"id": "p_shin", "name": "p_shin", "kind": "party", "camp": "C", "x": 0.9643, "y": 0.8046, "ring": null}, {"id": "ylapid", "name": "ylapid", "kind": "person", "camp": "C", "x": 0.8816, "y": 0.8649, "ring": 2}, {"id": "shelah", "name": "shelah", "kind": "person", "camp": "C", "x": 0.9374, "y": 0.9117, "ring": 2}, {"id": "bensasson", "name": "bensasson", "kind": "person", "camp": "C", "x": 1.0175, "y": 0.8673, "ring": 2}, {"id": "shai", "name": "shai", "kind": "person", "camp": "C", "x": 1.013, "y": 0.8036, "ring": 2}, {"id": "haimovich", "name": "haimovich", "kind": "person", "camp": "C", "x": 0.9374, "y": 0.7683, "ring": 2}, {"id": "tlapid", "name": "tlapid", "kind": "person", "camp": "C", "x": 0.8797, "y": 0.8212, "ring": 2}, {"id": "even", "name": "even", "kind": "person", "camp": "C", "x": 0.8462, "y": 0.7916, "ring": 4}, {"id": "p_labor", "name": "p_labor", "kind": "party", "camp": "L", "x": 1.4165, "y": 0.8805, "ring": null}, {"id": "p_meretz", "name": "p_meretz", "kind": "party", "camp": "L", "x": 1.3848, "y": 0.8197, "ring": null}, {"id": "p_zu", "name": "p_zu", "kind": "party", "camp": "L", "x": 1.4552, "y": 0.8197, "ring": null}, {"id": "yachimovich", "name": "yachimovich", "kind": "person", "camp": "L", "x": 1.3437, "y": 0.8535, "ring": 2}, {"id": "michaeli", "name": "michaeli", "kind": "person", "camp": "L", "x": 1.3796, "y": 0.9061, "ring": 2}, {"id": "bensimon", "name": "bensimon", "kind": "person", "camp": "L", "x": 1.4428, "y": 0.914, "ring": 2}, {"id": "rosenthal", "name": "rosenthal", "kind": "person", "camp": "L", "x": 1.4906, "y": 0.8719, "ring": 2}, {"id": "bahloul", "name": "bahloul", "kind": "person", "camp": "L", "x": 1.4906, "y": 0.8081, "ring": 2}, {"id": "horowitz", "name": "horowitz", "kind": "person", "camp": "L", "x": 1.4428, "y": 0.766, "ring": 2}, {"id": "sarid", "name": "sarid", "kind": "person", "camp": "L", "x": 1.3796, "y": 0.7739, "ring": 2}, {"id": "svetlova", "name": "svetlova", "kind": "person", "camp": "L", "x": 1.3437, "y": 0.8265, "ring": 2}, {"id": "blavatnik", "name": "blavatnik", "kind": "person", "camp": "L", "x": 1.3992, "y": 0.9577, "ring": 3}, {"id": "f_trump", "name": "f_trump", "kind": "party", "camp": "F", "x": 0.741, "y": 0.615, "ring": null}, {"id": "f_ad", "name": "f_ad", "kind": "foreign", "camp": "F", "x": 0.6745, "y": 0.6535, "ring": null}, {"id": "f_bl", "name": "f_bl", "kind": "foreign", "camp": "F", "x": 0.6745, "y": 0.5765, "ring": null}, {"id": "ngo_s", "name": "ngo_s", "kind": "ngo", "camp": "N", "x": 1.14, "y": 0.6584, "ring": null}, {"id": "ngo_j", "name": "ngo_j", "kind": "ngo", "camp": "N", "x": 1.14, "y": 0.6077, "ring": null}, {"id": "Ch12", "name": "Ch12", "kind": "outlet", "camp": "R", "x": 0.4348, "y": 0.3742, "r": 0.0308, "metric": "TV 15.2% '25 \u00b7 web #2", "na": false}, {"id": "Ch14", "name": "Ch14", "kind": "outlet", "camp": "R", "x": 1.1537, "y": 0.1015, "r": 0.0265, "metric": "TV 7.6% '25 \u00b7 web #5", "na": false}, {"id": "Ch13", "name": "Ch13", "kind": "outlet", "camp": "L", "x": 1.303, "y": 0.3798, "r": 0.0252, "metric": "TV 5.9% '25", "na": false}, {"id": "i24", "name": "i24", "kind": "outlet", "camp": "R", "x": 0.0796, "y": 0.0946, "r": 0.0196, "metric": "TV 0.9% '25", "na": false}, {"id": "Kan", "name": "Kan", "kind": "outlet", "camp": "C", "x": 0.2672, "y": 0.3774, "r": 0.0276, "metric": "radio 936K/day TGI \u00b7 TV top 3.5%", "na": false}, {"id": "Ch9", "name": "Ch9", "kind": "outlet", "camp": "L", "x": 1.674, "y": 0.389, "r": 0.016, "metric": "n/a", "na": true}, {"id": "IH", "name": "IH", "kind": "outlet", "camp": "R", "x": 0.6539, "y": 0.1087, "r": 0.0337, "metric": "print 21.8% TGI '25", "na": false}, {"id": "Yedioth", "name": "Yedioth", "kind": "outlet", "camp": "C", "x": 0.5851, "y": 0.3738, "r": 0.0312, "metric": "print 16.1% TGI '25 \u00b7 web #1", "na": false}, {"id": "Haaretz", "name": "Haaretz", "kind": "outlet", "camp": "L", "x": 1.4541, "y": 0.3811, "r": 0.0239, "metric": "print 4.3% TGI '25", "na": false}, {"id": "Maariv", "name": "Maariv", "kind": "outlet", "camp": "R", "x": 0.8477, "y": 0.3828, "r": 0.0222, "metric": "print 2.7% TGI '25 \u00b7 web #4", "na": false}, {"id": "MakorRishon", "name": "MakorRishon", "kind": "outlet", "camp": "R", "x": 0.7558, "y": 0.3813, "r": 0.0237, "metric": "print 4.1% TGI '25", "na": false}, {"id": "Yated", "name": "Yated", "kind": "outlet", "camp": "R", "x": 0.7147, "y": 0.091, "r": 0.016, "metric": "n/a", "na": true}, {"id": "Hamodia", "name": "Hamodia", "kind": "outlet", "camp": "R", "x": 1.674, "y": 0.091, "r": 0.016, "metric": "n/a", "na": true}, {"id": "YomLeYom", "name": "YomLeYom", "kind": "outlet", "camp": "R", "x": 0.3553, "y": 0.091, "r": 0.016, "metric": "n/a", "na": true}, {"id": "Walla", "name": "Walla", "kind": "outlet", "camp": "R", "x": 0.1826, "y": 0.1045, "r": 0.0295, "metric": "web 25.2M/mo (SW est.)", "na": false}, {"id": "Arutz", "name": "Arutz", "kind": "outlet", "camp": "R", "x": 0.9524, "y": 0.3826, "r": 0.0224, "metric": "web 5.7M/mo (SW est.)", "na": false}, {"id": "Mida", "name": "Mida", "kind": "outlet", "camp": "R", "x": 0.8264, "y": 0.091, "r": 0.016, "metric": "n/a", "na": true}, {"id": "Galatz", "name": "Galatz", "kind": "outlet", "camp": "R", "x": 1.3005, "y": 0.0995, "r": 0.0245, "metric": "radio \~500K/day (TGI, est.)", "na": false}], "links": [{"s": "netanyahu", "t": "Kan", "type": "reg", "word": "PM: tried to gut Kan '17", "src": "[https://en.wikipedia.org/wiki/Benjamin_Netanyahu](https://en.wikipedia.org/wiki/Benjamin_Netanyahu)"}, {"s": "netanyahu", "t": "p_likud", "type": "party"}, {"s": "karhi", "t": "Kan", "type": "reg", "word": "Minister: defund bills '23-26", "src": "[https://en.wikipedia.org/wiki/Shlomo_Karhi](https://en.wikipedia.org/wiki/Shlomo_Karhi)"}, {"s": "karhi", "t": "p_likud", "type": "party"}, {"s": "kara", "t": "Ch14", "type": "reg", "word": "Minister: 'Channel 20 Law' 2018", "src": "[https://en.wikipedia.org/wiki/Ayoob_Kara](https://en.wikipedia.org/wiki/Ayoob_Kara)"}, {"s": "kara", "t": "p_likud", "type": "party"}, {"s": "erdan", "t": "Ch12", "type": "reg", "word": "Minister: Ch2 split law 2017", "src": "[https://en.wikipedia.org/wiki/Gilad_Erdan](https://en.wikipedia.org/wiki/Gilad_Erdan)"}, {"s": "erdan", "t": "p_likud", "type": "party"}, {"s": "bismuth", "t": "IH", "type": "role", "word": "Editor-in-chief > Likud MK", "src": "[https://en.wikipedia.org/wiki/Boaz_Bismuth](https://en.wikipedia.org/wiki/Boaz_Bismuth)"}, {"s": "bismuth", "t": "p_likud", "type": "party"}, {"s": "bardugo", "t": "Ch14", "type": "role", "word": "Host > Likud MK '26", "src": "[https://en.wikipedia.org/wiki/Yaakov_Bardugo](https://en.wikipedia.org/wiki/Yaakov_Bardugo)"}, {"s": "bardugo", "t": "Galatz", "type": "rep", "word": "Slot via PM (affidavit, allegation)", "src": "[https://en.wikipedia.org/wiki/Yaakov_Bardugo](https://en.wikipedia.org/wiki/Yaakov_Bardugo)"}, {"s": "bardugo", "t": "p_likud", "type": "party"}, {"s": "distel", "t": "IH", "type": "role", "word": "Columnist > Likud minister", "src": "[https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan](https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan)"}, {"s": "distel", "t": "p_likud", "type": "party"}, {"s": "hefetz", "t": "Yedioth", "type": "role", "word": "Senior editor > PM media chief", "src": "[https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8\_%D7%97%D7%A4%D7%A5](https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5)"}, {"s": "hefetz", "t": "Maariv", "type": "role", "word": "Editor-in-chief '11-12", "src": "[https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8\_%D7%97%D7%A4%D7%A5](https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5)"}, {"s": "hefetz", "t": "netanyahu", "type": "party"}, {"s": "heinrich", "t": "Ch14", "type": "role", "word": "Correspondent > PM spokesperson", "src": "[https://en.wikipedia.org/wiki/Tal_Heinrich](https://en.wikipedia.org/wiki/Tal_Heinrich)"}, {"s": "heinrich", "t": "netanyahu", "type": "party"}, {"s": "baratz", "t": "Mida", "type": "role", "word": "Founder > PMO diplomacy head", "src": "[https://en.wikipedia.org/wiki/Ran_Baratz](https://en.wikipedia.org/wiki/Ran_Baratz)"}, {"s": "baratz", "t": "netanyahu", "type": "party"}, {"s": "filber", "t": "Walla", "type": "court", "word": "PM's Comms DG, state witness", "src": "[https://en.wikipedia.org/wiki/Shlomo_Filber](https://en.wikipedia.org/wiki/Shlomo_Filber)"}, {"s": "filber", "t": "netanyahu", "type": "party"}, {"s": "magal", "t": "Ch14", "type": "role", "word": "Former MK > host", "src": "[https://en.wikipedia.org/wiki/Yinon_Magal](https://en.wikipedia.org/wiki/Yinon_Magal)"}, {"s": "magal", "t": "p_by", "type": "party"}, {"s": "chetboun", "t": "Ch14", "type": "role", "word": "Former MK > panelist", "src": "[https://en.wikipedia.org/wiki/Yoni_Chetboun](https://en.wikipedia.org/wiki/Yoni_Chetboun)"}, {"s": "chetboun", "t": "p_by", "type": "party"}, {"s": "orbach", "t": "Galatz", "type": "role", "word": "Journalist > minister", "src": "[https://en.wikipedia.org/wiki/Uri_Orbach](https://en.wikipedia.org/wiki/Uri_Orbach)"}, {"s": "orbach", "t": "p_by", "type": "party"}, {"s": "glick", "t": "Maariv", "type": "role", "word": "Columnist > Knesset candidate", "src": "[https://en.wikipedia.org/wiki/Caroline_Glick](https://en.wikipedia.org/wiki/Caroline_Glick)"}, {"s": "glick", "t": "p_by", "type": "party"}, {"s": "riklin", "t": "Ch14", "type": "rep", "word": "Anchor, sought Knesset seat (rep.)", "src": "[https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F\_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F](https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F)"}, {"s": "riklin", "t": "p_by", "type": "party"}, {"s": "sgal", "t": "Ch13", "type": "role", "word": "Editor > Yisrael Beiteinu MK", "src": "[https://en.wikipedia.org/wiki/Sharon_Gal](https://en.wikipedia.org/wiki/Sharon_Gal)"}, {"s": "sgal", "t": "p_yb", "type": "party"}, {"s": "ketzaleh", "t": "Arutz", "type": "role", "word": "Founder > National Union MK", "src": "[https://en.wikipedia.org/wiki/Ya](https://en.wikipedia.org/wiki/Ya)'akov_Katz\_(politician_born_1951)"}, {"s": "ketzaleh", "t": "p_nu", "type": "party"}, {"s": "eichler", "t": "Yated", "type": "role", "word": "Editor > UTJ MK", "src": "[https://en.wikipedia.org/wiki/Yisrael_Eichler](https://en.wikipedia.org/wiki/Yisrael_Eichler)"}, {"s": "eichler", "t": "p_utj", "type": "party"}, {"s": "p_shas", "t": "YomLeYom", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": ""}, {"s": "p_agudat", "t": "Hamodia", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": ""}, {"s": "p_degel", "t": "Yated", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": ""}, {"s": "mozes", "t": "Yedioth", "type": "court", "word": "Owner, indicted Case 2000", "src": "[https://en.wikipedia.org/wiki/Arnon_Mozes](https://en.wikipedia.org/wiki/Arnon_Mozes)"}, {"s": "elovitch", "t": "Walla", "type": "court", "word": "Owners, indicted Case 4000", "src": "[https://en.wikipedia.org/wiki/Shaul_Elovitch](https://en.wikipedia.org/wiki/Shaul_Elovitch)"}, {"s": "yeshua", "t": "Walla", "type": "court", "word": "CEO, key testimony", "src": "[https://en.wikipedia.org/wiki/Ilan_Yeshua](https://en.wikipedia.org/wiki/Ilan_Yeshua)"}, {"s": "azur", "t": "Walla", "type": "own", "word": "Owner, Case 2000 witness", "src": "[https://en.wikipedia.org/wiki/Walla](https://en.wikipedia.org/wiki/Walla)!"}, {"s": "adelson", "t": "IH", "type": "own", "word": "Owners, funders (USD 190M losses)", "src": "[https://en.wikipedia.org/wiki/Israel_Hayom](https://en.wikipedia.org/wiki/Israel_Hayom)"}, {"s": "adelson", "t": "Mida", "type": "own", "word": "Reported funder", "src": "[https://en.wikipedia.org/wiki/Sheldon_Adelson](https://en.wikipedia.org/wiki/Sheldon_Adelson)"}, {"s": "regev", "t": "IH", "type": "rep", "word": "Editor, 5 daily calls w/ PM (rep.)", "src": "[https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1\_%D7%A8%D7%92%D7%91](https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91)"}, {"s": "amrousi", "t": "IH", "type": "rep", "word": "Columnist, settler figure (rep.)", "src": "[https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99\_%D7%90%D7%9E%D7%A8%D7%95%D7%A1%D7%99](https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%90%D7%9E%D7%A8%D7%95%D7%A1%D7%99)"}, {"s": "hsegal", "t": "MakorRishon", "type": "court", "word": "Editor, convicted '85", "src": "[https://en.wikipedia.org/wiki/Hagai_Segal](https://en.wikipedia.org/wiki/Hagai_Segal)"}, {"s": "hsegal", "t": "Arutz", "type": "court", "word": "Convicted '03 broadcasts", "src": "[https://en.wikipedia.org/wiki/Hagai_Segal](https://en.wikipedia.org/wiki/Hagai_Segal)"}, {"s": "esegal", "t": "Ch14", "type": "rep", "word": "Anchor, courted by Likud (rep.)", "src": "[https://en.wikipedia.org/wiki/Erel_Segal](https://en.wikipedia.org/wiki/Erel_Segal)"}, {"s": "drahi", "t": "i24", "type": "rep", "word": "Owner, license tilt (Haaretz inv.)", "src": "[https://en.wikipedia.org/wiki/Patrick_Drahi](https://en.wikipedia.org/wiki/Patrick_Drahi)"}, {"s": "asegal", "t": "Ch12", "type": "own", "word": "Commentator (family tie)", "src": "[https://en.wikipedia.org/wiki/Amit_Segal](https://en.wikipedia.org/wiki/Amit_Segal)"}, {"s": "ylapid", "t": "Yedioth", "type": "role", "word": "Columnist > founded Yesh Atid", "src": "[https://en.wikipedia.org/wiki/Yair_Lapid](https://en.wikipedia.org/wiki/Yair_Lapid)"}, {"s": "ylapid", "t": "Ch12", "type": "role", "word": "'Ulpan Shishi' host", "src": "[https://en.wikipedia.org/wiki/Yair_Lapid](https://en.wikipedia.org/wiki/Yair_Lapid)"}, {"s": "ylapid", "t": "p_ya", "type": "party"}, {"s": "shelah", "t": "Yedioth", "type": "role", "word": "Journalist > Yesh Atid MK", "src": "[https://en.wikipedia.org/wiki/Ofer_Shelah](https://en.wikipedia.org/wiki/Ofer_Shelah)"}, {"s": "shelah", "t": "p_ya", "type": "party"}, {"s": "bensasson", "t": "Kan", "type": "role", "word": "Ex-Kadima MK > council member", "src": "[https://en.wikipedia.org/wiki/Menahem_Ben-Sasson](https://en.wikipedia.org/wiki/Menahem_Ben-Sasson)"}, {"s": "bensasson", "t": "p_kad", "type": "party"}, {"s": "shai", "t": "Galatz", "type": "role", "word": "Commander > Kadima MK", "src": "[https://en.wikipedia.org/wiki/Nachman_Shai](https://en.wikipedia.org/wiki/Nachman_Shai)"}, {"s": "shai", "t": "p_kad", "type": "party"}, {"s": "haimovich", "t": "Ch13", "type": "role", "word": "Anchor > Blue & White MK", "src": "[https://en.wikipedia.org/wiki/Miki_Haimovich](https://en.wikipedia.org/wiki/Miki_Haimovich)"}, {"s": "haimovich", "t": "p_bw", "type": "party"}, {"s": "tlapid", "t": "Kan", "type": "role", "word": "IBA DG > Shinui leader", "src": "[https://en.wikipedia.org/wiki/Tommy_Lapid](https://en.wikipedia.org/wiki/Tommy_Lapid)"}, {"s": "tlapid", "t": "p_shin", "type": "party"}, {"s": "even", "t": "Kan", "type": "own", "word": "Anchor, married to Sa'ar", "src": "[https://en.wikipedia.org/wiki/Kan_11](https://en.wikipedia.org/wiki/Kan_11)"}, {"s": "yachimovich", "t": "Kan", "type": "role", "word": "Journalist > Labor leader", "src": "[https://en.wikipedia.org/wiki/Shelly_Yachimovich](https://en.wikipedia.org/wiki/Shelly_Yachimovich)"}, {"s": "yachimovich", "t": "Ch12", "type": "role", "word": "Channel 2 commentator", "src": "[https://en.wikipedia.org/wiki/Shelly_Yachimovich](https://en.wikipedia.org/wiki/Shelly_Yachimovich)"}, {"s": "yachimovich", "t": "p_labor", "type": "party"}, {"s": "michaeli", "t": "Haaretz", "type": "role", "word": "Columnist > Labor leader", "src": "[https://en.wikipedia.org/wiki/Merav_Michaeli](https://en.wikipedia.org/wiki/Merav_Michaeli)"}, {"s": "michaeli", "t": "p_labor", "type": "party"}, {"s": "bensimon", "t": "Haaretz", "type": "role", "word": "Journalist > Labor MK '09", "src": "[https://en.wikipedia.org/wiki/Daniel_Ben-Simon](https://en.wikipedia.org/wiki/Daniel_Ben-Simon)"}, {"s": "bensimon", "t": "p_labor", "type": "party"}, {"s": "rosenthal", "t": "Ch13", "type": "role", "word": "Journalist > Labor MK '13", "src": "[https://en.wikipedia.org/wiki/Mickey_Rosenthal](https://en.wikipedia.org/wiki/Mickey_Rosenthal)"}, {"s": "rosenthal", "t": "p_labor", "type": "party"}, {"s": "bahloul", "t": "Kan", "type": "role", "word": "Sportscaster > Labor MK '15", "src": "[https://en.wikipedia.org/wiki/Zouheir_Bahloul](https://en.wikipedia.org/wiki/Zouheir_Bahloul)"}, {"s": "bahloul", "t": "p_labor", "type": "party"}, {"s": "horowitz", "t": "Haaretz", "type": "role", "word": "Correspondent > Meretz leader", "src": "[https://en.wikipedia.org/wiki/Nitzan_Horowitz](https://en.wikipedia.org/wiki/Nitzan_Horowitz)"}, {"s": "horowitz", "t": "Ch13", "type": "role", "word": "Channel 10 commentator", "src": "[https://en.wikipedia.org/wiki/Nitzan_Horowitz](https://en.wikipedia.org/wiki/Nitzan_Horowitz)"}, {"s": "horowitz", "t": "p_meretz", "type": "party"}, {"s": "sarid", "t": "Haaretz", "type": "role", "word": "Meretz leader > columnist", "src": "[https://en.wikipedia.org/wiki/Yossi_Sarid](https://en.wikipedia.org/wiki/Yossi_Sarid)"}, {"s": "sarid", "t": "p_meretz", "type": "party"}, {"s": "svetlova", "t": "Ch9", "type": "role", "word": "Journalist > Zionist Union MK", "src": "[https://en.wikipedia.org/wiki/Ksenia_Svetlova](https://en.wikipedia.org/wiki/Ksenia_Svetlova)"}, {"s": "svetlova", "t": "p_zu", "type": "party"}, {"s": "blavatnik", "t": "Ch13", "type": "own", "word": "Majority owner until 2025", "src": "[https://en.wikipedia.org/wiki/Channel_13\_(Israel)](https://en.wikipedia.org/wiki/Channel_13_\(Israel\))"}, {"s": "mirilashvili", "t": "Ch14", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": "[https://en.wikipedia.org/wiki/Channel_14\_(Israel)](https://en.wikipedia.org/wiki/Channel_14_\(Israel\))"}, {"s": "f_ad", "t": "f_trump", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": ""}, {"s": "f_bl", "t": "f_trump", "type": "own", "word": "Controlling owner of Channel 14 (verified Dec 9)", "src": ""}, {"s": "ngo_s", "t": "amrousi", "type": "ngo"}, {"s": "ngo_j", "t": "hsegal", "type": "ngo"}, {"s": "Ch12", "t": "Kan", "type": "affinity", "word": "shared documented-tie person: yachimovich"}, {"s": "Ch12", "t": "Yedioth", "type": "affinity", "word": "shared documented-tie person: ylapid"}, {"s": "Ch14", "t": "Galatz", "type": "affinity", "word": "shared documented-tie person: bardugo"}, {"s": "Ch13", "t": "Haaretz", "type": "affinity", "word": "shared documented-tie person: horowitz"}, {"s": "IH", "t": "Mida", "type": "affinity", "word": "shared documented-tie person: adelson"}, {"s": "Yedioth", "t": "Maariv", "type": "affinity", "word": "shared documented-tie person: hefetz"}, {"s": "MakorRishon", "t": "Arutz", "type": "affinity", "word": "shared documented-tie person: hsegal"}], "camps": [{"id": "R", "cx": 0.33, "cy": 0.79, "r": 0.28, "title": "RIGHT CAMP - Likud & allies (38 ties)"}, {"id": "C", "cx": 0.95, "cy": 0.84, "r": 0.155, "title": "CENTER - Yesh Atid / Kadima / B&W (8)", "caption": "core = parties only: no party papers or politician media moves documented"}, {"id": "L", "cx": 1.42, "cy": 0.84, "r": 0.165, "title": "LEFT - Labor / Meretz / ZU (10)", "caption": "core = parties only: no party papers or politician media moves documented"}, {"id": "F", "cx": 0.72, "cy": 0.615, "r": 0.07, "title": "FOREIGN (US)"}, {"id": "N", "cx": 1.14, "cy": 0.635, "r": 0.078, "title": "POLITICAL NGOs", "caption": "thin BY DESIGN - research targeted outlets, owners and politicians, not NGOs"}]}
+</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const raw = byId('netdata').textContent;
+// The supplied snapshot includes Markdown escapes that JSON does not accept.
+const {nodes, links, camps} = JSON.parse(raw.replace(/\\([~_()])/g, '$1'));
+const colors = {R:'#1f4e9c', C:'#17a589', L:'#c0392b', F:'#7f8c8d', N:'#6c3483'};
+const types = {
+  court:{label:'Court', color:'#a93226'},
+  role:{label:'Role', color:'#2e86c1'},
+  reg:{label:'Regulatory', color:'#8e44ad'},
+  own:{label:'Ownership / funding', color:'#e67e22'},
+  rep:{label:'Reported / allegation', color:'#95a5a6'},
+  party:{label:'Party membership', color:'#4a5653'},
+  ngo:{label:'NGO membership', color:'#6c3483', dash:[5,4]},
+  affinity:{label:'Outlet affinity', color:'#7f8c8d', dash:[1,4]}
+};
+const canvas = byId('map');
+const ctx = canvas.getContext('2d');
+const tooltip = byId('tooltip');
+const browse = byId('browse');
+const lookup = new Map(nodes.map(node => [node.id, node]));
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const pointers = new Map();
+const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+const isOutlet = node => node.kind === 'outlet';
+const view = {width:0, height:0, dpr:1, scale:1, fit:1, x:0, y:0};
+let selected = null, hover = null, gesture = null, opener = null;
+let resumeMotion = 0, lastTick = 0, framePending = false, visible = true;
+
+for (const node of nodes) {
+  Object.assign(node, {
+    homeX:node.x, homeY:node.y, vx:0, vy:0, pinned:false, ties:[],
+    radius:node.r ?? (node.kind === 'party' ? .0056 : .0044)
+  });
+}
+for (const link of links) {
+  link.a = lookup.get(link.s);
+  link.b = lookup.get(link.t);
+  link.a.ties.push(link);
+  link.b.ties.push(link);
+  link.rest = Math.hypot(link.a.x-link.b.x, link.a.y-link.b.y);
+}
+const affinity = links.filter(link => link.type === 'affinity');
+const mediaTies = links.filter(link => isOutlet(link.a) !== isOutlet(link.b));
+byId('intro').textContent = mediaTies.length + ' documented ties, ' + nodes.length + ' actors & outlets';
+
+function append(parent, tag, text) {
+  const element = document.createElement(tag);
+  if (text) element.textContent = text;
+  parent.append(element);
+  return element;
+}
+for (const type of Object.values(types)) {
+  const item = append(byId('types'), 'li');
+  const swatch = append(item, 'span');
+  swatch.className = 'swatch';
+  swatch.style.setProperty('--ink', type.color);
+  if (type.dash) swatch.style.borderTopStyle = type.dash[0] === 1 ? 'dotted' : 'dashed';
+  if (type === types.party) swatch.style.opacity = '.66';
+  append(item, 'span', type.label);
+}
+for (const node of [...nodes].sort((a,b) => a.name.localeCompare(b.name))) {
+  append(browse, 'option', node.name).value = node.id;
+}
+
+function resetCamera() {
+  view.scale = view.fit;
+  view.x = (view.width - 1.75 * view.scale) / 2;
+  view.y = (view.height + 1.19 * view.scale) / 2;
+}
+function resize() {
+  const {width,height} = canvas.getBoundingClientRect();
+  const worldAtCenter = view.width ? world({x:view.width/2,y:view.height/2}) : null;
+  const factor = view.scale / view.fit;
+  Object.assign(view, {width, height, dpr:Math.min(devicePixelRatio || 1, 3),
+    fit:Math.min((width - 18)/1.75, (height - 16)/1.19)});
+  canvas.width = Math.round(width * view.dpr);
+  canvas.height = Math.round(height * view.dpr);
+  resetCamera();
+  if (worldAtCenter && Math.abs(factor - 1) > .001) {
+    view.scale = factor * view.fit;
+    view.x = width/2-worldAtCenter.x*view.scale;
+    view.y = height/2+worldAtCenter.y*view.scale;
+  }
+  draw();
+}
+const screen = (x,y) => ({x:view.x+x*view.scale, y:view.y-y*view.scale});
+const world = ({x,y}) => ({x:(x-view.x)/view.scale, y:(view.y-y)/view.scale});
+function circle(x,y,r,fill,stroke,width=1) {
+  ctx.beginPath();
+  ctx.arc(x,y,r,0,Math.PI*2);
+  if (fill) { ctx.fillStyle=fill; ctx.fill(); }
+  if (stroke) { ctx.strokeStyle=stroke; ctx.lineWidth=width; ctx.stroke(); }
+}
+function text(label,x,y,size,ink,weight=600,halo=false) {
+  ctx.font = weight + ' ' + size + 'px system-ui, sans-serif';
+  if (halo) {
+    ctx.strokeStyle = '#ffffffed';
+    ctx.lineWidth = 2.4;
+    ctx.lineJoin = 'round';
+    ctx.strokeText(label,x,y);
+  }
+  ctx.fillStyle = ink;
+  ctx.fillText(label,x,y);
+}
+function draw() {
+  ctx.setTransform(view.dpr,0,0,view.dpr,0,0);
+  ctx.clearRect(0,0,view.width,view.height);
+  ctx.textAlign = 'center';
+  const scale = view.scale;
+  const compact = scale < 340;
+  const band = screen(.01,.465);
+  const bandWidth = 1.73*scale, bandHeight = .455*scale;
+  ctx.beginPath();
+  ctx.roundRect(band.x,band.y,bandWidth,bandHeight,Math.min(7,bandHeight/2));
+  ctx.fillStyle='#eef3f8'; ctx.fill();
+  ctx.strokeStyle='#c7d4e3'; ctx.lineWidth=1; ctx.stroke();
+  ctx.textAlign='left';
+  text('MEDIA OUTLETS',band.x+8,band.y+clamp(scale*.024,13,19),compact?8:11,'#435a75',750,true);
+  ctx.textAlign='center';
+  for (const camp of camps) {
+    const {x,y} = screen(camp.cx,camp.cy);
+    const ink = colors[camp.id], r = camp.r*scale;
+    circle(x,y,r,ink+'16',ink,compact?1.2:2.2);
+    if ('RCL'.includes(camp.id)) {
+      for (const multiplier of [2.65,2.25,1.32]) circle(x,y,r*multiplier/3.45,ink+'17');
+    }
+    const [title, subtitle] = camp.title.split(' - ');
+    const size = compact ? (camp.id === 'N' ? 7 : 9) : clamp(scale*.020,12,21);
+    text(title,x,y-r-(subtitle ? size*.75+8 : 6),size,ink,800,true);
+    if (subtitle && scale >= 190) text(subtitle,x,y-r-6,compact?6.6:clamp(scale*.012,9,13),ink,650,true);
+    if (camp.caption && scale >= 590) {
+      const offset = camp.id === 'N' ? y+r+13 : y-r-size*1.9-5;
+      text(camp.caption,x,offset,clamp(scale*.0105,9,12),'#4e6073',500,true);
+    }
+  }
+  const active = selected || hover;
+  const connected = active ? new Set(active.ties.flatMap(({a,b}) => [a,b]).concat(active)) : null;
+  for (const link of links) {
+    const {a,b,type} = link;
+    const start = screen(a.x,a.y), end = screen(b.x,b.y);
+    const style = types[type];
+    const incident = active && (a === active || b === active);
+    const distanceY = end.y-start.y, distanceX = end.x-start.x;
+    ctx.beginPath();
+    ctx.moveTo(start.x,start.y);
+    const curve = type === 'affinity' || type === 'party' ? 0 : .17;
+    ctx.quadraticCurveTo((start.x+end.x)/2-distanceY*curve,(start.y+end.y)/2+distanceX*curve,end.x,end.y);
+    ctx.strokeStyle=style.color;
+    ctx.lineWidth=incident?1.8:type==='party'?.65:1;
+    ctx.globalAlpha=active?(incident?.95:.11):type==='party'?.25:compact?.44:.55;
+    ctx.setLineDash(style.dash || []);
+    ctx.lineCap='round';
+    ctx.stroke();
+  }
+  ctx.globalAlpha=1;
+  ctx.setLineDash([]);
+  const labels = [];
+  for (const node of nodes) {
+    const {x,y} = screen(node.x,node.y);
+    const outlet = isOutlet(node);
+    const r = node.radius * scale;
+    const ink = node.na ? '#7f8c8d' : outlet ? '#537eb1' : colors[node.camp];
+    ctx.globalAlpha=connected && !connected.has(node) ? .48 : 1;
+    circle(x,y,r,outlet?(node.na?'#f2f5f6':'#9ebcda'):ink,outlet?ink:'#fff',outlet?(compact?1:1.7):.65);
+    if (node === active) circle(x,y,r+3,null,'#1c2c3e',1.7);
+    if (node === active || outlet || scale >= 310) labels.push({node,x,y,r});
+  }
+  const boxes = [];
+  const overlaps = (a,b) => a.left<b.right && a.right>b.left && a.top<b.bottom && a.bottom>b.top;
+  labels.sort((a,b) => Number(b.node === active)-Number(a.node === active)
+    || Number(isOutlet(b.node))-Number(isOutlet(a.node)));
+  for (const {node,x,y,r} of labels) {
+    const outlet=isOutlet(node), size=compact?7.5:clamp(scale*(outlet?.015:.012),8,15);
+    const weight=outlet || node.kind==='party'?750:600;
+    const metric=outlet && scale>=560 ? node.metric : '';
+    ctx.font=weight+' '+size+'px system-ui, sans-serif';
+    let half=ctx.measureText(node.name).width/2+2;
+    if (metric) {
+      ctx.font='500 '+(size-2)+'px system-ui, sans-serif';
+      half=Math.max(half,ctx.measureText(metric).width/2+2);
+    }
+    const labelX=clamp(x,half+2,view.width-half-2);
+    const offsets=outlet ? [r+size+4,-r-5-(metric?size:0),r+size*2+6] : [-r-4,r+size+3,-r-size-5];
+    const candidates=offsets.map(offset => ({
+      x:labelX,y:y+offset,left:labelX-half,right:labelX+half,top:y+offset-size,
+      bottom:y+offset+(metric?size+1:2)
+    }));
+    const box=candidates.find(box=>boxes.every(other=>!overlaps(box,other))) || (node===active?candidates[0]:null);
+    if (!box) continue;
+    boxes.push(box);
+    ctx.globalAlpha=connected && !connected.has(node) ? .5 : 1;
+    text(node.name,box.x,box.y,size,'#20364f',weight,true);
+    if (metric) text(metric,box.x,box.y+size,size-2,'#425970',500,true);
+  }
+  ctx.globalAlpha=1;
+}
+function simulate() {
+  const dragged = gesture?.mode === 'node' ? gesture.node : null;
+  for (const node of nodes) {
+    if (node.pinned || node === dragged) continue;
+    const spring = isOutlet(node) ? .014 : .025;
+    const drift = isOutlet(node) ? .00009 : .00013;
+    node.vx = (node.vx+(node.homeX-node.x)*spring+(Math.random()-.5)*drift)*.67;
+    node.vy = (node.vy+(node.homeY-node.y)*spring+(Math.random()-.5)*drift)*.67;
+  }
+  for (const {a,b,rest} of affinity) {
+    const dx=b.x-a.x, dy=b.y-a.y, distance=Math.hypot(dx,dy);
+    if (!distance) continue;
+    const pull=(distance-rest)*.012/distance;
+    if (!a.pinned && a!==dragged) { a.vx+=dx*pull; a.vy+=dy*pull; }
+    if (!b.pinned && b!==dragged) { b.vx-=dx*pull; b.vy-=dy*pull; }
+  }
+  for (const node of nodes) {
+    if (node.pinned || node===dragged) continue;
+    node.x+=node.vx;
+    node.y+=node.vy;
+  }
+  resolveCollisions(dragged);
+}
+
+function resolveCollisions(dragged) {
+  const fixed=node=>node.pinned || node===dragged;
+  for (let pass=0; pass<4; pass++) {
+    let changed=false;
+    for (let i=0; i<nodes.length; i++) {
+      const a=nodes[i];
+      for (let j=i+1; j<nodes.length; j++) {
+        const b=nodes[j];
+        const dx=b.x-a.x, dy=b.y-a.y;
+        const minimum=a.radius+b.radius+.0006;
+        if (dx*dx+dy*dy>=minimum*minimum) continue;
+        const aMoves=!fixed(a) || (a===dragged && b.pinned);
+        const bMoves=!fixed(b) || (b===dragged && a.pinned);
+        if (!aMoves && !bMoves) continue;
+        const distance=Math.hypot(dx,dy);
+        const displacement=(minimum-distance)/(Number(aMoves)+Number(bMoves));
+        const sx=(distance?dx/distance:1)*displacement;
+        const sy=(distance?dy/distance:0)*displacement;
+        if (aMoves) { a.x-=sx; a.y-=sy; }
+        if (bMoves) { b.x+=sx; b.y+=sy; }
+        changed=true;
+      }
+    }
+    if (!changed) break;
+  }
+}
+
+function animate(t) {
+  framePending=false;
+  if (!visible || reducedMotion.matches || document.hidden) return;
+  if (t>=resumeMotion && t-lastTick>=32) {
+    simulate();
+    draw();
+    lastTick=t;
+  }
+  startAnimation();
+}
+function startAnimation() {
+  if (!framePending && !reducedMotion.matches && !document.hidden && visible) {
+    framePending=true;
+    requestAnimationFrame(animate);
+  }
+}
+
+function sourceURL(source) {
+  if (!source) return null;
+  const marker=source.lastIndexOf('](');
+  const end=source.lastIndexOf(')');
+  const suffix=marker===-1?'':source.slice(end+1);
+  const complete=marker===-1 || suffix==='' || suffix==='!';
+  const url=marker===-1?source:source.slice(marker+2,end)+(suffix==='!'?suffix:'');
+  try {
+    const parsed=new URL(url);
+    return ['http:','https:'].includes(parsed.protocol)?{url:parsed,complete}:null;
+  } catch {
+    return null;
+  }
+}
+
+function showDetails(node, pin=false, trigger=null) {
+  if (!pin && (selected || hover===node)) return;
+  if (pin) {
+    selected=node;
+    opener=trigger;
+    browse.value=node.id;
+  } else {
+    hover=node;
+  }
+  byId('name').textContent=node.name;
+  const ring=node.ring ? 'Ring '+node.ring : node.kind==='party' && 'RCL'.includes(node.camp)?'Core':'';
+  const kind=node.kind==='ngo'?'NGO':node.kind[0].toUpperCase()+node.kind.slice(1);
+  byId('meta').textContent=[kind,ring,node.metric].filter(Boolean).join(' · ');
+  const list=byId('ties');
+  list.replaceChildren();
+  for (const link of node.ties) {
+    const {a,b,type,word,src}=link;
+    const other=a===node?b:a;
+    const item=append(list,'li');
+    const title=append(item,'strong');
+    const dot=append(title,'span');
+    dot.className='dot';
+    dot.style.setProperty('--ink',types[type].color);
+    title.append(other.name);
+    append(item,'p',types[type].label).className='link-meta';
+    if (word) append(item,'p',word);
+    const source=sourceURL(src);
+    if (source) {
+      if (!source.complete) {
+        append(item,'p',source.url.hostname+' · URL incomplete').className='link-meta';
+      } else {
+        const linkEl=append(item,'a',source.url.hostname);
+        linkEl.href=source.url.href;
+        linkEl.target='_blank';
+        linkEl.rel='noopener noreferrer';
+      }
+    } else if (word && type!=='affinity') {
+      append(item,'p','Source URL unavailable').className='link-meta';
+    }
+  }
+  if (!node.ties.length) append(list,'li','No links in this dataset.');
+  list.scrollTop=0;
+  tooltip.hidden=false;
+  draw();
+}
+
+function closeDetails(restoreFocus=false) {
+  hover=null;
+  selected=null;
+  tooltip.hidden=true;
+  browse.value='';
+  if (restoreFocus) opener?.focus();
+  opener=null;
+  draw();
+}
+
+function zoomAt(point, factor, anchor=world(point)) {
+  view.scale=clamp(view.scale*factor,view.fit*.85,view.fit*8);
+  view.x=point.x-anchor.x*view.scale;
+  view.y=point.y+anchor.y*view.scale;
+  draw();
+}
+function local(event) {
+  const rect=canvas.getBoundingClientRect();
+  return {x:event.clientX-rect.left,y:event.clientY-rect.top};
+}
+function hit(point,minRadius) {
+  let nearest=null, distance=Infinity;
+  for (const node of nodes) {
+    const center=screen(node.x,node.y);
+    const gap=Math.hypot(center.x-point.x,center.y-point.y);
+    if (gap<distance && gap<=Math.max(minRadius,node.radius*view.scale+2)) {
+      nearest=node;
+      distance=gap;
+    }
+  }
+  return nearest;
+}
+function pinchPoints() {
+  const [a,b]=pointers.values();
+  return {center:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}, distance:Math.hypot(a.x-b.x,a.y-b.y)};
+}
+function beginPinch() {
+  const {center,distance}=pinchPoints();
+  gesture={mode:'pinch',anchor:world(center),distance:Math.max(distance,1),scale:view.scale};
+  closeDetails();
+}
+
+let hoverTimer=0, pendingHover=null;
+function cancelHover() {
+  clearTimeout(hoverTimer);
+  pendingHover=null;
+}
+canvas.addEventListener('pointerdown',event=>{
+  if (event.button!==0) return;
+  cancelHover();
+  const point=local(event);
+  pointers.set(event.pointerId,point);
+  canvas.setPointerCapture(event.pointerId);
+  if (pointers.size===2) {
+    if (gesture?.mode==='node') gesture.node.pinned=true;
+    beginPinch();
+  } else if (pointers.size===1) {
+    const node=hit(point,event.pointerType==='touch'?10:7);
+    const tapNode=node || hit(point,event.pointerType==='touch'?18:7);
+    const at=world(point);
+    gesture={mode:'pending',start:point,node,tapNode,
+      offset:node?{x:node.x-at.x,y:node.y-at.y}:null, x:view.x,y:view.y};
+  }
+});
+canvas.addEventListener('pointermove',event=>{
+  const point=local(event);
+  if (!pointers.has(event.pointerId)) {
+    if (event.pointerType!=='mouse' || selected) return;
+    const node=hit(point,7);
+    canvas.classList.toggle('pointing',!!node);
+    if (pendingHover===node) return;
+    cancelHover();
+    if (node) {
+      pendingHover=node;
+      hoverTimer=setTimeout(()=>showDetails(node),180);
+    }
+    return;
+  }
+  pointers.set(event.pointerId,point);
+  if (gesture?.mode==='pinch' && pointers.size>=2) {
+    const {center,distance}=pinchPoints();
+    zoomAt(center,gesture.scale/view.scale*distance/gesture.distance,gesture.anchor);
+    return;
+  }
+  if (!gesture || pointers.size!==1) return;
+  const deltaX=point.x-gesture.start.x, deltaY=point.y-gesture.start.y;
+  if (gesture.mode==='pending' && Math.hypot(deltaX,deltaY)>4) {
+    gesture.mode=gesture.node?'node':'pan';
+    closeDetails();
+    canvas.classList.add('dragging');
+  }
+  if (gesture.mode==='node') {
+    const at=world(point);
+    gesture.node.x=at.x+gesture.offset.x;
+    gesture.node.y=at.y+gesture.offset.y;
+    gesture.node.vx=gesture.node.vy=0;
+    resolveCollisions(gesture.node);
+  } else if (gesture.mode==='pan') {
+    view.x=gesture.x+deltaX;
+    view.y=gesture.y+deltaY;
+  }
+  draw();
+});
+function endPointer(event) {
+  if (!pointers.has(event.pointerId)) return;
+  pointers.delete(event.pointerId);
+  if (gesture?.mode==='pinch') {
+    if (pointers.size>=2) beginPinch();
+    else if (pointers.size===1) {
+      const [start]=pointers.values();
+      gesture={mode:'pan',start,x:view.x,y:view.y};
+    } else gesture=null;
+    return;
+  }
+  if (gesture?.mode==='node') {
+    resolveCollisions(gesture.node);
+    gesture.node.pinned=true;
+  } else if (gesture?.mode==='pending' && event.type==='pointerup') {
+    if (gesture.tapNode) showDetails(gesture.tapNode,true);
+    else closeDetails();
+  }
+  gesture=null;
+  canvas.classList.remove('dragging');
+}
+for (const type of ['pointerup','pointercancel','lostpointercapture']) canvas.addEventListener(type,endPointer);
+canvas.addEventListener('pointerleave',cancelHover);
+canvas.addEventListener('wheel',event=>{
+  event.preventDefault();
+  const delta=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?view.height:1);
+  zoomAt(local(event),Math.exp(-clamp(delta,-350,350)*.002));
+},{passive:false});
+for (const [id,factor] of [['plus',1.3],['minus',1/1.3]]) {
+  byId(id).onclick=()=>zoomAt({x:view.width/2,y:view.height/2},factor);
+}
+byId('reset').onclick=()=>{
+  for (const node of nodes) Object.assign(node,{x:node.homeX,y:node.homeY,vx:0,vy:0,pinned:false});
+  resumeMotion=performance.now()+800;
+  resetCamera();
+  closeDetails();
+};
+browse.onchange=()=>{
+  const node=lookup.get(browse.value);
+  if (node) {
+    showDetails(node,true,browse);
+    byId('close').focus();
+  } else closeDetails();
+};
+byId('close').onclick=()=>{cancelHover();closeDetails(true);};
+document.addEventListener('keydown',event=>{
+  if (event.key==='Escape' && !tooltip.hidden) {cancelHover();closeDetails(true);}
+});
+document.addEventListener('visibilitychange',startAnimation);
+reducedMotion.addEventListener('change',startAnimation);
+new IntersectionObserver(([entry])=>{
+  visible=entry.isIntersecting;
+  startAnimation();
+}).observe(canvas);
+resize();
+new ResizeObserver(resize).observe(canvas);
+resumeMotion=performance.now()+800;
+startAnimation();
+</script>
+</body>
+</html>
