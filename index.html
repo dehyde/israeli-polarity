@@ -8,16 +8,16 @@
 :root { color-scheme: light; font: 15px/1.5 system-ui, sans-serif; color: #1c2c3e; background: #f5f7fa; }
 * { box-sizing: border-box; }
 body { margin: 0; }
-main { width: min(100%, 1450px); margin: auto; padding: clamp(12px, 3vw, 44px); }
-header { border-top: 4px solid #1f4e9c; padding-top: 14px; margin-bottom: 18px; }
-h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.03; letter-spacing: -.05em; }
+main { width: 100%; margin: 0; padding: 0; }
+header { position: absolute; z-index: 1; top: 12px; left: 14px; pointer-events: none; }
+h1 { margin: 0; font-size: clamp(1rem, 2vw, 1.45rem); line-height: 1.03; letter-spacing: -.05em; }
 h2 { margin: 0; font-size: 1rem; }
 p { margin: 0; }
 .intro { margin-top: 10px; font-weight: 650; }
 .caption, .hint, footer { color: #4c6073; }
 .caption { font-size: .88rem; }
-.map-card { background: #fff; border: 1px solid #cdd8e4; border-radius: 12px; overflow: hidden; }
-.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px; border-bottom: 1px solid #d9e2ed; background: #f8fafc; }
+.map-card { position: relative; width: 100%; height: 100dvh; background: #fff; overflow: hidden; }
+.toolbar { position: absolute; z-index: 2; top: 80px; left: 12px; max-width: calc(100% - 24px); border: 1px solid #d9e2ed; border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px; border-bottom: 1px solid #d9e2ed; background: #f8fafc; }
 .controls { display: flex; flex: 0 0 auto; gap: 6px; }
 button, select { border: 1px solid #bac9da; border-radius: 6px; background: #fff; color: #203754; min-height: 36px; font: inherit; }
 button { min-width: 36px; padding: 4px 9px; cursor: pointer; font-weight: 650; }
@@ -26,10 +26,12 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid
 .zoom { font-size: 1.2rem; padding-block: 0; }
 select { width: min(100%, 14rem); flex: 0 1 14rem; min-width: 0; padding-inline: 8px; }
 .hint { flex: 1 1 200px; font-size: .82rem; }
-canvas { display: block; width: 100%; height: clamp(280px, 64vw, 850px); touch-action: none; cursor: grab; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
 canvas.dragging { cursor: grabbing; }
 canvas.pointing { cursor: pointer; }
-.outlet-note { background: #f8fafc; border-top: 1px solid #d9e2ed; padding: 10px 14px; font-size: .85rem; color: #40566d; }
+.outlet-note { position: absolute; bottom: 0; left: 0; right: 0; background: #f8fafc; border-top: 1px solid #d9e2ed; padding: 10px 14px; font-size: .85rem; color: #40566d; }
+.information { position: fixed; z-index: 3; bottom: 46px; left: 12px; max-width: min(700px, calc(100% - 24px)); max-height: 65dvh; overflow: auto; background: #fff; padding: 8px 12px; border: 1px solid #ccd8e5; border-radius: 8px; }
+.information summary { cursor: pointer; font-weight: 700; }
 .legends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
 .legends section { min-width: 0; border: 1px solid #d5dfea; background: #fff; border-radius: 9px; padding: 12px 14px; }
 ul, ol { margin: 8px 0 0; padding-left: 22px; }
@@ -51,6 +53,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; background: var(--ink); }
 #close { font-size: 1.2rem; line-height: 1; }
 @media (max-width: 650px) {
+  header { top: 8px; left: 10px; right: 10px; }
+  .toolbar { top: 76px; }
+  .hint { display: none; }
   .legends { grid-template-columns: 1fr; }
   .toolbar { gap: 7px; }
   .toolbar select { flex: 1 0 128px; width: auto; max-width: 100%; }
@@ -76,8 +81,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       <p class="hint" id="hint">Select for sources · Drag nodes or background · Scroll or pinch to zoom</p>
     </div>
     <canvas id="map" aria-label="Network overview" aria-describedby="hint">Use the Find a node menu to explore ties.</canvas>
-    <p class="outlet-note"><strong>Outlet bubbles</strong> use native audience metrics, comparable within each medium only. Estimates are marked. N/a means no audited public figure.</p>
   </section>
+  <details class="information"><summary>About the map and legend</summary><p>Outlet bubbles use native audience metrics, comparable within each medium only. Estimates are marked. N/a means no audited public figure.</p>
   <div class="legends">
     <section aria-labelledby="types-label">
       <h2 id="types-label">Line types</h2>
@@ -86,18 +91,19 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
     <section aria-labelledby="ring-label">
       <h2 id="ring-label">Ring criteria</h2>
       <ol>
-        <li><strong>Core</strong> · Parties, party papers, politicians with documented media moves</li>
-        <li><strong>Crossovers</strong> · Moved between media and political roles</li>
-        <li><strong>Owners, funders and appointees</strong> with documented ties</li>
-        <li><strong>Journalists</strong> with family or report-level ties</li>
+        <li><strong>Core</strong> · Parties, political figures and political NGOs</li>
+        <li><strong>Second ring</strong> · People directly associated with the core</li>
+        <li><strong>Third ring</strong> · Other documented media and political connections</li>
+        <li><strong>Outer ring</strong> · More distant or reported connections</li>
       </ol>
     </section>
   </div>
   <section class="notes" aria-labelledby="judgment">
     <h2 id="judgment">Judgment calls</h2>
-    <p>Sitting politicians (Netanyahu, Karhi, Kara, Erdan) are in the core for documented media moves rather than employment. Party papers are treated as party organs. Indictments in Cases 2000/4000 are not convictions. No ties are inferred from coverage slant.</p>
+    <p>Ring assignments are provisional and use the roles and links in the current dataset. Sheldon Adelson is placed in the second ring by editorial judgment. Recent political activity and proximity need further sourcing. Indictments in Cases 2000/4000 are not convictions. No ties are inferred from coverage slant.</p>
   </section>
   <footer>Checked Dec 9, 2026. Sources: TGI/Kantar 2025, ICE 2025 annual TV ratings, bizportal, SimilarWeb, Wikipedia. Prepared by primary AI agents (not ChatGPT).</footer>
+  </details>
 </main>
 <aside id="tooltip" aria-labelledby="name" hidden>
   <div class="tip-header">
@@ -115,6 +121,7 @@ const byId = id => document.getElementById(id);
 const raw = byId('netdata').textContent;
 // The supplied snapshot includes Markdown escapes that JSON does not accept.
 const {nodes, links, camps} = JSON.parse(raw.replace(/\\([~_()])/g, '$1'));
+const portraits = {"netanyahu": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu", "name": "Benjamin Netanyahu"}, "karhi": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Shlomo_Karhi_%28SHL_8894%29.jpg/330px-Shlomo_Karhi_%28SHL_8894%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shlomo_Karhi", "name": "Shlomo Karhi"}, "kara": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ayob_Kara_%281%29_%28cropped%29.JPG/330px-Ayob_Kara_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Ayoob_Kara", "name": "Ayoob Kara"}, "erdan": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Michael_Regan_met_with_Gilad_Erdan_at_EPA_HQ_2021_%28cropped%29.jpg/330px-Michael_Regan_met_with_Gilad_Erdan_at_EPA_HQ_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Gilad_Erdan", "name": "Gilad Erdan"}, "bismuth": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Boaz_Bismuth_%28cropped%29.jpeg/330px-Boaz_Bismuth_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Boaz_Bismuth", "name": "Boaz Bismuth"}, "bardugo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Yaakov_Bardugo_1.jpg/330px-Yaakov_Bardugo_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yaakov_Bardugo", "name": "Yaakov Bardugo"}, "distel": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Galit_Distel-Atbaryan.jpg/330px-Galit_Distel-Atbaryan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan", "name": "Galit Distel-Atbaryan"}, "heinrich": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tal_Heinrich4146.JPG/330px-Tal_Heinrich4146.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Tal_Heinrich", "name": "Tal Heinrich"}, "filber": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Shlomo_Filber.jpg/330px-Shlomo_Filber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shlomo_Filber", "name": "Shlomo Filber"}, "magal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Yinon_Magal_%28cropped2%29.jpg/330px-Yinon_Magal_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yinon_Magal", "name": "Yinon Magal"}, "ylapid": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yair_Lapid_%28D1237-011%29.jpg/330px-Yair_Lapid_%28D1237-011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yair_Lapid", "name": "Yair Lapid"}, "tlapid": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tommy_Lapid_%2800360860%29.jpg/330px-Tommy_Lapid_%2800360860%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Tommy_Lapid", "name": "Tommy Lapid"}, "asegal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Amit_Segal_2015_%28cropped%29.jpg/330px-Amit_Segal_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Amit_Segal", "name": "Amit Segal"}, "chetboun": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Yoni_Chetboun_Profile.jpg/330px-Yoni_Chetboun_Profile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yoni_Chetboun", "name": "Yoni Chetboun"}, "orbach": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uri-Orbach-0001.jpg/330px-Uri-Orbach-0001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Uri_Orbach", "name": "Uri Orbach"}, "glick": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/65/CarolineGlick.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled", "source": "https://en.wikipedia.org/wiki/Caroline_Glick", "name": "Caroline Glick"}, "shelah": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D7%A2%D7%95%D7%A4%D7%A8_%D7%A9%D7%9C%D7%971.jpg/330px-%D7%A2%D7%95%D7%A4%D7%A8_%D7%A9%D7%9C%D7%971.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Ofer_Shelah", "name": "Ofer Shelah"}, "yachimovich": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA_%D7%A4%D7%A8%D7%95%D7%A4%D7%99%D7%9C_%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5.png/330px-%D7%AA%D7%9E%D7%95%D7%A0%D7%AA_%D7%A4%D7%A8%D7%95%D7%A4%D7%99%D7%9C_%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shelly_Yachimovich", "name": "Shelly Yachimovich"}, "michaeli": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Merav_Michaeli_%28R_H_4127%29.jpg/330px-Merav_Michaeli_%28R_H_4127%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Merav_Michaeli", "name": "Merav Michaeli"}, "bensimon": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Daniel_Ben-Simon.JPG/330px-Daniel_Ben-Simon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon", "name": "Daniel Ben-Simon"}, "rosenthal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Miki-102_%281%29.jpg/330px-Miki-102_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Mickey_Rosenthal", "name": "Mickey Rosenthal"}, "bahloul": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Zouheir_Bahloul.jpg/330px-Zouheir_Bahloul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Zouheir_Bahloul", "name": "Zouheir Bahloul"}};
 const colors = {R:'#1f4e9c', C:'#17a589', L:'#c0392b', F:'#7f8c8d', N:'#6c3483'};
 const types = {
   court:{label:'Court', color:'#a93226'},
@@ -152,6 +159,37 @@ for (const link of links) {
   link.b.ties.push(link);
   link.rest = Math.hypot(link.a.x-link.b.x, link.a.y-link.b.y);
 }
+// The supplied records lack complete dates for public office. These core figures
+// have a recent role in the current snapshot; other assignments remain provisional.
+const corePeople = new Set(['netanyahu','karhi','erdan','bismuth','bardugo','distel','eichler','ylapid','michaeli','horowitz']);
+for (const node of nodes) {
+  if (isOutlet(node) || node.camp === 'F') continue;
+  if (node.kind === 'party' || node.kind === 'ngo' || corePeople.has(node.id)) node.ring = 1;
+  else if (node.id === 'adelson' || node.ties.some(link => link.type === 'party')) node.ring = 2;
+  else node.ring = node.ring >= 4 ? 4 : 3;
+}
+for (const camp of camps) {
+  if (camp.id === 'F') continue;
+  const members = nodes.filter(node => !isOutlet(node) && node.camp === camp.id);
+  for (let ring = 1; ring <= 4; ring++) {
+    const group = members.filter(node => node.ring === ring);
+    group.forEach((node,index) => {
+      const angle = Math.atan2(node.y-camp.cy,node.x-camp.cx) || index * 2.4;
+      const distance = camp.r * [0,.23,.48,.68,.86][ring];
+      node.x = node.homeX = camp.cx + Math.cos(angle)*distance;
+      node.y = node.homeY = camp.cy + Math.sin(angle)*distance;
+    });
+  }
+}
+delete portraits.baratz;
+for (const node of nodes) {
+  const portrait = portraits[node.id];
+  if (!portrait) continue;
+  const image = new Image();
+  image.onload = () => { node.image = image; draw(); };
+  image.src = portrait.url;
+}
+
 const affinity = links.filter(link => link.type === 'affinity');
 const mediaTies = links.filter(link => isOutlet(link.a) !== isOutlet(link.b));
 byId('intro').textContent = mediaTies.length + ' documented ties, ' + nodes.length + ' actors & outlets';
@@ -232,16 +270,23 @@ function draw() {
   ctx.textAlign='center';
   for (const camp of camps) {
     const {x,y} = screen(camp.cx,camp.cy);
-    const ink = colors[camp.id], r = camp.r*scale;
-    circle(x,y,r,ink+'16',ink,compact?1.2:2.2);
-    if ('RCL'.includes(camp.id)) {
-      for (const multiplier of [2.65,2.25,1.32]) circle(x,y,r*multiplier/3.45,ink+'17');
+    const ink = colors[camp.id];
+    const members = nodes.filter(node => !isOutlet(node) && node.camp === camp.id);
+    const limits = [0,.30,.53,.74,1].map(fraction => camp.r*fraction);
+    for (let ring=1; ring<=4; ring++) {
+      for (const node of members.filter(node => (node.ring || 1) === ring)) {
+        limits[ring] = Math.max(limits[ring], Math.hypot(node.x-camp.cx,node.y-camp.cy)+node.radius+.012);
+      }
+      limits[ring] = Math.max(limits[ring],limits[ring-1]+.008);
     }
+    const r = limits[4]*scale;
+    for (let ring=4; ring>=1; ring--) circle(x,y,limits[ring]*scale,ink+'14');
+
     const [title, subtitle] = camp.title.split(' - ');
     const size = compact ? (camp.id === 'N' ? 7 : 9) : clamp(scale*.020,12,21);
     text(title,x,y-r-(subtitle ? size*.75+8 : 6),size,ink,800,true);
     if (subtitle && scale >= 190) text(subtitle,x,y-r-6,compact?6.6:clamp(scale*.012,9,13),ink,650,true);
-    if (camp.caption && scale >= 590) {
+    if (camp.caption && camp.id === 'N' && scale >= 590) {
       const offset = camp.id === 'N' ? y+r+13 : y-r-size*1.9-5;
       text(camp.caption,x,offset,clamp(scale*.0105,9,12),'#4e6073',500,true);
     }
@@ -275,6 +320,14 @@ function draw() {
     const ink = node.na ? '#7f8c8d' : outlet ? '#537eb1' : colors[node.camp];
     ctx.globalAlpha=connected && !connected.has(node) ? .48 : 1;
     circle(x,y,r,outlet?(node.na?'#f2f5f6':'#9ebcda'):ink,outlet?ink:'#fff',outlet?(compact?1:1.7):.65);
+    if (node.image && !outlet) {
+      const size = Math.max(r, compact ? 3.5 : 7);
+      ctx.save();
+      ctx.beginPath(); ctx.arc(x,y,size,0,Math.PI*2); ctx.clip();
+      const image=node.image, crop=Math.min(image.naturalWidth,image.naturalHeight);
+      ctx.drawImage(image,(image.naturalWidth-crop)/2,(image.naturalHeight-crop)/2,crop,crop,x-size,y-size,size*2,size*2);
+      ctx.restore();
+    }
     if (node === active) circle(x,y,r+3,null,'#1c2c3e',1.7);
     if (node === active || outlet || scale >= 310) labels.push({node,x,y,r});
   }
@@ -403,6 +456,10 @@ function showDetails(node, pin=false, trigger=null) {
   const ring=node.ring ? 'Ring '+node.ring : node.kind==='party' && 'RCL'.includes(node.camp)?'Core':'';
   const kind=node.kind==='ngo'?'NGO':node.kind[0].toUpperCase()+node.kind.slice(1);
   byId('meta').textContent=[kind,ring,node.metric].filter(Boolean).join(' · ');
+  if (portraits[node.id]) {
+    const link=append(byId('meta'),'a',' · Portrait source');
+    link.href=portraits[node.id].source; link.target='_blank'; link.rel='noopener noreferrer';
+  }
   const list=byId('ties');
   list.replaceChildren();
   for (const link of node.ties) {
@@ -565,9 +622,9 @@ canvas.addEventListener('pointerleave',cancelHover);
 canvas.addEventListener('wheel',event=>{
   event.preventDefault();
   const delta=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?view.height:1);
-  zoomAt(local(event),Math.exp(-clamp(delta,-350,350)*.002));
+  zoomAt(local(event),Math.exp(-clamp(delta,-350,350)*.007));
 },{passive:false});
-for (const [id,factor] of [['plus',1.3],['minus',1/1.3]]) {
+for (const [id,factor] of [['plus',1.65],['minus',1/1.65]]) {
   byId(id).onclick=()=>zoomAt({x:view.width/2,y:view.height/2},factor);
 }
 byId('reset').onclick=()=>{
