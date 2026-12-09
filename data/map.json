@@ -5,577 +5,740 @@
       "name": "netanyahu",
       "kind": "person",
       "camp": "R",
-      "x": 0.33,
+      "x": 1.42,
       "y": 0.79,
-      "ring": 1
+      "ring": 1,
+      "placement": "Led Likud and served as prime minister as its leader.",
+      "placementSource": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+      "placementContext": "p_likud"
     },
     {
       "id": "karhi",
       "name": "karhi",
       "kind": "person",
       "camp": "R",
-      "x": 0.3363,
+      "x": 1.4137,
       "y": 0.826,
-      "ring": 1
+      "ring": 1,
+      "placement": "Represented Likud in the Knesset and served as communications minister.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shlomo_Karhi",
+      "placementContext": "p_likud"
     },
     {
       "id": "kara",
       "name": "kara",
       "kind": "person",
       "camp": "R",
-      "x": 0.2957,
+      "x": 1.4543,
       "y": 0.7775,
-      "ring": 1
+      "ring": 1,
+      "placement": "Represented Likud in the Knesset over four terms between 1999 and 2021.",
+      "placementSource": "https://en.wikipedia.org/wiki/Ayoob_Kara",
+      "placementContext": "p_likud"
     },
     {
       "id": "erdan",
       "name": "erdan",
       "kind": "person",
       "camp": "R",
-      "x": 0.358,
+      "x": 1.392,
       "y": 0.7665,
-      "ring": 1
+      "ring": 1,
+      "placement": "Represented Likud in the Knesset from 2003 to 2020.",
+      "placementSource": "https://en.wikipedia.org/wiki/Gilad_Erdan",
+      "placementContext": "p_likud"
     },
     {
       "id": "p_likud",
       "name": "p_likud",
       "kind": "party",
       "camp": "R",
-      "x": 0.3617,
+      "x": 1.3883,
       "y": 0.8448,
-      "ring": null
+      "ring": null,
+      "placement": "Likud is a right-wing party.",
+      "placementSource": "https://en.wikipedia.org/wiki/Likud"
     },
     {
       "id": "p_shas",
       "name": "p_shas",
       "kind": "party",
       "camp": "R",
-      "x": 0.2752,
+      "x": 1.4748,
       "y": 0.8217,
-      "ring": null
+      "ring": null,
+      "placement": "Shas is a Haredi party and has participated in Likud-led governments.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shas"
     },
     {
       "id": "p_agudat",
       "name": "p_agudat",
       "kind": "party",
       "camp": "R",
-      "x": 0.2893,
+      "x": 1.4607,
       "y": 0.7415,
-      "ring": null
+      "ring": null,
+      "placement": "Agudat Yisrael is a constituent party of United Torah Judaism, a partner in Likud-led coalitions.",
+      "placementSource": "https://en.wikipedia.org/wiki/Agudat_Yisrael"
     },
     {
       "id": "p_degel",
       "name": "p_degel",
       "kind": "party",
       "camp": "R",
-      "x": 0.3663,
+      "x": 1.3837,
       "y": 0.7381,
-      "ring": null
+      "ring": null,
+      "placement": "Degel HaTorah is a constituent party of United Torah Judaism, a partner in Likud-led coalitions.",
+      "placementSource": "https://en.wikipedia.org/wiki/Degel_HaTorah"
     },
     {
       "id": "p_utj",
       "name": "p_utj",
       "kind": "party",
       "camp": "R",
-      "x": 0.293,
+      "x": 1.457,
       "y": 0.8694,
-      "ring": null
+      "ring": null,
+      "placement": "United Torah Judaism is a Haredi alliance and has participated in Likud-led coalitions. Its placement reflects that alliance.",
+      "placementSource": "https://en.wikipedia.org/wiki/United_Torah_Judaism"
     },
     {
       "id": "p_yb",
       "name": "p_yb",
       "kind": "party",
       "camp": "R",
-      "x": 0.2427,
+      "x": 1.5073,
       "y": 0.7976,
-      "ring": null
+      "ring": null,
+      "placement": "Yisrael Beiteinu is a right-wing party.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yisrael_Beiteinu"
     },
     {
       "id": "p_nu",
       "name": "p_nu",
       "kind": "party",
       "camp": "R",
-      "x": 0.3571,
+      "x": 1.3929,
       "y": 0.7066,
-      "ring": null
+      "ring": null,
+      "placement": "National Union was an alliance of right-wing nationalist parties.",
+      "placementSource": "https://en.wikipedia.org/wiki/National_Union_(Israel)"
     },
     {
       "id": "p_by",
       "name": "p_by",
       "kind": "party",
       "camp": "R",
-      "x": 0.4147,
+      "x": 1.3353,
       "y": 0.8127,
-      "ring": null
+      "ring": null,
+      "placement": "The Jewish Home was a religious Zionist party on the right.",
+      "placementSource": "https://en.wikipedia.org/wiki/The_Jewish_Home"
     },
     {
       "id": "bismuth",
       "name": "bismuth",
       "kind": "person",
       "camp": "R",
-      "x": 0.216,
+      "x": 1.534,
       "y": 0.8432,
-      "ring": 2
+      "ring": 2,
+      "placement": "Entered the Knesset on the Likud list in 2022.",
+      "placementSource": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
+      "placementContext": "p_likud"
     },
     {
       "id": "distel",
       "name": "distel",
       "kind": "person",
       "camp": "R",
-      "x": 0.301,
+      "x": 1.449,
       "y": 0.9124,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served as a Likud MK and as public diplomacy minister.",
+      "placementSource": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan",
+      "placementContext": "p_likud"
     },
     {
       "id": "chetboun",
       "name": "chetboun",
       "kind": "person",
       "camp": "R",
-      "x": 0.408,
+      "x": 1.342,
       "y": 0.8887,
-      "ring": 2
+      "ring": 2,
+      "placement": "Joined The Jewish Home in 2012 and entered the 19th Knesset on its list.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yoni_Chetboun",
+      "placementContext": "p_by"
     },
     {
       "id": "glick",
       "name": "glick",
       "kind": "person",
       "camp": "R",
-      "x": 0.4558,
+      "x": 1.2942,
       "y": 0.79,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served as a foreign-policy adviser to Benjamin Netanyahu and ran on the New Right list in 2019. The adviser role connects her to the Likud leader.",
+      "placementSource": "https://en.wikipedia.org/wiki/Caroline_Glick",
+      "placementContext": "p_likud"
     },
     {
       "id": "sgal",
       "name": "sgal",
       "kind": "person",
       "camp": "R",
-      "x": 0.408,
+      "x": 1.342,
       "y": 0.6913,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served as a Yisrael Beiteinu MK in 2015.",
+      "placementSource": "https://en.wikipedia.org/wiki/Sharon_Gal",
+      "placementContext": "p_yb"
     },
     {
       "id": "eichler",
       "name": "eichler",
       "kind": "person",
       "camp": "R",
-      "x": 0.301,
+      "x": 1.449,
       "y": 0.6676,
-      "ring": 2
+      "ring": 2,
+      "placement": "An Agudat Yisrael member, Eichler represented the United Torah Judaism alliance in the Knesset.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yisrael_Eichler",
+      "placementContext": "p_utj"
     },
     {
       "id": "heinrich",
       "name": "heinrich",
       "kind": "person",
       "camp": "R",
-      "x": 0.216,
+      "x": 1.534,
       "y": 0.7368,
-      "ring": 2
+      "ring": 2,
+      "placement": "Worked as a spokesperson for the Israeli Prime Minister’s Office under Benjamin Netanyahu. This placement records a professional role.",
+      "placementSource": "https://en.wikipedia.org/wiki/Tal_Heinrich",
+      "placementContext": "p_likud"
     },
     {
       "id": "bardugo",
       "name": "bardugo",
       "kind": "person",
       "camp": "R",
-      "x": 0.2264,
+      "x": 1.5236,
       "y": 0.917,
-      "ring": 2
+      "ring": 2,
+      "placement": "Elected to the Knesset on the Likud list in 2026.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
+      "placementContext": "p_likud"
     },
     {
       "id": "magal",
       "name": "magal",
       "kind": "person",
       "camp": "R",
-      "x": 0.3654,
+      "x": 1.3846,
       "y": 0.9501,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served in the Knesset for The Jewish Home in 2015.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yinon_Magal",
+      "placementContext": "p_by"
     },
     {
       "id": "orbach",
       "name": "orbach",
       "kind": "person",
       "camp": "R",
-      "x": 0.4775,
+      "x": 1.2725,
       "y": 0.8615,
-      "ring": 2
+      "ring": 2,
+      "placement": "Represented The Jewish Home in the Knesset and served as a cabinet minister.",
+      "placementSource": "https://en.wikipedia.org/wiki/Uri_Orbach",
+      "placementContext": "p_by"
     },
     {
       "id": "riklin",
       "name": "riklin",
       "kind": "person",
       "camp": "R",
-      "x": 0.4776,
+      "x": 1.2724,
       "y": 0.7186,
-      "ring": 2
+      "ring": 2,
+      "placement": "Contested The Jewish Home primary before the election for the 20th Knesset and placed sixteenth. The tie is candidacy.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F_(%D7%90%D7%99%D7%A9_%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA)",
+      "placementContext": "p_by"
     },
     {
       "id": "ketzaleh",
       "name": "ketzaleh",
       "kind": "person",
       "camp": "R",
-      "x": 0.3656,
+      "x": 1.3844,
       "y": 0.63,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led National Union from 2008 to 2012 and represented it in the Knesset.",
+      "placementSource": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+      "placementContext": "p_nu"
     },
     {
       "id": "hefetz",
       "name": "hefetz",
       "kind": "person",
       "camp": "R",
-      "x": 0.2265,
+      "x": 1.5235,
       "y": 0.6628,
-      "ring": 2
+      "ring": 2,
+      "placement": "Held spokesperson and communications roles for Netanyahu and Likud.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+      "placementContext": "p_likud"
     },
     {
       "id": "baratz",
       "name": "baratz",
       "kind": "person",
       "camp": "R",
-      "x": 0.1661,
+      "x": 1.5839,
       "y": 0.7923,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led public diplomacy in Netanyahu’s Prime Minister’s Office.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
+      "placementContext": "p_likud"
     },
     {
       "id": "adelson",
       "name": "adelson",
       "kind": "person",
       "camp": "R",
-      "x": 0.1355,
+      "x": 1.6145,
       "y": 0.8313,
       "ring": 3,
-      "placement": "US Republican donors, also mapped through their Israel Hayom ties."
+      "placement": "Sheldon and Miriam Adelson contributed to US Republican campaigns, including Donald Trump’s. This placement records their donations.",
+      "placementSource": "https://en.wikipedia.org/wiki/Miriam_Adelson",
+      "placementContext": "f_trump"
     },
     {
       "id": "mozes",
       "name": "mozes",
       "kind": "person",
-      "camp": "R",
-      "x": 0.2555,
+      "camp": "U",
+      "x": 1.4945,
       "y": 0.9744,
-      "ring": 3
+      "ring": null,
+      "placement": "The record documents ownership of Yedioth Ahronoth. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://en.wikipedia.org/wiki/Arnon_Mozes"
     },
     {
       "id": "elovitch",
       "name": "elovitch",
       "kind": "person",
-      "camp": "R",
-      "x": 0.4412,
+      "camp": "U",
+      "x": 1.3088,
       "y": 0.9548,
-      "ring": 3
+      "ring": null,
+      "placement": "The record documents ownership of Walla. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shaul_Elovitch"
     },
     {
       "id": "azur",
       "name": "azur",
       "kind": "person",
-      "camp": "R",
-      "x": 0.5288,
+      "camp": "U",
+      "x": 1.2212,
       "y": 0.79,
-      "ring": 3
+      "ring": null,
+      "placement": "The record documents media ownership. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://en.wikipedia.org/wiki/Eli_Azur"
     },
     {
       "id": "drahi",
       "name": "drahi",
       "kind": "person",
-      "camp": "R",
-      "x": 0.4412,
+      "camp": "U",
+      "x": 1.3088,
       "y": 0.6252,
-      "ring": 3
+      "ring": null,
+      "placement": "The record documents ownership of i24NEWS. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://en.wikipedia.org/wiki/Patrick_Drahi"
     },
     {
       "id": "mirilashvili",
       "name": "Yitzchak Mirilashvili",
       "kind": "person",
-      "camp": "R",
-      "x": 0.2555,
+      "camp": "U",
+      "x": 1.4945,
       "y": 0.6056,
-      "ring": 3
+      "ring": null,
+      "placement": "The record documents control of Channel 14. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yitzchak_Mirilashvili"
     },
     {
       "id": "filber",
       "name": "filber",
       "kind": "person",
       "camp": "R",
-      "x": 0.1355,
+      "x": 1.6145,
       "y": 0.7487,
-      "ring": 3
+      "ring": 3,
+      "placement": "Worked as Netanyahu’s chief of staff and helped manage Likud’s 2015 election campaign.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shlomo_Filber",
+      "placementContext": "p_likud"
     },
     {
       "id": "regev",
       "name": "regev",
       "kind": "person",
       "camp": "R",
-      "x": 0.1227,
+      "x": 1.6273,
       "y": 0.9097,
-      "ring": 4
+      "ring": 4,
+      "placement": "Released telephone records document repeated contact between Regev and Netanyahu while Regev edited Israel Hayom. This is a contact-based placement.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
+      "placementContext": "p_likud"
     },
     {
       "id": "esegal",
       "name": "esegal",
       "kind": "person",
       "camp": "R",
-      "x": 0.0987,
+      "x": 1.6513,
       "y": 0.728,
-      "ring": 4
+      "ring": 4,
+      "placement": "Publicly expressed right-wing positions in his columns. In 2015 he declined an offer of a place on the Likud list.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+      "placementContext": "p_likud"
     },
     {
       "id": "asegal",
       "name": "asegal",
       "kind": "person",
       "camp": "R",
-      "x": 0.1927,
+      "x": 1.5573,
       "y": 0.5939,
-      "ring": 4
+      "ring": 4,
+      "placement": "Segal publicly recounted that Netanyahu offered him a place on Likud’s list before the election for the 25th Knesset. The evidence is an offer, not party membership.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%99%D7%AA_%D7%A1%D7%92%D7%9C",
+      "placementContext": "p_likud"
     },
     {
       "id": "yeshua",
       "name": "yeshua",
       "kind": "person",
-      "camp": "R",
-      "x": 0.1859,
+      "camp": "U",
+      "x": 1.5641,
       "y": 0.9812,
-      "ring": 4
+      "ring": null,
+      "placement": "The record documents service as Walla’s CEO. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94"
     },
     {
       "id": "amrousi",
       "name": "amrousi",
       "kind": "person",
       "camp": "NR",
-      "x": 0.4839,
+      "x": 1.2661,
       "y": 0.6066,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served as spokesperson for the Yesha Council. The link is to the council’s advocacy.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
+      "placementContext": "ngo_s"
     },
     {
       "id": "hsegal",
       "name": "hsegal",
       "kind": "person",
       "camp": "NR",
-      "x": 0.3716,
+      "x": 1.3784,
       "y": 0.5542,
-      "ring": 2
+      "ring": 2,
+      "placement": "Was a member of the historical Jewish Underground. This placement refers to that organization.",
+      "placementSource": "https://en.wikipedia.org/wiki/Hagai_Segal",
+      "placementContext": "ngo_j"
     },
     {
       "id": "p_ya",
       "name": "p_ya",
       "kind": "party",
       "camp": "C",
-      "x": 0.95,
+      "x": 0.8,
       "y": 0.8782,
-      "ring": null
+      "ring": null,
+      "placement": "Yesh Atid is a centrist party.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yesh_Atid"
     },
     {
       "id": "p_kad",
       "name": "p_kad",
       "kind": "party",
       "camp": "C",
-      "x": 0.9118,
+      "x": 0.8382,
       "y": 0.84,
-      "ring": null
+      "ring": null,
+      "placement": "Kadima was a centrist party.",
+      "placementSource": "https://en.wikipedia.org/wiki/Kadima"
     },
     {
       "id": "p_bw",
       "name": "p_bw",
       "kind": "party",
       "camp": "C",
-      "x": 0.9882,
+      "x": 0.7618,
       "y": 0.84,
-      "ring": null
+      "ring": null,
+      "placement": "Blue and White was a centrist electoral alliance.",
+      "placementSource": "https://en.wikipedia.org/wiki/Blue_and_White_(political_alliance)"
     },
     {
       "id": "p_shin",
       "name": "p_shin",
       "kind": "party",
       "camp": "C",
-      "x": 0.9643,
+      "x": 0.7857,
       "y": 0.8046,
-      "ring": null
+      "ring": null,
+      "placement": "Shinui occupied the secular, liberal center of Israeli politics.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shinui"
     },
     {
       "id": "ylapid",
       "name": "ylapid",
       "kind": "person",
       "camp": "C",
-      "x": 0.8816,
+      "x": 0.8684,
       "y": 0.8649,
-      "ring": 2
+      "ring": 2,
+      "placement": "Founded and led Yesh Atid.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yair_Lapid",
+      "placementContext": "p_ya"
     },
     {
       "id": "shelah",
       "name": "shelah",
       "kind": "person",
       "camp": "C",
-      "x": 0.9374,
+      "x": 0.8126,
       "y": 0.9117,
-      "ring": 2
+      "ring": 2,
+      "placement": "Represented Yesh Atid in the Knesset from 2013 to 2020.",
+      "placementSource": "https://en.wikipedia.org/wiki/Ofer_Shelah",
+      "placementContext": "p_ya"
     },
     {
       "id": "bensasson",
       "name": "bensasson",
       "kind": "person",
       "camp": "C",
-      "x": 1.0175,
+      "x": 0.7325,
       "y": 0.8673,
-      "ring": 2
+      "ring": 2,
+      "placement": "Represented Kadima in the Knesset.",
+      "placementSource": "https://en.wikipedia.org/wiki/Menahem_Ben-Sasson",
+      "placementContext": "p_kad"
     },
     {
       "id": "shai",
       "name": "shai",
       "kind": "person",
       "camp": "C",
-      "x": 1.013,
+      "x": 0.737,
       "y": 0.8036,
-      "ring": 2
+      "ring": 2,
+      "placement": "Entered the Knesset with Kadima in 2009. This placement records that term. He later joined Labor and became its nominee for diaspora affairs minister.",
+      "placementSource": "https://en.wikipedia.org/wiki/Nachman_Shai",
+      "placementContext": "p_kad"
     },
     {
       "id": "haimovich",
       "name": "haimovich",
       "kind": "person",
       "camp": "C",
-      "x": 0.9374,
+      "x": 0.8126,
       "y": 0.7683,
-      "ring": 2
+      "ring": 2,
+      "placement": "Served as an MK from 2019 to 2021 with Israel Resilience, a member of the Blue and White alliance.",
+      "placementSource": "https://en.wikipedia.org/wiki/Miki_Haimovich",
+      "placementContext": "p_bw"
     },
     {
       "id": "tlapid",
       "name": "tlapid",
       "kind": "person",
       "camp": "C",
-      "x": 0.8797,
+      "x": 0.8703,
       "y": 0.8212,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led Shinui and represented it in the Knesset.",
+      "placementSource": "https://en.wikipedia.org/wiki/Tommy_Lapid",
+      "placementContext": "p_shin"
     },
     {
       "id": "even",
       "name": "even",
       "kind": "person",
-      "camp": "C",
-      "x": 0.8462,
+      "camp": "U",
+      "x": 0.9038,
       "y": 0.7916,
-      "ring": 4
+      "ring": null,
+      "placement": "The record documents presenting the news on Kan. A political camp affiliation has not been established by the cited evidence.",
+      "placementSource": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8"
     },
     {
       "id": "p_labor",
       "name": "p_labor",
       "kind": "party",
       "camp": "L",
-      "x": 1.4165,
+      "x": 0.3335,
       "y": 0.8805,
-      "ring": null
+      "ring": null,
+      "placement": "Labor was a social-democratic party on the Israeli center-left.",
+      "placementSource": "https://en.wikipedia.org/wiki/Israeli_Labor_Party"
     },
     {
       "id": "p_meretz",
       "name": "p_meretz",
       "kind": "party",
       "camp": "L",
-      "x": 1.3848,
+      "x": 0.3652,
       "y": 0.8197,
-      "ring": null
+      "ring": null,
+      "placement": "Meretz represented the Israeli political left.",
+      "placementSource": "https://en.wikipedia.org/wiki/Meretz"
     },
     {
       "id": "p_zu",
       "name": "p_zu",
       "kind": "party",
       "camp": "L",
-      "x": 1.4552,
+      "x": 0.2948,
       "y": 0.8197,
-      "ring": null
+      "ring": null,
+      "placement": "Zionist Union was a center-left alliance of Labor and Hatnua.",
+      "placementSource": "https://en.wikipedia.org/wiki/Zionist_Union"
     },
     {
       "id": "yachimovich",
       "name": "yachimovich",
       "kind": "person",
       "camp": "L",
-      "x": 1.3437,
+      "x": 0.4063,
       "y": 0.8535,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led the Israeli Labor Party from 2011 to 2013.",
+      "placementSource": "https://en.wikipedia.org/wiki/Shelly_Yachimovich",
+      "placementContext": "p_labor"
     },
     {
       "id": "michaeli",
       "name": "michaeli",
       "kind": "person",
       "camp": "L",
-      "x": 1.3796,
+      "x": 0.3704,
       "y": 0.9061,
-      "ring": 2
+      "ring": 2,
+      "placement": "Represented Labor in the Knesset and led the party.",
+      "placementSource": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+      "placementContext": "p_labor"
     },
     {
       "id": "bensimon",
       "name": "bensimon",
       "kind": "person",
       "camp": "L",
-      "x": 1.4428,
+      "x": 0.3072,
       "y": 0.914,
-      "ring": 2
+      "ring": 2,
+      "placement": "Joined Labor before the 2009 election and served as a Labor MK.",
+      "placementSource": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon",
+      "placementContext": "p_labor"
     },
     {
       "id": "rosenthal",
       "name": "rosenthal",
       "kind": "person",
       "camp": "L",
-      "x": 1.4906,
+      "x": 0.2594,
       "y": 0.8719,
-      "ring": 2
+      "ring": 2,
+      "placement": "Was elected on the Labor list in 2013 and subsequently represented the Zionist Union alliance.",
+      "placementSource": "https://en.wikipedia.org/wiki/Mickey_Rosenthal",
+      "placementContext": "p_labor"
     },
     {
       "id": "bahloul",
       "name": "bahloul",
       "kind": "person",
       "camp": "L",
-      "x": 1.4906,
+      "x": 0.2594,
       "y": 0.8081,
-      "ring": 2
+      "ring": 2,
+      "placement": "Joined Labor in 2014 and was elected on the Zionist Union list in 2015.",
+      "placementSource": "https://en.wikipedia.org/wiki/Zouheir_Bahloul",
+      "placementContext": "p_labor"
     },
     {
       "id": "horowitz",
       "name": "horowitz",
       "kind": "person",
       "camp": "L",
-      "x": 1.4428,
+      "x": 0.3072,
       "y": 0.766,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led Meretz and represented the party in the Knesset.",
+      "placementSource": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
+      "placementContext": "p_meretz"
     },
     {
       "id": "sarid",
       "name": "sarid",
       "kind": "person",
       "camp": "L",
-      "x": 1.3796,
+      "x": 0.3704,
       "y": 0.7739,
-      "ring": 2
+      "ring": 2,
+      "placement": "Led Meretz and served in the Knesset for Meretz and its predecessor, Ratz.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yossi_Sarid",
+      "placementContext": "p_meretz"
     },
     {
       "id": "svetlova",
       "name": "svetlova",
       "kind": "person",
       "camp": "L",
-      "x": 1.3437,
+      "x": 0.4063,
       "y": 0.8265,
-      "ring": 2
+      "ring": 2,
+      "placement": "Elected to the Knesset in 2015 on the Zionist Union list, in a slot allocated to Hatnua.",
+      "placementSource": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
+      "placementContext": "p_zu"
     },
     {
       "id": "blavatnik",
       "name": "blavatnik",
       "kind": "person",
       "camp": "R",
-      "x": 0.53,
+      "x": 1.22,
       "y": 0.74,
       "ring": 2,
-      "placement": "Shown here for his contribution to the 2017 Trump inaugural committee. His giving has also included Democrats."
+      "placement": "Contributed $1 million to Trump’s 2017 inaugural committee. His donations have also included Democrats. This placement records the displayed contribution.",
+      "placementSource": "https://en.wikipedia.org/wiki/Len_Blavatnik",
+      "placementContext": "f_trump"
     },
     {
       "id": "f_trump",
       "name": "f_trump",
       "kind": "party",
       "camp": "R",
-      "x": 0.34,
+      "x": 1.41,
       "y": 0.84,
       "ring": 1,
-      "placement": "US Republican political root in the Right camp."
+      "placement": "Donald Trump was elected US president as a Republican. The label here refers to the US Republican right.",
+      "placementSource": "https://en.wikipedia.org/wiki/Donald_Trump"
     },
     {
       "id": "ngo_s",
       "name": "Yesha Council",
       "kind": "organization",
       "camp": "NR",
-      "x": 1.14,
+      "x": 0.61,
       "y": 0.6584,
       "ring": null,
       "placement": "Near Right through its roots in Gush Emunim, the religious Zionist settlement movement.",
@@ -586,7 +749,7 @@
       "name": "Jewish Underground",
       "kind": "historical group",
       "camp": "NR",
-      "x": 1.14,
+      "x": 0.61,
       "y": 0.6077,
       "ring": null,
       "placement": "Historical group on the radical right, active from 1979 to 1984.",
@@ -597,7 +760,7 @@
       "name": "Ch12",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.4348,
+      "x": 1.3152,
       "y": 0.3742,
       "metric": "TV 15.2% '25 · web #2",
       "na": false,
@@ -612,7 +775,7 @@
       "name": "Ch14",
       "kind": "outlet",
       "camp": "R",
-      "x": 1.1537,
+      "x": 0.5963,
       "y": 0.1015,
       "metric": "TV 7.6% '25 · web #5",
       "na": false,
@@ -627,7 +790,7 @@
       "name": "Ch13",
       "kind": "outlet",
       "camp": "L",
-      "x": 1.303,
+      "x": 0.447,
       "y": 0.3798,
       "metric": "TV 5.9% '25",
       "na": false,
@@ -642,7 +805,7 @@
       "name": "i24",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.0796,
+      "x": 1.6704,
       "y": 0.0946,
       "metric": "TV 0.9% '25",
       "na": false,
@@ -657,7 +820,7 @@
       "name": "Kan",
       "kind": "outlet",
       "camp": "C",
-      "x": 0.2672,
+      "x": 1.4828,
       "y": 0.3774,
       "metric": "radio 936K/day TGI · TV top 3.5%",
       "na": false,
@@ -672,7 +835,7 @@
       "name": "Ch9",
       "kind": "outlet",
       "camp": "L",
-      "x": 1.674,
+      "x": 0.076,
       "y": 0.389,
       "metric": "n/a",
       "na": true,
@@ -683,7 +846,7 @@
       "name": "IH",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.6539,
+      "x": 1.0961,
       "y": 0.1087,
       "metric": "print 21.8% TGI '25",
       "na": false,
@@ -698,7 +861,7 @@
       "name": "Yedioth",
       "kind": "outlet",
       "camp": "C",
-      "x": 0.5851,
+      "x": 1.1649,
       "y": 0.3738,
       "metric": "print 16.1% TGI '25 · web #1",
       "na": false,
@@ -713,7 +876,7 @@
       "name": "Haaretz",
       "kind": "outlet",
       "camp": "L",
-      "x": 1.4541,
+      "x": 0.2959,
       "y": 0.3811,
       "metric": "print 4.3% TGI '25",
       "na": false,
@@ -728,7 +891,7 @@
       "name": "Maariv",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.8477,
+      "x": 0.9023,
       "y": 0.3828,
       "metric": "print 2.7% TGI '25 · web #4",
       "na": false,
@@ -743,7 +906,7 @@
       "name": "MakorRishon",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.7558,
+      "x": 0.9942,
       "y": 0.3813,
       "metric": "print 4.1% TGI '25",
       "na": false,
@@ -758,7 +921,7 @@
       "name": "Yated",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.7147,
+      "x": 1.0353,
       "y": 0.091,
       "metric": "n/a",
       "na": true,
@@ -769,7 +932,7 @@
       "name": "Hamodia",
       "kind": "outlet",
       "camp": "R",
-      "x": 1.674,
+      "x": 0.076,
       "y": 0.091,
       "metric": "n/a",
       "na": true,
@@ -780,7 +943,7 @@
       "name": "YomLeYom",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.3553,
+      "x": 1.3947,
       "y": 0.091,
       "metric": "n/a",
       "na": true,
@@ -791,7 +954,7 @@
       "name": "Walla",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.1826,
+      "x": 1.5674,
       "y": 0.1045,
       "metric": "web 25.2M/mo (SW est.)",
       "na": false,
@@ -806,7 +969,7 @@
       "name": "Arutz",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.9524,
+      "x": 0.7976,
       "y": 0.3826,
       "metric": "web 5.7M/mo (SW est.)",
       "na": false,
@@ -821,7 +984,7 @@
       "name": "Mida",
       "kind": "outlet",
       "camp": "R",
-      "x": 0.8264,
+      "x": 0.9236,
       "y": 0.091,
       "metric": "n/a",
       "na": true,
@@ -832,7 +995,7 @@
       "name": "Galatz",
       "kind": "outlet",
       "camp": "R",
-      "x": 1.3005,
+      "x": 0.4495,
       "y": 0.0995,
       "metric": "radio ~500K/day (TGI, est.)",
       "na": false,
@@ -847,7 +1010,7 @@
       "name": "El Haprat",
       "kind": "ngo",
       "camp": "NR",
-      "x": 0.8,
+      "x": 0.95,
       "y": 0.58,
       "ring": 1,
       "placement": "Near Right through its leadership. Likud activists served on its board and Ran Baratz, a former Netanyahu adviser, ran the nonprofit.",
@@ -858,7 +1021,7 @@
       "name": "Histadrut",
       "kind": "trade union",
       "camp": "NL",
-      "x": 0.8,
+      "x": 0.95,
       "y": 0.52,
       "ring": 1,
       "placement": "Near Left for its historical leadership ties to Labor, which lost control of the federation in 1994.",
@@ -869,7 +1032,7 @@
       "name": "Davar",
       "kind": "outlet",
       "camp": "",
-      "x": 1.05,
+      "x": 0.7,
       "y": 0.26,
       "na": true,
       "metric": "n/a",
@@ -881,7 +1044,7 @@
       "kind": "organization",
       "camp": "NC",
       "ring": 1,
-      "x": 0.95,
+      "x": 0.8,
       "y": 0.55,
       "placement": "Near Center through institute president Yohanan Plesner, a former Kadima MK. The institute is nonpartisan.",
       "placementSource": "https://en.wikipedia.org/wiki/Israel_Democracy_Institute"
@@ -892,30 +1055,41 @@
       "kind": "person",
       "camp": "NC",
       "ring": 2,
-      "x": 0.95,
-      "y": 0.58
+      "x": 0.8,
+      "y": 0.58,
+      "placement": "Became president of the nonpartisan Israel Democracy Institute after serving as a Kadima MK from 2007 to 2013.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yohanan_Plesner",
+      "placementContext": "idi"
     }
   ],
   "links": [
     {
       "s": "netanyahu",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Led Likud and served as prime minister as its leader.",
+      "src": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
     },
     {
       "s": "karhi",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Likud in the Knesset and served as communications minister.",
+      "src": "https://en.wikipedia.org/wiki/Shlomo_Karhi"
     },
     {
       "s": "kara",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Likud in the Knesset over four terms between 1999 and 2021.",
+      "src": "https://en.wikipedia.org/wiki/Ayoob_Kara"
     },
     {
       "s": "erdan",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Likud in the Knesset from 2003 to 2020.",
+      "src": "https://en.wikipedia.org/wiki/Gilad_Erdan"
     },
     {
       "s": "bismuth",
@@ -927,7 +1101,9 @@
     {
       "s": "bismuth",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Entered the Knesset on the Likud list in 2022.",
+      "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth"
     },
     {
       "s": "bardugo",
@@ -946,7 +1122,9 @@
     {
       "s": "bardugo",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Elected to the Knesset on the Likud list in 2026.",
+      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
     },
     {
       "s": "distel",
@@ -958,7 +1136,9 @@
     {
       "s": "distel",
       "t": "p_likud",
-      "type": "party"
+      "type": "party",
+      "word": "Served as a Likud MK and as public diplomacy minister.",
+      "src": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
     },
     {
       "s": "hefetz",
@@ -1007,7 +1187,7 @@
       "t": "netanyahu",
       "type": "staff",
       "word": "Headed public diplomacy in the Prime Minister’s Office.",
-      "src": "https://en.wikipedia.org/wiki/Ran_Baratz"
+      "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5"
     },
     {
       "s": "filber",
@@ -1026,7 +1206,9 @@
     {
       "s": "magal",
       "t": "p_by",
-      "type": "party"
+      "type": "party",
+      "word": "Served in the Knesset for The Jewish Home in 2015.",
+      "src": "https://en.wikipedia.org/wiki/Yinon_Magal"
     },
     {
       "s": "chetboun",
@@ -1038,7 +1220,9 @@
     {
       "s": "chetboun",
       "t": "p_by",
-      "type": "party"
+      "type": "party",
+      "word": "Joined The Jewish Home in 2012 and entered the 19th Knesset on its list.",
+      "src": "https://en.wikipedia.org/wiki/Yoni_Chetboun"
     },
     {
       "s": "orbach",
@@ -1050,7 +1234,9 @@
     {
       "s": "orbach",
       "t": "p_by",
-      "type": "party"
+      "type": "party",
+      "word": "Represented The Jewish Home in the Knesset and served as a cabinet minister.",
+      "src": "https://en.wikipedia.org/wiki/Uri_Orbach"
     },
     {
       "s": "glick",
@@ -1061,20 +1247,24 @@
     },
     {
       "s": "glick",
-      "t": "p_by",
-      "type": "party"
+      "t": "netanyahu",
+      "type": "staff",
+      "word": "Served as a foreign-policy adviser to Netanyahu.",
+      "src": "https://en.wikipedia.org/wiki/Caroline_Glick"
     },
     {
       "s": "riklin",
       "t": "Ch14",
       "type": "role",
       "word": "Anchor at Channel 14.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F"
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F_(%D7%90%D7%99%D7%A9_%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA)"
     },
     {
       "s": "riklin",
       "t": "p_by",
-      "type": "party"
+      "type": "candidacy",
+      "word": "Contested The Jewish Home primary before the election for the 20th Knesset and placed sixteenth. The tie is candidacy.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F_(%D7%90%D7%99%D7%A9_%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA)"
     },
     {
       "s": "sgal",
@@ -1086,7 +1276,9 @@
     {
       "s": "sgal",
       "t": "p_yb",
-      "type": "party"
+      "type": "party",
+      "word": "Served as a Yisrael Beiteinu MK in 2015.",
+      "src": "https://en.wikipedia.org/wiki/Sharon_Gal"
     },
     {
       "s": "ketzaleh",
@@ -1098,12 +1290,16 @@
     {
       "s": "ketzaleh",
       "t": "p_nu",
-      "type": "party"
+      "type": "party",
+      "word": "Led National Union from 2008 to 2012 and represented it in the Knesset.",
+      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
     },
     {
       "s": "eichler",
       "t": "p_utj",
-      "type": "party"
+      "type": "party",
+      "word": "An Agudat Yisrael member, Eichler represented the United Torah Judaism alliance in the Knesset.",
+      "src": "https://en.wikipedia.org/wiki/Yisrael_Eichler"
     },
     {
       "s": "p_shas",
@@ -1220,7 +1416,9 @@
     {
       "s": "ylapid",
       "t": "p_ya",
-      "type": "party"
+      "type": "party",
+      "word": "Founded and led Yesh Atid.",
+      "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
     },
     {
       "s": "shelah",
@@ -1232,12 +1430,16 @@
     {
       "s": "shelah",
       "t": "p_ya",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Yesh Atid in the Knesset from 2013 to 2020.",
+      "src": "https://en.wikipedia.org/wiki/Ofer_Shelah"
     },
     {
       "s": "bensasson",
       "t": "p_kad",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Kadima in the Knesset.",
+      "src": "https://en.wikipedia.org/wiki/Menahem_Ben-Sasson"
     },
     {
       "s": "shai",
@@ -1249,17 +1451,23 @@
     {
       "s": "shai",
       "t": "p_kad",
-      "type": "party"
+      "type": "party",
+      "word": "Entered the Knesset with Kadima in 2009. This placement records that term. He later joined Labor and became its nominee for diaspora affairs minister.",
+      "src": "https://en.wikipedia.org/wiki/Nachman_Shai"
     },
     {
       "s": "haimovich",
       "t": "p_bw",
-      "type": "party"
+      "type": "party",
+      "word": "Served as an MK from 2019 to 2021 with Israel Resilience, a member of the Blue and White alliance.",
+      "src": "https://en.wikipedia.org/wiki/Miki_Haimovich"
     },
     {
       "s": "tlapid",
       "t": "p_shin",
-      "type": "party"
+      "type": "party",
+      "word": "Led Shinui and represented it in the Knesset.",
+      "src": "https://en.wikipedia.org/wiki/Tommy_Lapid"
     },
     {
       "s": "even",
@@ -1278,7 +1486,9 @@
     {
       "s": "yachimovich",
       "t": "p_labor",
-      "type": "party"
+      "type": "party",
+      "word": "Led the Israeli Labor Party from 2011 to 2013.",
+      "src": "https://en.wikipedia.org/wiki/Shelly_Yachimovich"
     },
     {
       "s": "michaeli",
@@ -1290,7 +1500,9 @@
     {
       "s": "michaeli",
       "t": "p_labor",
-      "type": "party"
+      "type": "party",
+      "word": "Represented Labor in the Knesset and led the party.",
+      "src": "https://en.wikipedia.org/wiki/Merav_Michaeli"
     },
     {
       "s": "bensimon",
@@ -1302,17 +1514,23 @@
     {
       "s": "bensimon",
       "t": "p_labor",
-      "type": "party"
+      "type": "party",
+      "word": "Joined Labor before the 2009 election and served as a Labor MK.",
+      "src": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon"
     },
     {
       "s": "rosenthal",
       "t": "p_labor",
-      "type": "party"
+      "type": "party",
+      "word": "Was elected on the Labor list in 2013 and subsequently represented the Zionist Union alliance.",
+      "src": "https://en.wikipedia.org/wiki/Mickey_Rosenthal"
     },
     {
       "s": "bahloul",
       "t": "p_labor",
-      "type": "party"
+      "type": "party",
+      "word": "Joined Labor in 2014 and was elected on the Zionist Union list in 2015.",
+      "src": "https://en.wikipedia.org/wiki/Zouheir_Bahloul"
     },
     {
       "s": "horowitz",
@@ -1324,7 +1542,9 @@
     {
       "s": "horowitz",
       "t": "p_meretz",
-      "type": "party"
+      "type": "party",
+      "word": "Led Meretz and represented the party in the Knesset.",
+      "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
     },
     {
       "s": "sarid",
@@ -1336,7 +1556,9 @@
     {
       "s": "sarid",
       "t": "p_meretz",
-      "type": "party"
+      "type": "party",
+      "word": "Led Meretz and served in the Knesset for Meretz and its predecessor, Ratz.",
+      "src": "https://en.wikipedia.org/wiki/Yossi_Sarid"
     },
     {
       "s": "svetlova",
@@ -1348,7 +1570,9 @@
     {
       "s": "svetlova",
       "t": "p_zu",
-      "type": "party"
+      "type": "party",
+      "word": "Elected to the Knesset in 2015 on the Zionist Union list, in a slot allocated to Hatnua.",
+      "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova"
     },
     {
       "s": "blavatnik",
@@ -1452,21 +1676,21 @@
   "camps": [
     {
       "id": "R",
-      "cx": 0.33,
+      "cx": 1.42,
       "cy": 0.79,
       "r": 0.28,
       "title": "RIGHT CAMP - Likud & allies"
     },
     {
       "id": "C",
-      "cx": 0.95,
+      "cx": 0.8,
       "cy": 0.84,
       "r": 0.155,
       "title": "CENTER - Yesh Atid / Kadima / B&W"
     },
     {
       "id": "L",
-      "cx": 1.42,
+      "cx": 0.33,
       "cy": 0.84,
       "r": 0.165,
       "title": "LEFT - Labor / Meretz / ZU"
@@ -1474,7 +1698,7 @@
     {
       "id": "NR",
       "parent": "R",
-      "cx": 0.38,
+      "cx": 1.37,
       "cy": 0.355,
       "r": 0.095,
       "title": "Right · NGOs & groups"
@@ -1482,7 +1706,7 @@
     {
       "id": "NC",
       "parent": "C",
-      "cx": 0.95,
+      "cx": 0.8,
       "cy": 0.55,
       "r": 0.073,
       "title": "Center · NGOs & groups"
@@ -1490,10 +1714,17 @@
     {
       "id": "NL",
       "parent": "L",
-      "cx": 1.42,
+      "cx": 0.33,
       "cy": 0.55,
       "r": 0.068,
       "title": "Left · NGOs & groups"
+    },
+    {
+      "id": "U",
+      "cx": 0.81,
+      "cy": 0.24,
+      "r": 0.105,
+      "title": "Camp unassigned"
     }
   ]
 }
