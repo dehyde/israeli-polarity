@@ -1,10 +1,16 @@
 # Israeli media ties map
 
-A private static app built with HTML, SVG, CSS and JavaScript. The app loads its four CSVs on each visit and fetches no external resources to draw the map. Citation links open on selection.
+Open `index.html` or `interactive.html` for the interactive map. Both contain the same snapshot of `data/map.json` and the outlet logos. Each outlet’s detail panel links to its logo source. Drag a shaded camp to move its rings and members. Drag the white background to pan. Reset layout restores the initial positions.
+
+Political groups appear as roots. The source and wording on an outlet link distinguish a publishing relationship from a connection through a named person. Foreign actors appear alongside their documented political connections. The original input is preserved in `data/netdata.json`.
+
+## Original CSV map
+
+Open `static.html` for the original CSV visualization. It is a static app built with HTML, SVG, CSS and JavaScript. The app loads its four CSVs on each visit and fetches no external resources to draw the map. Citation links open on selection.
 
 ## Run locally
 
-From this directory run `python3 -m http.server 3000 --bind 127.0.0.1`, then visit `http://127.0.0.1:3000/`. To update the dataset, replace the four UTF-8 CSVs under `data/` and reload. **Open CSVs** also accepts the four originals with their prefixed and suffixed filenames and loads them in browser memory.
+From this directory run `python3 -m http.server 3000 --bind 127.0.0.1`, then visit `http://127.0.0.1:3000/static.html`. To update the dataset, replace the four UTF-8 CSVs under `data/` and reload. **Open CSVs** also accepts the four originals with their prefixed and suffixed filenames and loads them in browser memory.
 
 ## CSV columns
 
