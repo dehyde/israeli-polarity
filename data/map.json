@@ -1600,6 +1600,460 @@
       "y": 0.24,
       "placement": "Published Israel Hayom and supported US Republican campaigns. The displayed records leave her Israeli political camp unassigned.",
       "placementSource": "https://en.wikipedia.org/wiki/Miriam_Adelson"
+    },
+    {
+      "id": "nonprofit972",
+      "name": "972 – Advancement of Citizen Journalism",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Israeli and Palestinian journalists founded the publishing nonprofit (registration 580546307) in 2011. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.972citizenjournalism.org/en/"
+    },
+    {
+      "id": "justvision",
+      "name": "Just Vision",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Co-founded and co-publishes the Hebrew-language newsroom Local Call. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://justvision.org/localcall"
+    },
+    {
+      "id": "shakuf_assoc",
+      "name": "Shakuf nonprofit · Independent Journalism Union",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Shakuf lists the union’s legal entity as association 580489540. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://shakuf.co.il/terms"
+    },
+    {
+      "id": "seventh_assoc",
+      "name": "The Seventh Eye nonprofit",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The Seventh Eye identifies its operating-rights holder as registered association 580605244. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.the7eye.org.il/about"
+    },
+    {
+      "id": "management_media",
+      "name": "College of Management Academic Studies · School of Media",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The Seventh Eye credits the school with helping finance its website from 2010 through 2012. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.the7eye.org.il/about"
+    },
+    {
+      "id": "Magazine972",
+      "name": "+972 Magazine",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.4,
+      "y": 0.18,
+      "metric": "224.3K estimated worldwide visits · 972mag.com · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 224300.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/972mag.com/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, 972mag.com received an estimated 224.3K visits worldwide"
+      }
+    },
+    {
+      "id": "LocalCall",
+      "name": "Local Call (Sikha Mekomit)",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.63,
+      "y": 0.18,
+      "metric": "81K estimated worldwide visits · mekomit.co.il · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 81000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/mekomit.co.il/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, mekomit.co.il received an estimated 81K visits worldwide"
+      }
+    },
+    {
+      "id": "SeventhEye",
+      "name": "The Seventh Eye",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8600000000000001,
+      "y": 0.18,
+      "metric": "185.6K estimated worldwide visits · the7eye.org.il · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 185600.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/the7eye.org.il/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, the7eye.org.il received an estimated 185.6K visits worldwide"
+      }
+    },
+    {
+      "id": "Shakuf",
+      "name": "Shakuf",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.09,
+      "y": 0.18,
+      "metric": "48.3K estimated worldwide visits · shakuf.co.il · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 48300.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/shakuf.co.il/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, shakuf.co.il received an estimated 48.3K visits worldwide"
+      }
+    },
+    {
+      "id": "HottestPlace",
+      "name": "The Hottest Place in Hell",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.32,
+      "y": 0.18,
+      "metric": "50.3K estimated worldwide visits · ha-makom.co.il · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 50300.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/ha-makom.co.il/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, ha-makom.co.il received an estimated 50.3K visits worldwide"
+      }
+    },
+    {
+      "id": "zmanei",
+      "name": "Zmanei Yisrael",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Corporate registration name disclosed by The Times of Israel. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.timesofisrael.com/about/"
+    },
+    {
+      "id": "d_horovitz",
+      "name": "David Horovitz",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Co-founded The Times of Israel and was its founding editor. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.timesofisrael.com/about/"
+    },
+    {
+      "id": "s_klarman",
+      "name": "Seth Klarman",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Co-founded The Times of Israel as its capital partner. The source establishes no Israeli party affiliation.",
+      "placementSource": "https://www.timesofisrael.com/about/"
+    },
+    {
+      "id": "TimesIL",
+      "name": "The Times of Israel",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.55,
+      "y": 0.38,
+      "na": false,
+      "audience": {
+        "value": 16800000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/timesofisrael.com/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, timesofisrael.com received an estimated 16.8M visits worldwide"
+      },
+      "metric": "16.8M estimated worldwide visits · timesofisrael.com · Nov 2026"
+    },
+    {
+      "id": "Zman",
+      "name": "Zman Yisrael",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.65,
+      "y": 0.38,
+      "na": false,
+      "audience": {
+        "value": 550600.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/zman.co.il/",
+        "unit": "estimated worldwide visits",
+        "period": "November 2026",
+        "population": "Worldwide visits to the named domain",
+        "estimate": true,
+        "excerpt": "In November 2026, zman.co.il received an estimated 550.6K visits worldwide"
+      },
+      "metric": "550.6K estimated worldwide visits · zman.co.il · Nov 2026"
+    },
+    {
+      "id": "Calcalist",
+      "name": "Calcalist",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.5,
+      "y": 0.33,
+      "na": false,
+      "metric": "6.3M estimated worldwide visits · calcalist.co.il · Nov 2026",
+      "audience": {
+        "value": 6300000,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/calcalist.co.il/",
+        "period": "2026-11",
+        "unit": "estimated website visits",
+        "population": "Worldwide visits to calcalist.co.il",
+        "estimate": true,
+        "excerpt": "In November 2026, calcalist.co.il received an estimated 6.3M visits worldwide"
+      }
+    },
+    {
+      "id": "CTech",
+      "name": "CTech",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.67,
+      "y": 0.33,
+      "na": false,
+      "metric": "941.2K estimated worldwide visits · calcalistech.com · Nov 2026",
+      "audience": {
+        "value": 941200,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/calcalistech.com/",
+        "period": "2026-11",
+        "unit": "estimated website visits",
+        "population": "Worldwide visits to calcalistech.com",
+        "estimate": true,
+        "excerpt": "In November 2026, calcalistech.com received an estimated 941.2K visits worldwide"
+      }
+    },
+    {
+      "id": "Mynet",
+      "name": "mynet",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8400000000000001,
+      "y": 0.33,
+      "na": false,
+      "metric": "278.4K estimated worldwide visits · mynet.co.il · Nov 2026",
+      "audience": {
+        "value": 278400,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/mynet.co.il/",
+        "period": "2026-11",
+        "unit": "estimated website visits",
+        "population": "Worldwide visits to mynet.co.il",
+        "estimate": true,
+        "excerpt": "In November 2026, mynet.co.il received an estimated 278.4K visits worldwide"
+      }
+    },
+    {
+      "id": "TheMarker",
+      "name": "TheMarker",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.01,
+      "y": 0.33,
+      "na": false,
+      "metric": "3.8M estimated worldwide visits · themarker.com · Nov 2026",
+      "audience": {
+        "value": 3800000,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/themarker.com/",
+        "period": "2026-11",
+        "unit": "estimated website visits",
+        "population": "Worldwide visits to themarker.com",
+        "estimate": true,
+        "excerpt": "In November 2026, themarker.com received an estimated 3.8M visits worldwide"
+      }
+    },
+    {
+      "id": "haaretz_group",
+      "name": "Haaretz Newspaper Publishing Ltd.",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Identified in the publication’s terms as its operating company. Israeli political affiliation unassigned.",
+      "placementSource": "https://www.themarker.com/misc/terms-of-use"
+    },
+    {
+      "id": "local_media_holdings",
+      "name": "Local Media Holdings Ltd.",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Identified in the publication’s terms as its operating company. Israeli political affiliation unassigned.",
+      "placementSource": "https://www.mynet.co.il/article/r1luag1oizg"
+    },
+    {
+      "id": "bassam_jaber",
+      "name": "Bassam Jaber",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.85,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The 2022 ownership record identifies Jaber as the head of Panorama Group. His media holdings are recorded here.",
+      "placementSource": "https://www.globes.co.il/news/article.aspx?did=1001418665"
+    },
+    {
+      "id": "panorama_group",
+      "name": "Panorama Media Group",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.755,
+      "y": 0.22,
+      "ring": null,
+      "placement": "Panorama Media Group operates Panet and publishes the Panorama weekly.",
+      "placementSource": "https://panet.com/about"
+    },
+    {
+      "id": "Panet",
+      "name": "Panet",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.42,
+      "y": 0.13,
+      "na": false,
+      "metric": "462.8K estimated worldwide visits · panet.com · Nov 2026",
+      "audience": {
+        "value": 462800,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/panet.com/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to panet.com",
+        "estimate": true,
+        "excerpt": "In November 2026, panet.com received an estimated 462.8K visits worldwide"
+      }
+    },
+    {
+      "id": "Panorama",
+      "name": "Panorama weekly",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.35,
+      "y": 0.13,
+      "na": false,
+      "metric": "26% read in the preceding week · Arab society in Israel, age 15+ · August 2022",
+      "audience": {
+        "value": 26,
+        "medium": "Arab print survey 2022",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=26",
+        "unit": "read or browsed in the preceding week (%)",
+        "period": "August 2022",
+        "population": "Arab society in Israel, age 15+, excluding East Jerusalem. Representative sample of 1,000.",
+        "estimate": false,
+        "excerpt": "פנורמה 26%"
+      }
+    },
+    {
+      "id": "HalaTV",
+      "name": "Hala TV",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.29,
+      "y": 0.13,
+      "na": false,
+      "metric": "26% watched at least five minutes weekly · Arab society in Israel, age 15+ · August 2022",
+      "audience": {
+        "value": 26,
+        "medium": "Arab TV survey 2022",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=39",
+        "unit": "watched at least five minutes weekly (%)",
+        "period": "August 2022",
+        "population": "Arab society in Israel, age 15+, excluding East Jerusalem. Representative sample of 1,000.",
+        "estimate": false,
+        "excerpt": "26% … הלא טיווי"
+      }
+    },
+    {
+      "id": "Mishpacha",
+      "name": "Mishpacha",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.2,
+      "y": 0.45,
+      "na": true,
+      "metric": "n/a",
+      "audience": null
+    },
+    {
+      "id": "KolChai",
+      "name": "Kol Chai",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.38,
+      "y": 0.45,
+      "na": false,
+      "metric": "4.6% radio exposure · TGI 2025",
+      "audience": {
+        "value": 4.6,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/research/news/article/1101449",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "רדיו קול חי 4.6%, רדיו קול חי מיוזיק 5.1%"
+      }
+    },
+    {
+      "id": "paley",
+      "name": "Eli Paley",
+      "kind": "person",
+      "camp": "U",
+      "ring": null,
+      "x": 1.03,
+      "y": 0.62,
+      "placement": "Publisher and owner of the Mishpacha media group. The reviewed sources establish his publishing role and give no party affiliation.",
+      "placementSource": "https://mishpacha.com/about-us/"
     }
   ],
   "links": [
@@ -3442,6 +3896,473 @@
       "type": "donation",
       "word": "Supported Donald Trump’s US presidential campaigns.",
       "src": "https://en.wikipedia.org/wiki/Miriam_Adelson"
+    },
+    {
+      "s": "nonprofit972",
+      "t": "Magazine972",
+      "type": "publisher",
+      "word": "The nonprofit reports operating the English-language +972 Magazine since 2011.",
+      "src": "https://www.972citizenjournalism.org/en/",
+      "evidenceSources": [
+        "https://www.972mag.com/how-we-are-funded/"
+      ]
+    },
+    {
+      "s": "nonprofit972",
+      "t": "LocalCall",
+      "type": "publisher",
+      "word": "Co-founded Local Call with Just Vision in 2014. Both organizations identify themselves as its co-publishers.",
+      "src": "https://www.972citizenjournalism.org/en/",
+      "evidenceSources": [
+        "https://www.mekomit.co.il/about/",
+        "https://justvision.org/localcall"
+      ]
+    },
+    {
+      "s": "justvision",
+      "t": "LocalCall",
+      "type": "publisher",
+      "word": "Co-founded and co-publishes the Hebrew-language Local Call with 972 – Advancement of Citizen Journalism.",
+      "src": "https://justvision.org/localcall",
+      "evidenceSources": [
+        "https://www.972citizenjournalism.org/en/",
+        "https://www.mekomit.co.il/about/"
+      ]
+    },
+    {
+      "s": "idi",
+      "t": "SeventhEye",
+      "type": "own",
+      "word": "Financed the original print magazine, first published in 1996, and the website at its launch in 2008. The site moved to a separate nonprofit in April 2015.",
+      "src": "https://www.the7eye.org.il/about",
+      "evidenceSources": []
+    },
+    {
+      "s": "management_media",
+      "t": "SeventhEye",
+      "type": "own",
+      "word": "The College of Management Academic Studies’ School of Media helped finance the website in 2010–2012.",
+      "src": "https://www.the7eye.org.il/about",
+      "evidenceSources": []
+    },
+    {
+      "s": "seventh_assoc",
+      "t": "SeventhEye",
+      "type": "publisher",
+      "word": "Took over operation on April 1, 2015. The outlet identifies this association as the holder of the operating rights and records the subsequent license to Shakuf.",
+      "src": "https://www.the7eye.org.il/about",
+      "evidenceSources": []
+    },
+    {
+      "s": "shakuf_assoc",
+      "t": "SeventhEye",
+      "type": "publisher",
+      "word": "Operates the site under a license from The Seventh Eye nonprofit effective January 1, 2021.",
+      "src": "https://www.the7eye.org.il/about",
+      "evidenceSources": [
+        "https://shakuf.co.il/terms"
+      ]
+    },
+    {
+      "s": "shakuf_assoc",
+      "t": "Shakuf",
+      "type": "publisher",
+      "word": "Shakuf’s terms identify this site as the official website of the Independent Journalism Union, registered as Shakuf (580489540).",
+      "src": "https://shakuf.co.il/terms",
+      "evidenceSources": [
+        "https://shakuf.co.il/english"
+      ]
+    },
+    {
+      "s": "shakuf_assoc",
+      "t": "HottestPlace",
+      "type": "role",
+      "word": "The outlet says it joined the union in 2022 and shares management and a financing model with Shakuf and The Seventh Eye. The three newsrooms retain editorial independence.",
+      "src": "https://www.ha-makom.co.il/about/",
+      "evidenceSources": [
+        "https://shakuf.co.il/terms"
+      ]
+    },
+    {
+      "s": "zmanei",
+      "t": "TimesIL",
+      "type": "publisher",
+      "word": "The Times of Israel identifies Zmanei Yisrael as its corporate registration name in Israel.",
+      "src": "https://www.timesofisrael.com/about/",
+      "evidenceSources": []
+    },
+    {
+      "s": "zmanei",
+      "t": "Zman",
+      "type": "publisher",
+      "word": "Zman Yisrael describes itself as the Hebrew news site of The Times of Israel and dates its launch to May 2019.",
+      "src": "https://www.zman.co.il/about/",
+      "evidenceSources": [
+        "https://www.timesofisrael.com/about/"
+      ]
+    },
+    {
+      "s": "d_horovitz",
+      "t": "TimesIL",
+      "type": "role",
+      "word": "Helped establish The Times of Israel in 2012 and served as its founding editor.",
+      "src": "https://www.timesofisrael.com/about/",
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/David_Horovitz"
+      ]
+    },
+    {
+      "s": "d_horovitz",
+      "t": "JPost",
+      "type": "role",
+      "word": "Was editor-in-chief of The Jerusalem Post before launching The Times of Israel in 2012.",
+      "src": "https://en.wikipedia.org/wiki/David_Horovitz",
+      "evidenceSources": []
+    },
+    {
+      "s": "s_klarman",
+      "t": "TimesIL",
+      "type": "own",
+      "word": "The newspaper identifies Klarman as its founding capital partner in 2012. It gives no share percentage.",
+      "src": "https://www.timesofisrael.com/about/",
+      "evidenceSources": []
+    },
+    {
+      "s": "yedioth_group",
+      "t": "Calcalist",
+      "type": "publisher",
+      "word": "Yedioth Ahronoth Ltd. operates Calcalist’s news site and apps. The group also publishes the financial newspaper.",
+      "period": "Newspaper launched 2008; group role confirmed April 2026 and in the current terms.",
+      "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+      "evidence": [
+        {
+          "url": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+          "date": "Live December 2026",
+          "excerpt": "כלכליסט ו- CTECH המופעלות ומנוהלות על ידי ידיעות אחרונות בע\"מ"
+        },
+        {
+          "url": "https://www.calcalist.co.il/local_news/article/s17egvk0bx",
+          "date": "2026-04-29",
+          "excerpt": "מנכ\"לית קבוצת ידיעות אחרונות ענבל סימנטוב-חביב מסרה כי \"הנהלת הקבוצה מודה ליואל על תרומתו המשמעותית להצלחת כלכליסט"
+        },
+        {
+          "url": "https://www.the7eye.org.il/189138",
+          "date": "2016-01-16",
+          "excerpt": "ההשוואה לאתר ynet, אף הוא מקבוצת \"ידיעות אחרונות\", גורמת לאתר \"כלכליסט\" להיראות ככליל השלמות כמעט."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.calcalist.co.il/local_news/article/s17egvk0bx",
+        "https://www.the7eye.org.il/189138"
+      ]
+    },
+    {
+      "s": "yedioth_group",
+      "t": "CTech",
+      "type": "publisher",
+      "word": "Yedioth Ahronoth Ltd. operates CTech, the English-language technology site launched by Calcalist in November 2017.",
+      "period": "Launched 2017-11-06; current platform terms.",
+      "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+      "evidence": [
+        {
+          "url": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+          "date": "Live December 2026",
+          "excerpt": "כלכליסט ו- CTECH המופעלות ומנוהלות על ידי ידיעות אחרונות בע\"מ"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctech/articles/0,7340,L-3724377,00.html",
+          "date": "2017-11-06",
+          "excerpt": "Calcalist Launches English-Language Site Dedicated to Israeli Tech News"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/tech-leaders-james-spiro-journalist-ctech/",
+          "date": "2021-08-29, Times of Israel contributor interview",
+          "excerpt": "CTech is the English branch of Calcalist and was founded in 2017."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.calcalistech.com/ctech/articles/0,7340,L-3724377,00.html",
+        "https://blogs.timesofisrael.com/tech-leaders-james-spiro-journalist-ctech/"
+      ]
+    },
+    {
+      "s": "yedioth_group",
+      "t": "Mynet",
+      "type": "publisher",
+      "word": "Yedioth founded mynet in 2008 as the digital arm of its local papers. It announced the end of its operation in 2025.",
+      "period": "Former relationship. End announced 2025-11-09; a different operator is documented by 2026-08-11.",
+      "src": "https://www.mynet.co.il/article/behzg4vh4",
+      "evidence": [
+        {
+          "url": "https://www.mynet.co.il/article/behzg4vh4",
+          "date": "2026-08-14",
+          "excerpt": "רשת mynet הוקמה בשנת 2008 על ידי קבוצת \"ידיעות אחרונות\", כזרוע הדיגיטלית של רשת המקומונים שלה."
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001525874",
+          "date": "2025-11-09",
+          "excerpt": "הנהלת \"ידיעות אחרונות\" הודיעה לעובדי רשת המקומונים שלה, mynet, על ההחלטה לסגור את הפעילות עד סוף השנה."
+        },
+        {
+          "url": "https://www.mynet.co.il/article/r1luag1oizg",
+          "date": "2026-08-11",
+          "excerpt": "האתר מופעל ומנוהל על ידי חברת מדיה מקומית אחזקות בע\"מ"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001525874",
+        "https://www.mynet.co.il/article/r1luag1oizg"
+      ]
+    },
+    {
+      "s": "local_media_holdings",
+      "t": "Mynet",
+      "type": "publisher",
+      "word": "Local Media Holdings Ltd. operates mynet under the site’s August 2026 terms.",
+      "period": "2026-08; exact transfer date and shareholdings not established.",
+      "src": "https://www.mynet.co.il/article/r1luag1oizg",
+      "evidence": [
+        {
+          "url": "https://www.mynet.co.il/article/r1luag1oizg",
+          "date": "2026-08-11",
+          "excerpt": "האתר מופעל ומנוהל על ידי חברת מדיה מקומית אחזקות בע\"מ"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001525874",
+          "date": "2025-11-09",
+          "excerpt": "הנהלת \"ידיעות אחרונות\" הודיעה לעובדי רשת המקומונים שלה, mynet, על ההחלטה לסגור את הפעילות עד סוף השנה."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001525874"
+      ]
+    },
+    {
+      "s": "haaretz_group",
+      "t": "TheMarker",
+      "type": "publisher",
+      "word": "Haaretz Newspaper Publishing Ltd. owns and operates TheMarker’s site. TheMarker is also the group’s business newspaper.",
+      "period": "2025-08 terms, print title independently confirmed April 2026.",
+      "src": "https://www.themarker.com/misc/terms-of-use",
+      "evidence": [
+        {
+          "url": "https://www.themarker.com/misc/terms-of-use",
+          "date": "2025-08-17",
+          "excerpt": "הוצאת עתון הארץ בע\"מ (להלן: \"החברה\") היא הבעלים והמפעילה של האתרים."
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001541101",
+          "date": "2026-04-27",
+          "excerpt": "עיתון דה מרקר מקבוצת הארץ נמצא בתחרות עם גלובס"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001541101"
+      ]
+    },
+    {
+      "s": "haaretz_group",
+      "t": "Haaretz",
+      "type": "publisher",
+      "word": "Haaretz Newspaper Publishing Ltd. owns and operates the Haaretz Hebrew website.",
+      "period": "Corporate terms updated 2025-08-17 govern both sites.",
+      "src": "https://www.themarker.com/misc/terms-of-use",
+      "evidence": [
+        {
+          "url": "https://www.themarker.com/misc/terms-of-use",
+          "date": "2025-08-17",
+          "excerpt": "הוצאת עתון הארץ בע\"מ (להלן: \"החברה\") היא הבעלים והמפעילה של האתרים."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "bassam_jaber",
+      "t": "panorama_group",
+      "type": "own",
+      "word": "Globes identified Bassam Jaber as owner of Panorama Media Group in July 2022.",
+      "date": "2022-07-23",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "excerpt": "בעלי פנורמה, קבוצת התקשורת הגדולה במגזר הערבי, הכוללת את ערוץ הלא TV, אתר פאנט ועיתון 'פנורמה'"
+        },
+        {
+          "url": "https://www.the7eye.org.il/473508",
+          "excerpt": "כלי התקשורת שבבעלות קבוצת פנורמה של באסם ג'אבר"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.the7eye.org.il/473508"
+      ]
+    },
+    {
+      "s": "panorama_group",
+      "t": "Panet",
+      "type": "publisher",
+      "word": "Panorama Media Group operates Panet. Its ownership was documented in 2022 and the website identifies the group as its operator.",
+      "date": "2022-07-23; publisher disclosure inspected 2026-12-09",
+      "src": "https://panet.com/about",
+      "evidence": [
+        {
+          "url": "https://panet.com/about",
+          "excerpt": "مشغل موقع بانيت – هي مجموعة بانوراما"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "excerpt": "בעלי פנורמה, קבוצת התקשורת הגדולה במגזר הערבי, הכוללת את ערוץ הלא TV, אתר פאנט ועיתון 'פנורמה'"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001418665"
+      ]
+    },
+    {
+      "s": "panorama_group",
+      "t": "Panorama",
+      "type": "publisher",
+      "word": "Panorama Media Group publishes the Panorama weekly. Panet published its December 4, 2026 edition.",
+      "date": "2022-07-23; 2026-12-04",
+      "src": "https://panet.com/about",
+      "evidence": [
+        {
+          "url": "https://panet.com/about",
+          "excerpt": "مجموعة بانوراما ، التي تصدر الصحيفة العربية الاسبوعية"
+        },
+        {
+          "url": "https://panet.com/story/4317637",
+          "excerpt": "ننشر لزوار موقع بانيت الكرام العدد الجديد من صحيفة بانوراما"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "excerpt": "בעלי פנורמה, קבוצת התקשורת הגדולה במגזר הערבי, הכוללת את ערוץ הלא TV, אתר פאנט ועיתון 'פנורמה'"
+        }
+      ],
+      "evidenceSources": [
+        "https://panet.com/story/4317637",
+        "https://www.globes.co.il/news/article.aspx?did=1001418665"
+      ]
+    },
+    {
+      "s": "bassam_jaber",
+      "t": "HalaTV",
+      "type": "own",
+      "word": "The regulator approved Jaber’s controlling stake in 2015. In July 2022 he said he had bought all the shares and was Hala TV’s sole owner.",
+      "date": "2015-03-12; 2022-07-23",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "excerpt": "החלטתי להציל אותו ולרכוש את כלל המניות. כבעלים יחיד"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001018301",
+          "excerpt": "יהפוך ג'אבר לבעל השליטה בערוץ עם 82.58%"
+        },
+        {
+          "url": "https://www.the7eye.org.il/473508",
+          "excerpt": "ערוץ הטלוויזיה הנצפה ביותר בקרב החברה הערבית בישראל הוא \"הלא TV\" של ג'אבר"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001018301",
+        "https://www.the7eye.org.il/473508"
+      ]
+    },
+    {
+      "s": "eichler",
+      "t": "Mishpacha",
+      "type": "role",
+      "word": "Wrote a regular column for the Hebrew weekly Mishpacha.",
+      "period": "Historical role; first and final issues were not established.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+          "date": "Biographical account, retrieved 2026-12-09",
+          "excerpt": "בנוסף, היה בעל טור קבוע בשבועון \"משפחה\"."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "eichler",
+      "t": "KolChai",
+      "type": "role",
+      "word": "Hosted Knesset Yisrael, a daily current-affairs program on Kol Chai.",
+      "period": "Several years; part of the early station team after its 1996 launch. Program start and end dates are unverified.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+          "date": "Biographical account, retrieved 2026-12-09",
+          "excerpt": "במשך מספר שנים הגיש ברדיו קול חי את \"כנסת ישראל\", תוכנית יומית העוסקת באקטואליה, ובה הציג את דעותיו."
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95_%D7%A7%D7%95%D7%9C_%D7%97%D7%99",
+          "date": "Station history, retrieved 2026-12-09",
+          "excerpt": "שאר המניות התחלקו בין חמישה עיתונאים ושדרים שהיו הגרעין שהוביל את התחנה בתחילת דרכה. הרב ישראל אייכלר, אורי אורבך, מנחם מיכלסון, נחום עידו ומנהל התחנה שאול מייזליש."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95_%D7%A7%D7%95%D7%9C_%D7%97%D7%99"
+      ]
+    },
+    {
+      "s": "orbach",
+      "t": "KolChai",
+      "type": "role",
+      "word": "Co-hosted a Kol Chai current-affairs program with Menachem Michelson. A 2004 labor-court report documents the broadcast and their departure.",
+      "period": "Former role, before September 2004; exact broadcast end date unconfirmed.",
+      "src": "https://www.inn.co.il/news/88069",
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/news/88069",
+          "date": "2004-09-05",
+          "excerpt": "השניים, שהגישו בעבר משדר אקטואליה משותף בתחנה, נטשו את המשדר לאחר שמנהל התוכניות שם קטע בעיצומו שיר שהשמיעו"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "mirilashvili",
+      "t": "KolChai",
+      "type": "own",
+      "word": "Owned the group operating Kol Chai at the time of the 2020 radio-franchise tender.",
+      "period": "Documented September 16, 2020; a subsequent joint-franchise proposal precludes a continuous sole-ownership claim.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001343032",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001343032",
+          "date": "2020-09-16",
+          "excerpt": "הראשונה בבעלותו של המיליונר יצחק מיראלשווילי המפעילה כיום את התחנה."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "paley",
+      "t": "Mishpacha",
+      "type": "publisher",
+      "word": "Mishpacha names Eli Paley as publisher. He remained active chairman and owner of the publishing group after stepping down as CEO in 2013.",
+      "period": "Publisher identified by the outlet; change of executive role in 2013.",
+      "src": "https://mishpacha.com/about-us/",
+      "evidence": [
+        {
+          "url": "https://mishpacha.com/about-us/",
+          "date": "Publisher history, retrieved 2026-12-09",
+          "excerpt": "Publisher Eli Paley and editor Rabbi Moshe Grylak launched a phenomenon"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99_%D7%A4%D7%9C%D7%90%D7%99",
+          "date": "Biographical account, retrieved 2026-12-09",
+          "excerpt": "ופלאי נותר יו\"ר פעיל והבעלים של קבוצת התקשורת \"משפחה\"."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99_%D7%A4%D7%9C%D7%90%D7%99"
+      ]
     }
   ],
   "camps": [
@@ -3494,7 +4415,7 @@
       "id": "U",
       "cx": 0.81,
       "cy": 0.24,
-      "r": 0.105,
+      "r": 0.1453459112648044,
       "title": "Unassigned"
     }
   ]
