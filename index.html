@@ -86,7 +86,7 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
     </div>
     <canvas id="map" aria-label="Network overview" aria-describedby="hint">Use the Find a node menu to explore ties.</canvas>
   </section>
-  <details class="information"><summary>About the map and legend</summary><p>Outlet lines show direct work, editorial or advisory roles, publishing, ownership and funding. Each political camp has a neighboring circle for NGOs and groups. Select a group to see the documented basis for its placement. Political and group ties connect people to their organizations. Follow those links to trace indirect connections. Outlets float toward the people and organizations they are directly tied to. Each displayed outlet tie carries equal weight. Outlet bubbles use native audience metrics, comparable within each medium only. Estimates are marked. N/a means no audited public figure.</p>
+  <details class="information"><summary>About the map and legend</summary><p>Outlet lines show direct work, editorial or advisory roles, publishing, ownership and funding. Each political camp has a neighboring circle for NGOs and groups. Select a group to see the documented basis for its placement. Political and group ties connect people to their organizations. Follow those links to trace indirect connections. Outlets float toward the people and organizations they are directly tied to. Each displayed outlet tie carries equal weight. Circle radius is proportional to audience within each medium. TV uses ratings, print uses exposure, radio uses daily listeners and web uses monthly visits. The largest measured outlet in each medium has the same radius. A logo alone means audience data is unavailable. Estimates are marked.</p>
   <div class="legends">
     <section aria-labelledby="types-label">
       <h2 id="types-label">Line types</h2>
@@ -719,9 +719,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.4348,
       "y": 0.3742,
-      "r": 0.0308,
       "metric": "TV 15.2% '25 · web #2",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 15.2,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Ch14",
@@ -730,9 +734,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 1.1537,
       "y": 0.1015,
-      "r": 0.0265,
       "metric": "TV 7.6% '25 · web #5",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 7.6,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Ch13",
@@ -741,9 +749,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "L",
       "x": 1.303,
       "y": 0.3798,
-      "r": 0.0252,
       "metric": "TV 5.9% '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 5.9,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "i24",
@@ -752,9 +764,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.0796,
       "y": 0.0946,
-      "r": 0.0196,
       "metric": "TV 0.9% '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 0.9,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Kan",
@@ -763,9 +779,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "C",
       "x": 0.2672,
       "y": 0.3774,
-      "r": 0.0276,
       "metric": "radio 936K/day TGI · TV top 3.5%",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 936000.0,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/media/news/article/1101457"
+      }
     },
     {
       "id": "Ch9",
@@ -774,9 +794,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "L",
       "x": 1.674,
       "y": 0.389,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "IH",
@@ -785,9 +805,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.6539,
       "y": 0.1087,
-      "r": 0.0337,
       "metric": "print 21.8% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 21.8,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Yedioth",
@@ -796,9 +820,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "C",
       "x": 0.5851,
       "y": 0.3738,
-      "r": 0.0312,
       "metric": "print 16.1% TGI '25 · web #1",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 16.1,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Haaretz",
@@ -807,9 +835,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "L",
       "x": 1.4541,
       "y": 0.3811,
-      "r": 0.0239,
       "metric": "print 4.3% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 4.3,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Maariv",
@@ -818,9 +850,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.8477,
       "y": 0.3828,
-      "r": 0.0222,
       "metric": "print 2.7% TGI '25 · web #4",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 2.7,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "MakorRishon",
@@ -829,9 +865,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.7558,
       "y": 0.3813,
-      "r": 0.0237,
       "metric": "print 4.1% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 4.1,
+        "medium": "print",
+        "source": "https://www.ice.co.il/media/news/article/1101457"
+      }
     },
     {
       "id": "Yated",
@@ -840,9 +880,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.7147,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Hamodia",
@@ -851,9 +891,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 1.674,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "YomLeYom",
@@ -862,9 +902,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.3553,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Walla",
@@ -873,9 +913,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.1826,
       "y": 0.1045,
-      "r": 0.0295,
       "metric": "web 25.2M/mo (SW est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 25200000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/walla.co.il/"
+      }
     },
     {
       "id": "Arutz",
@@ -884,9 +928,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.9524,
       "y": 0.3826,
-      "r": 0.0224,
       "metric": "web 5.7M/mo (SW est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 5700000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/inn.co.il/"
+      }
     },
     {
       "id": "Mida",
@@ -895,9 +943,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 0.8264,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Galatz",
@@ -906,9 +954,13 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "R",
       "x": 1.3005,
       "y": 0.0995,
-      "r": 0.0245,
       "metric": "radio ~500K/day (TGI, est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 500000.0,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/research/news/article/1076966"
+      }
     },
     {
       "id": "el_haprat",
@@ -939,9 +991,9 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "camp": "",
       "x": 1.05,
       "y": 0.26,
-      "r": 0.016,
       "na": true,
-      "metric": "n/a"
+      "metric": "n/a",
+      "audience": null
     },
     {
       "id": "idi",
@@ -1694,10 +1746,21 @@ const view = {width:0, height:0, dpr:1, scale:1, fit:1, x:0, y:0};
 let selected = null, hover = null, gesture = null, opener = null;
 let resumeMotion = 0, lastTick = 0, framePending = false, visible = true;
 
+const maxAudience = new Map();
+const hasAudience = n => isOutlet(n) && n.audience?.medium &&
+  Number.isFinite(n.audience.value) && n.audience.value >= 0;
+for (const n of nodes.filter(hasAudience)) {
+  const {value,medium}=n.audience;
+  maxAudience.set(medium, Math.max(maxAudience.get(medium) || 0, value));
+}
 for (const node of nodes) {
+  node.reachRadius = hasAudience(node)
+    ? .065 * node.audience.value / (maxAudience.get(node.audience.medium) || 1)
+    : null;
+  // The collision and hit footprint includes the logo even without a circle.
   Object.assign(node, {
     homeX:node.x, homeY:node.y, vx:0, vy:0, pinned:false, ties:[],
-    radius:node.r ?? (portraits[node.id] ? .009 : .0056)
+    radius:isOutlet(node) ? Math.max(.023, node.reachRadius ?? 0) : (portraits[node.id] ? .009 : .0056)
   });
 }
 for (const link of links) {
@@ -1930,6 +1993,15 @@ function keepInRing(node,carryCamp=false) {
   if (carryCamp && distance>outer) shiftCamp(camp,ux*(distance-outer),uy*(distance-outer));
 }
 
+function outletMark(node,scale) {
+  const radius=(node.reachRadius ?? 0)*scale;
+  const minLogo=radius>0 ? clamp(.020*scale,8,14) : clamp(.042*scale,12,34);
+  const logoSize=radius>0 ? Math.max(minLogo,radius*1.62) : minLogo;
+  // Keep a small measured circle visible below the logo at overview zoom.
+  const offsetY=radius>0 && radius*1.62<minLogo ? -radius-logoSize/2-1 : 0;
+  return {radius,logoSize,offsetY};
+}
+
 function draw() {
   ctx.setTransform(view.dpr,0,0,view.dpr,0,0);
   ctx.clearRect(0,0,view.width,view.height);
@@ -1957,7 +2029,8 @@ function draw() {
       const p=screen(n.x,n.y), margin=n.radius*scale+3;
       return p.x+margin<box.left || p.x-margin>box.right || p.y+margin<box.top || p.y-margin>box.bottom;
     });
-    const box=candidates.find(clear) || candidates[0];
+    const inFrame=b=>b.left>=2 && b.right<=view.width-2 && b.top>=0 && b.bottom<=view.height;
+    const box=candidates.find(b=>inFrame(b) && clear(b)) || candidates.find(inFrame) || candidates[0];
     headingBoxes.push(box);
     text(title,box.x,box.y-(subtitle?subSize+2:0),size,ink,800,true);
     if (subtitle && scale>=190) text(subtitle,box.x,box.y,subSize,ink,650,true);
@@ -1988,15 +2061,20 @@ function draw() {
     const {x,y} = screen(node.x,node.y);
     const outlet = isOutlet(node);
     const r = node.radius * scale;
-    const ink = node.na ? '#7f8c8d' : outlet ? '#537eb1' : colors[node.camp];
+    const ink = outlet ? '#446f9f' : colors[node.camp];
     ctx.globalAlpha=connected && !connected.has(node) ? .48 : 1;
-    circle(x,y,r,outlet?(node.na?'#f2f5f6':'#f8fbff'):ink,outlet?ink:'#fff',outlet?(compact?1:1.7):.65);
-    if (node.logo) {
-      const factor = r * 1.75 / Math.hypot(node.logo.width,node.logo.height);
-      const w=node.logo.width*factor, h=node.logo.height*factor;
-      ctx.drawImage(node.logo,x-w/2,y-h/2,w,h);
-    }
-    const displayRadius=node.faces.length ? Math.max(r,compact?3.5:7) : r;
+    let labelRadius=r;
+    if (outlet) {
+      const mark=outletMark(node,scale);
+      if (mark.radius>0) circle(x,y,mark.radius,'#e3eef9',ink,compact?1:1.4);
+      if (node.logo) {
+        const factor=mark.logoSize / Math.hypot(node.logo.width,node.logo.height);
+        const w=node.logo.width*factor, h=node.logo.height*factor;
+        ctx.drawImage(node.logo,x-w/2,y+mark.offsetY-h/2,w,h);
+      }
+      labelRadius=Math.max(mark.radius,mark.logoSize/2+Math.abs(mark.offsetY));
+    } else circle(x,y,r,ink,'#fff',.65);
+    const displayRadius=node.faces.length ? Math.max(r,compact?3.5:7) : labelRadius;
     node.faces.forEach((image,index)=>{
       if (!image.naturalWidth) return;
       const paired=node.faces.length>1;
@@ -2007,7 +2085,7 @@ function draw() {
       ctx.drawImage(image,px-size,y-size,size*2,size*2);
       ctx.restore();
     });
-    if (node === active) circle(x,y,displayRadius+3,null,'#1c2c3e',1.7);
+    if (node === active && !outlet) circle(x,y,displayRadius+3,null,'#1c2c3e',1.7);
     if (node === active || outlet || scale >= 310) labels.push({node,x,y,r:displayRadius});
   }
   const boxes = [...headingBoxes];
@@ -2161,6 +2239,10 @@ function showDetails(node, pin=false, trigger=null) {
     const source=append(byId('meta'),'a',' · Placement source');
     source.href=node.placementSource; source.rel='noopener noreferrer'; source.target='_blank';
   }
+  if (node.audience?.source) {
+    const source=append(byId('meta'),'a',' · Audience source');
+    source.href=node.audience.source; source.target='_blank'; source.rel='noopener noreferrer';
+  } else if (isOutlet(node)) append(byId('meta'),'span',' · Audience data unavailable');
   if (outletLogos[node.id]) {
     const credit=append(byId('meta'),'a',' · Outlet logo');
     credit.href=outletLogos[node.id].source; credit.target='_blank'; credit.rel='noopener noreferrer';
@@ -2235,7 +2317,12 @@ function hit(point,minRadius) {
   let nearest=null, distance=Infinity;
   for (const node of nodes) {
     const center=screen(node.x,node.y);
-    const gap=Math.hypot(center.x-point.x,center.y-point.y);
+    let gap=Math.hypot(center.x-point.x,center.y-point.y);
+    if (isOutlet(node)) {
+      const mark=outletMark(node,view.scale);
+      const logoGap=Math.hypot(center.x-point.x,center.y+mark.offsetY-point.y);
+      if (logoGap<=Math.max(minRadius,mark.logoSize/2)) gap=Math.min(gap,logoGap);
+    }
     if (gap<distance && gap<=Math.max(minRadius,node.radius*view.scale+2)) {
       nearest=node;
       distance=gap;

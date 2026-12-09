@@ -599,9 +599,13 @@
       "camp": "R",
       "x": 0.4348,
       "y": 0.3742,
-      "r": 0.0308,
       "metric": "TV 15.2% '25 · web #2",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 15.2,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Ch14",
@@ -610,9 +614,13 @@
       "camp": "R",
       "x": 1.1537,
       "y": 0.1015,
-      "r": 0.0265,
       "metric": "TV 7.6% '25 · web #5",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 7.6,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Ch13",
@@ -621,9 +629,13 @@
       "camp": "L",
       "x": 1.303,
       "y": 0.3798,
-      "r": 0.0252,
       "metric": "TV 5.9% '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 5.9,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "i24",
@@ -632,9 +644,13 @@
       "camp": "R",
       "x": 0.0796,
       "y": 0.0946,
-      "r": 0.0196,
       "metric": "TV 0.9% '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 0.9,
+        "medium": "TV",
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+      }
     },
     {
       "id": "Kan",
@@ -643,9 +659,13 @@
       "camp": "C",
       "x": 0.2672,
       "y": 0.3774,
-      "r": 0.0276,
       "metric": "radio 936K/day TGI · TV top 3.5%",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 936000.0,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/media/news/article/1101457"
+      }
     },
     {
       "id": "Ch9",
@@ -654,9 +674,9 @@
       "camp": "L",
       "x": 1.674,
       "y": 0.389,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "IH",
@@ -665,9 +685,13 @@
       "camp": "R",
       "x": 0.6539,
       "y": 0.1087,
-      "r": 0.0337,
       "metric": "print 21.8% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 21.8,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Yedioth",
@@ -676,9 +700,13 @@
       "camp": "C",
       "x": 0.5851,
       "y": 0.3738,
-      "r": 0.0312,
       "metric": "print 16.1% TGI '25 · web #1",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 16.1,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Haaretz",
@@ -687,9 +715,13 @@
       "camp": "L",
       "x": 1.4541,
       "y": 0.3811,
-      "r": 0.0239,
       "metric": "print 4.3% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 4.3,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "Maariv",
@@ -698,9 +730,13 @@
       "camp": "R",
       "x": 0.8477,
       "y": 0.3828,
-      "r": 0.0222,
       "metric": "print 2.7% TGI '25 · web #4",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 2.7,
+        "medium": "print",
+        "source": "https://www.israelnationalnews.com/news/421596"
+      }
     },
     {
       "id": "MakorRishon",
@@ -709,9 +745,13 @@
       "camp": "R",
       "x": 0.7558,
       "y": 0.3813,
-      "r": 0.0237,
       "metric": "print 4.1% TGI '25",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 4.1,
+        "medium": "print",
+        "source": "https://www.ice.co.il/media/news/article/1101457"
+      }
     },
     {
       "id": "Yated",
@@ -720,9 +760,9 @@
       "camp": "R",
       "x": 0.7147,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Hamodia",
@@ -731,9 +771,9 @@
       "camp": "R",
       "x": 1.674,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "YomLeYom",
@@ -742,9 +782,9 @@
       "camp": "R",
       "x": 0.3553,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Walla",
@@ -753,9 +793,13 @@
       "camp": "R",
       "x": 0.1826,
       "y": 0.1045,
-      "r": 0.0295,
       "metric": "web 25.2M/mo (SW est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 25200000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/walla.co.il/"
+      }
     },
     {
       "id": "Arutz",
@@ -764,9 +808,13 @@
       "camp": "R",
       "x": 0.9524,
       "y": 0.3826,
-      "r": 0.0224,
       "metric": "web 5.7M/mo (SW est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 5700000.0,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/inn.co.il/"
+      }
     },
     {
       "id": "Mida",
@@ -775,9 +823,9 @@
       "camp": "R",
       "x": 0.8264,
       "y": 0.091,
-      "r": 0.016,
       "metric": "n/a",
-      "na": true
+      "na": true,
+      "audience": null
     },
     {
       "id": "Galatz",
@@ -786,9 +834,13 @@
       "camp": "R",
       "x": 1.3005,
       "y": 0.0995,
-      "r": 0.0245,
       "metric": "radio ~500K/day (TGI, est.)",
-      "na": false
+      "na": false,
+      "audience": {
+        "value": 500000.0,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/research/news/article/1076966"
+      }
     },
     {
       "id": "el_haprat",
@@ -819,9 +871,9 @@
       "camp": "",
       "x": 1.05,
       "y": 0.26,
-      "r": 0.016,
       "na": true,
-      "metric": "n/a"
+      "metric": "n/a",
+      "audience": null
     },
     {
       "id": "idi",
