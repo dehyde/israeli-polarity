@@ -8,9 +8,13 @@
       "x": 1.42,
       "y": 0.79,
       "ring": 1,
-      "placement": "Led Likud and served as prime minister as its leader.",
-      "placementSource": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-      "placementContext": "p_likud"
+      "placement": "Represented Likud in the 25th and 26th Knessets and served as prime minister.",
+      "placementSource": "https://oknesset.org/members/90.html",
+      "placementContext": "p_likud",
+      "coreService": {
+        "text": "Likud MK from November 15, 2022 in the 25th Knesset and from November 10, 2026 in the 26th Knesset.",
+        "url": "https://oknesset.org/members/90.html"
+      }
     },
     {
       "id": "karhi",
@@ -20,9 +24,13 @@
       "x": 1.4137,
       "y": 0.826,
       "ring": 1,
-      "placement": "Represented Likud in the Knesset and served as communications minister.",
-      "placementSource": "https://en.wikipedia.org/wiki/Shlomo_Karhi",
-      "placementContext": "p_likud"
+      "placement": "Represented Likud in the 25th and 26th Knessets and served as communications minister.",
+      "placementSource": "https://oknesset.org/members/30704.html",
+      "placementContext": "p_likud",
+      "coreService": {
+        "text": "Likud MK from November 15, 2022 in the 25th Knesset and from November 10, 2026 in the 26th Knesset.",
+        "url": "https://oknesset.org/members/30704.html"
+      }
     },
     {
       "id": "kara",
@@ -31,9 +39,9 @@
       "camp": "R",
       "x": 1.4543,
       "y": 0.7775,
-      "ring": 1,
-      "placement": "Represented Likud in the Knesset over four terms between 1999 and 2021.",
-      "placementSource": "https://en.wikipedia.org/wiki/Ayoob_Kara",
+      "ring": 2,
+      "placement": "Represented Likud in five Knessets between 1999 and 2021. His last term ended April 6, 2021.",
+      "placementSource": "https://oknesset.org/members/1194.html",
       "placementContext": "p_likud"
     },
     {
@@ -43,9 +51,9 @@
       "camp": "R",
       "x": 1.392,
       "y": 0.7665,
-      "ring": 1,
-      "placement": "Represented Likud in the Knesset from 2003 to 2020.",
-      "placementSource": "https://en.wikipedia.org/wiki/Gilad_Erdan",
+      "ring": 2,
+      "placement": "Represented Likud in the Knesset from 2003 to July 5, 2020.",
+      "placementSource": "https://oknesset.org/members/734.html",
       "placementContext": "p_likud"
     },
     {
@@ -143,10 +151,14 @@
       "camp": "R",
       "x": 1.534,
       "y": 0.8432,
-      "ring": 2,
-      "placement": "Entered the Knesset on the Likud list in 2022.",
-      "placementSource": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
-      "placementContext": "p_likud"
+      "ring": 1,
+      "placement": "Represented Likud in the 25th and 26th Knessets.",
+      "placementSource": "https://oknesset.org/members/30835.html",
+      "placementContext": "p_likud",
+      "coreService": {
+        "text": "Likud MK from November 15, 2022 in the 25th Knesset and from November 10, 2026 in the 26th Knesset.",
+        "url": "https://oknesset.org/members/30835.html"
+      }
     },
     {
       "id": "distel",
@@ -155,10 +167,14 @@
       "camp": "R",
       "x": 1.449,
       "y": 0.9124,
-      "ring": 2,
-      "placement": "Served as a Likud MK and as public diplomacy minister.",
-      "placementSource": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan",
-      "placementContext": "p_likud"
+      "ring": 1,
+      "placement": "Represented Likud in the 25th Knesset in two periods separated by cabinet service.",
+      "placementSource": "https://oknesset.org/members/30809.html",
+      "placementContext": "p_likud",
+      "coreService": {
+        "text": "Likud MK from November 15, 2022 to March 12, 2023. Returned to the Knesset on October 14, 2023 and served through November 10, 2026.",
+        "url": "https://oknesset.org/members/30809.html"
+      }
     },
     {
       "id": "chetboun",
@@ -168,7 +184,7 @@
       "x": 1.342,
       "y": 0.8887,
       "ring": 2,
-      "placement": "Joined The Jewish Home in 2012 and entered the 19th Knesset on its list.",
+      "placement": "Represented The Jewish Home in the 19th Knesset. He joined Yachad ahead of the 2015 election.",
       "placementSource": "https://en.wikipedia.org/wiki/Yoni_Chetboun",
       "placementContext": "p_by"
     },
@@ -203,10 +219,14 @@
       "camp": "R",
       "x": 1.449,
       "y": 0.6676,
-      "ring": 2,
-      "placement": "An Agudat Yisrael member, Eichler represented the United Torah Judaism alliance in the Knesset.",
-      "placementSource": "https://en.wikipedia.org/wiki/Yisrael_Eichler",
-      "placementContext": "p_utj"
+      "ring": 1,
+      "placement": "An Agudat Yisrael member, Eichler represented United Torah Judaism during the 25th Knesset.",
+      "placementSource": "https://oknesset.org/members/754.html",
+      "placementContext": "p_utj",
+      "coreService": {
+        "text": "Represented United Torah Judaism in the 25th Knesset. His MK term ran from November 15, 2022 to January 21, 2026.",
+        "url": "https://oknesset.org/members/754.html"
+      }
     },
     {
       "id": "heinrich",
@@ -227,10 +247,14 @@
       "camp": "R",
       "x": 1.5236,
       "y": 0.917,
-      "ring": 2,
-      "placement": "Elected to the Knesset on the Likud list in 2026.",
-      "placementSource": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
-      "placementContext": "p_likud"
+      "ring": 1,
+      "placement": "Entered the 26th Knesset on the Likud list in November 2026.",
+      "placementSource": "https://oknesset.org/members/30936.html",
+      "placementContext": "p_likud",
+      "coreService": {
+        "text": "Entered the 26th Knesset as a Likud MK on November 10, 2026.",
+        "url": "https://oknesset.org/members/30936.html"
+      }
     },
     {
       "id": "magal",
@@ -306,15 +330,25 @@
     },
     {
       "id": "adelson",
-      "name": "adelson",
+      "name": "Sheldon Adelson",
       "kind": "person",
       "camp": "R",
       "x": 1.6145,
       "y": 0.8313,
-      "ring": 3,
-      "placement": "Sheldon and Miriam Adelson contributed to US Republican campaigns, including Donald Trump’s. This placement records their donations.",
-      "placementSource": "https://en.wikipedia.org/wiki/Miriam_Adelson",
-      "placementContext": "f_trump"
+      "ring": 4,
+      "placement": "Netanyahu named Sheldon Adelson as a personal friend in a 2017 court submission. Sheldon died in 2021.",
+      "placementSource": "https://www.the7eye.org.il/259365",
+      "placementContext": "p_likud",
+      "indirectPlacement": {
+        "via": "netanyahu",
+        "party": "p_likud",
+        "relationshipSource": "https://www.the7eye.org.il/259365",
+        "partySource": "https://oknesset.org/members/90.html",
+        "period": "Court filing reported in 2017. Accounts of a strained family relationship appeared in 2019. Sheldon died in January 2021.",
+        "note": "Netanyahu personally named Sheldon. Reporting in 2019 described the two families’ former friendship and subsequent tensions. US political donations are displayed separately.",
+        "additionalSource": "https://www.timesofisrael.com/adelsons-tell-police-sara-netanyahu-is-absolutely-crazy-report/",
+        "ring": 2
+      }
     },
     {
       "id": "mozes",
@@ -329,14 +363,14 @@
     },
     {
       "id": "elovitch",
-      "name": "elovitch",
+      "name": "Shaul Elovitch",
       "kind": "person",
       "camp": "U",
       "x": 1.3088,
       "y": 0.9548,
       "ring": null,
-      "placement": "The record documents ownership of Walla. A political camp affiliation has not been established by the cited evidence.",
-      "placementSource": "https://en.wikipedia.org/wiki/Shaul_Elovitch"
+      "placement": "Controlled Bezeq when it owned Walla. The documented relationship is corporate ownership.",
+      "placementSource": "https://www.timesofisrael.com/bezeq-ex-owner-elovitch-indicted-in-case-that-led-to-probe-against-netanyahu/"
     },
     {
       "id": "azur",
@@ -391,9 +425,18 @@
       "x": 1.6273,
       "y": 0.9097,
       "ring": 4,
-      "placement": "Released telephone records document repeated contact between Regev and Netanyahu while Regev edited Israel Hayom. This is a contact-based placement.",
-      "placementSource": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
-      "placementContext": "p_likud"
+      "placement": "In a 2017 court case, Benjamin Netanyahu described Amos Regev as a personal friend.",
+      "placementSource": "https://www.the7eye.org.il/259365",
+      "placementContext": "p_likud",
+      "indirectPlacement": {
+        "via": "netanyahu",
+        "party": "p_likud",
+        "relationshipSource": "https://www.the7eye.org.il/259365",
+        "partySource": "https://oknesset.org/members/90.html",
+        "period": "Netanyahu’s description was reported in August 2017, concerning his contacts with the former Israel Hayom editor.",
+        "note": "Netanyahu described Regev as a personal friend in his court submission. He later testified that conversations also concerned the newspaper’s coverage.",
+        "additionalSource": "https://www.the7eye.org.il/537479"
+      }
     },
     {
       "id": "esegal",
@@ -415,9 +458,18 @@
       "x": 1.5573,
       "y": 0.5939,
       "ring": 4,
-      "placement": "Segal publicly recounted that Netanyahu offered him a place on Likud’s list before the election for the 25th Knesset. The evidence is an offer, not party membership.",
-      "placementSource": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%99%D7%AA_%D7%A1%D7%92%D7%9C",
-      "placementContext": "p_likud"
+      "placement": "Amit Segal is Arnon Segal’s brother. Arnon ran in the Religious Zionist Party primary in 2022.",
+      "placementSource": "https://www.israelhayom.co.il/health/article/14380783",
+      "placementContext": "p_rz",
+      "indirectPlacement": {
+        "via": "arnonsegal",
+        "party": "p_rz",
+        "relationshipSource": "https://www.israelhayom.co.il/health/article/14380783",
+        "partySource": "https://www.inn.co.il/news/571502",
+        "period": "2022 party primary. The brothers’ relationship was reported in 2023.",
+        "note": "The candidacy belongs to Arnon. Amit separately said he declined a place on the Likud slate.",
+        "additionalSource": "https://www.maariv.co.il/culture/tv/article-1288676"
+      }
     },
     {
       "id": "yeshua",
@@ -505,10 +557,14 @@
       "camp": "C",
       "x": 0.8684,
       "y": 0.8649,
-      "ring": 2,
-      "placement": "Founded and led Yesh Atid.",
-      "placementSource": "https://en.wikipedia.org/wiki/Yair_Lapid",
-      "placementContext": "p_ya"
+      "ring": 1,
+      "placement": "Represented Yesh Atid in the 25th Knesset and the B’Yachad (Together) faction in the 26th. Earlier, he represented Blue and White.",
+      "placementSource": "https://oknesset.org/members/878.html",
+      "placementContext": "p_ya",
+      "coreService": {
+        "text": "Represented Yesh Atid from November 15, 2022 to November 10, 2026 in the 25th Knesset and the B’Yachad (Together) faction in the 26th Knesset.",
+        "url": "https://oknesset.org/members/878.html"
+      }
     },
     {
       "id": "shelah",
@@ -538,13 +594,17 @@
       "id": "shai",
       "name": "shai",
       "kind": "person",
-      "camp": "C",
+      "camp": "L",
       "x": 0.737,
       "y": 0.8036,
-      "ring": 2,
-      "placement": "Entered the Knesset with Kadima in 2009. This placement records that term. He later joined Labor and became its nominee for diaspora affairs minister.",
-      "placementSource": "https://en.wikipedia.org/wiki/Nachman_Shai",
-      "placementContext": "p_kad"
+      "ring": 1,
+      "placement": "Entered the Knesset with Kadima in 2009, moved to Labor in 2013 and represented Zionist Union from 2015. He returned to the Labor faction in 2019 and later served as diaspora affairs minister.",
+      "placementSource": "https://oknesset.org/members/12961.html",
+      "placementContext": "p_labor",
+      "coreService": {
+        "text": "Served as diaspora affairs minister in the outgoing government through December 29, 2022. His last Knesset seat ended on April 30, 2019.",
+        "url": "https://oknesset.org/members/12961.html"
+      }
     },
     {
       "id": "haimovich",
@@ -574,12 +634,21 @@
       "id": "even",
       "name": "even",
       "kind": "person",
-      "camp": "U",
+      "camp": "R",
       "x": 0.9038,
       "y": 0.7916,
-      "ring": null,
-      "placement": "The record documents presenting the news on Kan. A political camp affiliation has not been established by the cited evidence.",
-      "placementSource": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8"
+      "ring": 4,
+      "placement": "Geula Even married Gideon Sa’ar in May 2013. Sa’ar represented Likud in the 26th Knesset.",
+      "placementSource": "https://www.walla.co.il/celebs/local-news/2642684",
+      "placementContext": "p_likud",
+      "indirectPlacement": {
+        "via": "saar",
+        "party": "p_likud",
+        "relationshipSource": "https://www.walla.co.il/celebs/local-news/2642684",
+        "partySource": "https://oknesset.org/members/725.html",
+        "period": "Marriage reported May 2013. Sa’ar represented Likud from November 10, 2026 in the 26th Knesset.",
+        "note": "The camp follows her spouse’s verified 2026 faction. Sa’ar also represented other factions, including New Hope and National Unity. This family tie does not establish Even’s political views."
+      }
     },
     {
       "id": "p_labor",
@@ -633,10 +702,14 @@
       "camp": "L",
       "x": 0.3704,
       "y": 0.9061,
-      "ring": 2,
-      "placement": "Represented Labor in the Knesset and led the party.",
-      "placementSource": "https://en.wikipedia.org/wiki/Merav_Michaeli",
-      "placementContext": "p_labor"
+      "ring": 1,
+      "placement": "Represented Labor through the end of the 25th Knesset on November 10, 2026.",
+      "placementSource": "https://oknesset.org/members/881.html",
+      "placementContext": "p_labor",
+      "coreService": {
+        "text": "Labor MK in the 25th Knesset from November 15, 2022 to November 10, 2026.",
+        "url": "https://oknesset.org/members/881.html"
+      }
     },
     {
       "id": "bensimon",
@@ -681,10 +754,14 @@
       "camp": "L",
       "x": 0.3072,
       "y": 0.766,
-      "ring": 2,
-      "placement": "Led Meretz and represented the party in the Knesset.",
-      "placementSource": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
-      "placementContext": "p_meretz"
+      "ring": 1,
+      "placement": "Represented Meretz in the Knesset and served as health minister in the Bennett–Lapid government.",
+      "placementSource": "https://oknesset.org/members/843.html",
+      "placementContext": "p_meretz",
+      "coreService": {
+        "text": "Served as health minister in the outgoing government through December 29, 2022. His last Knesset seat ended on June 16, 2021.",
+        "url": "https://oknesset.org/members/843.html"
+      }
     },
     {
       "id": "sarid",
@@ -706,21 +783,20 @@
       "x": 0.4063,
       "y": 0.8265,
       "ring": 2,
-      "placement": "Elected to the Knesset in 2015 on the Zionist Union list, in a slot allocated to Hatnua.",
-      "placementSource": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
+      "placement": "Represented Zionist Union from March 31, 2015 to January 1, 2019 and then Hatnua through April 30, 2019.",
+      "placementSource": "https://oknesset.org/members/934.html",
       "placementContext": "p_zu"
     },
     {
       "id": "blavatnik",
       "name": "blavatnik",
       "kind": "person",
-      "camp": "R",
+      "camp": "U",
       "x": 1.22,
       "y": 0.74,
-      "ring": 2,
-      "placement": "Contributed $1 million to Trump’s 2017 inaugural committee. His donations have also included Democrats. This placement records the displayed contribution.",
-      "placementSource": "https://en.wikipedia.org/wiki/Len_Blavatnik",
-      "placementContext": "f_trump"
+      "ring": null,
+      "placement": "The record documents contributions to causes on both sides of US politics, including Trump’s inaugural committee. It does not establish an Israeli camp affiliation.",
+      "placementSource": "https://en.wikipedia.org/wiki/Len_Blavatnik"
     },
     {
       "id": "f_trump",
@@ -759,82 +835,147 @@
       "id": "Ch12",
       "name": "Ch12",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.3152,
       "y": 0.3742,
-      "metric": "TV 15.2% '25 · web #2",
+      "metric": "15.2% main evening news rating · 2025",
       "na": false,
       "audience": {
         "value": 15.2,
         "medium": "TV",
-        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838",
+        "unit": "main evening news average rating (%)",
+        "period": "2025",
+        "population": "Israeli TV ratings panel",
+        "estimate": false,
+        "excerpt": "קשת 12 - 15.2%"
+      },
+      "previousMetric": {
+        "label": "TV 15.2% '25 · web #2",
+        "audience": {
+          "value": 15.2,
+          "medium": "TV",
+          "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        }
       }
     },
     {
       "id": "Ch14",
       "name": "Ch14",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.5963,
       "y": 0.1015,
-      "metric": "TV 7.6% '25 · web #5",
+      "metric": "7.6% main evening news rating · 2025",
       "na": false,
       "audience": {
         "value": 7.6,
         "medium": "TV",
-        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838",
+        "unit": "main evening news average rating (%)",
+        "period": "2025",
+        "population": "Israeli TV ratings panel",
+        "estimate": false,
+        "excerpt": "ערוץ 14 - 7.6%"
+      },
+      "previousMetric": {
+        "label": "TV 7.6% '25 · web #5",
+        "audience": {
+          "value": 7.6,
+          "medium": "TV",
+          "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        }
       }
     },
     {
       "id": "Ch13",
       "name": "Ch13",
       "kind": "outlet",
-      "camp": "L",
+      "camp": "",
       "x": 0.447,
       "y": 0.3798,
-      "metric": "TV 5.9% '25",
+      "metric": "5.9% main evening news rating · 2025",
       "na": false,
       "audience": {
         "value": 5.9,
         "medium": "TV",
-        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838",
+        "unit": "main evening news average rating (%)",
+        "period": "2025",
+        "population": "Israeli TV ratings panel",
+        "estimate": false,
+        "excerpt": "רשת 13 - 5.9%"
+      },
+      "previousMetric": {
+        "label": "TV 5.9% '25",
+        "audience": {
+          "value": 5.9,
+          "medium": "TV",
+          "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        }
       }
     },
     {
       "id": "i24",
       "name": "i24",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.6704,
       "y": 0.0946,
-      "metric": "TV 0.9% '25",
+      "metric": "0.9% main evening news rating · 2025",
       "na": false,
       "audience": {
         "value": 0.9,
         "medium": "TV",
-        "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        "source": "https://www.ice.co.il/tv-rating/news/article/1097838",
+        "unit": "main evening news average rating (%)",
+        "period": "2025",
+        "population": "Israeli TV ratings panel",
+        "estimate": false,
+        "excerpt": "I24 - 0.9%"
+      },
+      "previousMetric": {
+        "label": "TV 0.9% '25",
+        "audience": {
+          "value": 0.9,
+          "medium": "TV",
+          "source": "https://www.ice.co.il/tv-rating/news/article/1097838"
+        }
       }
     },
     {
       "id": "Kan",
       "name": "Kan",
       "kind": "outlet",
-      "camp": "C",
+      "camp": "",
       "x": 1.4828,
       "y": 0.3774,
-      "metric": "radio 936K/day TGI · TV top 3.5%",
+      "metric": "Reshet Bet · 19.1% radio exposure · TGI 2025",
       "na": false,
       "audience": {
-        "value": 936000.0,
+        "value": 19.1,
         "medium": "radio",
-        "source": "https://www.ice.co.il/media/news/article/1101457"
+        "source": "https://www.ice.co.il/research/news/article/1101449",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "כאן רשת ב' עם 19.1%"
+      },
+      "previousMetric": {
+        "label": "radio 936K/day TGI · TV top 3.5%",
+        "audience": {
+          "value": 936000.0,
+          "medium": "radio",
+          "source": "https://www.ice.co.il/media/news/article/1101457"
+        }
       }
     },
     {
       "id": "Ch9",
       "name": "Ch9",
       "kind": "outlet",
-      "camp": "L",
+      "camp": "",
       "x": 0.076,
       "y": 0.389,
       "metric": "n/a",
@@ -845,82 +986,147 @@
       "id": "IH",
       "name": "IH",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.0961,
       "y": 0.1087,
-      "metric": "print 21.8% TGI '25",
+      "metric": "21.8% weekday print exposure · TGI 2025",
       "na": false,
       "audience": {
         "value": 21.8,
         "medium": "print",
-        "source": "https://www.israelnationalnews.com/news/421596"
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekday print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey",
+        "estimate": false,
+        "excerpt": "Israel Hayom leads with an exposure rate of 21.8%"
+      },
+      "previousMetric": {
+        "label": "print 21.8% TGI '25",
+        "audience": {
+          "value": 21.8,
+          "medium": "print",
+          "source": "https://www.israelnationalnews.com/news/421596"
+        }
       }
     },
     {
       "id": "Yedioth",
-      "name": "Yedioth",
+      "name": "Yedioth Ahronoth",
       "kind": "outlet",
-      "camp": "C",
+      "camp": "",
       "x": 1.1649,
       "y": 0.3738,
-      "metric": "print 16.1% TGI '25 · web #1",
+      "metric": "16.1% weekday print exposure · TGI 2025",
       "na": false,
       "audience": {
         "value": 16.1,
         "medium": "print",
-        "source": "https://www.israelnationalnews.com/news/421596"
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekday print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey",
+        "estimate": false,
+        "excerpt": "Yedioth Ahronoth with 16.1%"
+      },
+      "previousMetric": {
+        "label": "print 16.1% TGI '25 · web #1",
+        "audience": {
+          "value": 16.1,
+          "medium": "print",
+          "source": "https://www.israelnationalnews.com/news/421596"
+        }
       }
     },
     {
       "id": "Haaretz",
       "name": "Haaretz",
       "kind": "outlet",
-      "camp": "L",
+      "camp": "",
       "x": 0.2959,
       "y": 0.3811,
-      "metric": "print 4.3% TGI '25",
+      "metric": "4.3% weekday print exposure · TGI 2025",
       "na": false,
       "audience": {
         "value": 4.3,
         "medium": "print",
-        "source": "https://www.israelnationalnews.com/news/421596"
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekday print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey",
+        "estimate": false,
+        "excerpt": "Haaretz (4.3% vs. 6.1%)"
+      },
+      "previousMetric": {
+        "label": "print 4.3% TGI '25",
+        "audience": {
+          "value": 4.3,
+          "medium": "print",
+          "source": "https://www.israelnationalnews.com/news/421596"
+        }
       }
     },
     {
       "id": "Maariv",
       "name": "Maariv",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.9023,
       "y": 0.3828,
-      "metric": "print 2.7% TGI '25 · web #4",
+      "metric": "2.7% weekday print exposure · TGI 2025",
       "na": false,
       "audience": {
         "value": 2.7,
         "medium": "print",
-        "source": "https://www.israelnationalnews.com/news/421596"
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekday print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey",
+        "estimate": false,
+        "excerpt": "Maariv Haboker (2.7% vs. 2.8%)"
+      },
+      "previousMetric": {
+        "label": "print 2.7% TGI '25 · web #4",
+        "audience": {
+          "value": 2.7,
+          "medium": "print",
+          "source": "https://www.israelnationalnews.com/news/421596"
+        }
       }
     },
     {
       "id": "MakorRishon",
       "name": "MakorRishon",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.9942,
       "y": 0.3813,
-      "metric": "print 4.1% TGI '25",
+      "metric": "4.1% weekend print exposure · TGI 2025",
       "na": false,
       "audience": {
         "value": 4.1,
-        "medium": "print",
-        "source": "https://www.ice.co.il/media/news/article/1101457"
+        "medium": "weekend print",
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekend print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, weekend sectoral press",
+        "estimate": false,
+        "excerpt": "Makor Rishon fell from 4.8% to 4.1%."
+      },
+      "previousMetric": {
+        "label": "print 4.1% TGI '25",
+        "audience": {
+          "value": 4.1,
+          "medium": "print",
+          "source": "https://www.ice.co.il/media/news/article/1101457"
+        }
       }
     },
     {
       "id": "Yated",
       "name": "Yated",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.0353,
       "y": 0.091,
       "metric": "n/a",
@@ -931,7 +1137,7 @@
       "id": "Hamodia",
       "name": "Hamodia",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.076,
       "y": 0.091,
       "metric": "n/a",
@@ -942,7 +1148,7 @@
       "id": "YomLeYom",
       "name": "YomLeYom",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.3947,
       "y": 0.091,
       "metric": "n/a",
@@ -953,56 +1159,108 @@
       "id": "Walla",
       "name": "Walla",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 1.5674,
       "y": 0.1045,
-      "metric": "web 25.2M/mo (SW est.)",
+      "metric": "25.2M estimated worldwide visits · walla.co.il · Nov 2026",
       "na": false,
       "audience": {
-        "value": 25200000.0,
+        "value": 25200000,
         "medium": "web",
-        "source": "https://www.similarweb.com/website/walla.co.il/"
+        "source": "https://www.similarweb.com/website/walla.co.il/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to walla.co.il",
+        "estimate": true,
+        "excerpt": "In November 2026, walla.co.il received an estimated 25.2M visits worldwide"
+      },
+      "previousMetric": {
+        "label": "web 25.2M/mo (SW est.)",
+        "audience": {
+          "value": 25200000.0,
+          "medium": "web",
+          "source": "https://www.similarweb.com/website/walla.co.il/"
+        }
       }
     },
     {
       "id": "Arutz",
       "name": "Arutz",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.7976,
       "y": 0.3826,
-      "metric": "web 5.7M/mo (SW est.)",
+      "metric": "5.2M estimated worldwide visits · inn.co.il · Nov 2026",
       "na": false,
       "audience": {
-        "value": 5700000.0,
+        "value": 5200000,
         "medium": "web",
-        "source": "https://www.similarweb.com/website/inn.co.il/"
+        "source": "https://www.similarweb.com/website/inn.co.il/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to inn.co.il",
+        "estimate": true,
+        "excerpt": "In November 2026, inn.co.il received an estimated 5.2M visits worldwide"
+      },
+      "previousMetric": {
+        "label": "web 5.7M/mo (SW est.)",
+        "audience": {
+          "value": 5700000.0,
+          "medium": "web",
+          "source": "https://www.similarweb.com/website/inn.co.il/"
+        }
       }
     },
     {
       "id": "Mida",
       "name": "Mida",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.9236,
       "y": 0.091,
-      "metric": "n/a",
-      "na": true,
-      "audience": null
+      "metric": "48.6K estimated worldwide visits · mida.org.il · Nov 2026",
+      "na": false,
+      "audience": {
+        "value": 48600,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/mida.org.il/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to mida.org.il",
+        "estimate": true,
+        "excerpt": "In November 2026, mida.org.il received an estimated 48.6K visits worldwide"
+      },
+      "previousMetric": {
+        "label": "n/a",
+        "audience": null
+      }
     },
     {
       "id": "Galatz",
       "name": "Galatz",
       "kind": "outlet",
-      "camp": "R",
+      "camp": "",
       "x": 0.4495,
       "y": 0.0995,
-      "metric": "radio ~500K/day (TGI, est.)",
+      "metric": "Galei Tzahal · 17.4% radio exposure · TGI 2025",
       "na": false,
       "audience": {
-        "value": 500000.0,
+        "value": 17.4,
         "medium": "radio",
-        "source": "https://www.ice.co.il/research/news/article/1076966"
+        "source": "https://www.ice.co.il/research/news/article/1101449",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "גל\"צ עם 17.4%"
+      },
+      "previousMetric": {
+        "label": "radio ~500K/day (TGI, est.)",
+        "audience": {
+          "value": 500000.0,
+          "medium": "radio",
+          "source": "https://www.ice.co.il/research/news/article/1076966"
+        }
       }
     },
     {
@@ -1042,24 +1300,306 @@
       "id": "idi",
       "name": "Israel Democracy Institute",
       "kind": "organization",
-      "camp": "NC",
-      "ring": 1,
+      "camp": "U",
+      "ring": null,
       "x": 0.8,
       "y": 0.55,
-      "placement": "Near Center through institute president Yohanan Plesner, a former Kadima MK. The institute is nonpartisan.",
-      "placementSource": "https://en.wikipedia.org/wiki/Israel_Democracy_Institute"
+      "placement": "The institute describes itself as independent and nonpartisan. Its president’s past Kadima service appears on his own record.",
+      "placementSource": "https://en.idi.org.il/about/"
     },
     {
       "id": "plesner",
       "name": "Yohanan Plesner",
       "kind": "person",
-      "camp": "NC",
+      "camp": "C",
       "ring": 2,
       "x": 0.8,
       "y": 0.58,
       "placement": "Became president of the nonpartisan Israel Democracy Institute after serving as a Kadima MK from 2007 to 2013.",
       "placementSource": "https://en.wikipedia.org/wiki/Yohanan_Plesner",
-      "placementContext": "idi"
+      "placementContext": "p_kad"
+    },
+    {
+      "id": "Ynet",
+      "name": "Ynet",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.77,
+      "y": 0.16,
+      "na": false,
+      "metric": "62.9M estimated worldwide visits · ynet.co.il · Nov 2026",
+      "audience": {
+        "value": 62900000,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/ynet.co.il/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to ynet.co.il",
+        "estimate": true,
+        "excerpt": "In November 2026, ynet.co.il received an estimated 62.9M visits worldwide"
+      },
+      "previousMetric": {
+        "label": "n/a",
+        "audience": null
+      }
+    },
+    {
+      "id": "JPost",
+      "name": "The Jerusalem Post",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.25,
+      "y": 0.18,
+      "na": false,
+      "metric": "15.1M estimated worldwide visits · jpost.com · Nov 2026",
+      "audience": {
+        "value": 15100000,
+        "medium": "web",
+        "source": "https://www.similarweb.com/website/jpost.com/",
+        "unit": "estimated website visits",
+        "period": "2026-11",
+        "population": "Worldwide visits to jpost.com",
+        "estimate": true,
+        "excerpt": "In November 2026, jpost.com received an estimated 15.1M visits worldwide"
+      },
+      "previousMetric": {
+        "label": "n/a",
+        "audience": null
+      }
+    },
+    {
+      "id": "yedioth_group",
+      "name": "Yedioth Media Group",
+      "kind": "organization",
+      "camp": "U",
+      "x": 1.28,
+      "y": 0.88,
+      "ring": null,
+      "placement": "Publishes Yedioth Ahronoth and launched Ynet.",
+      "placementSource": "https://www.globes.co.il/news/article.aspx?did=201459"
+    },
+    {
+      "id": "Globes",
+      "name": "Globes",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.55,
+      "y": 0.19,
+      "r": 0.018,
+      "na": false,
+      "metric": "3.8% weekday print exposure · TGI 2025",
+      "audience": {
+        "medium": "print",
+        "value": 3.8,
+        "source": "https://www.israelnationalnews.com/news/421596",
+        "unit": "weekday print exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey"
+      }
+    },
+    {
+      "id": "schocken_family",
+      "name": "Schocken family",
+      "kind": "ownership group",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The cited record establishes media ownership. Political camp unassigned.",
+      "placementSource": "https://en.wikipedia.org/wiki/Haaretz#History_and_ownership"
+    },
+    {
+      "id": "wertheim_family",
+      "name": "Wertheim family",
+      "kind": "ownership group",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The cited record establishes media ownership. Political camp unassigned.",
+      "placementSource": "https://www.globes.co.il/news/article.aspx?did=1001277785"
+    },
+    {
+      "id": "globes_owners",
+      "name": "Alona Bar-On & Anat Agmon",
+      "kind": "ownership group",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The cited record establishes media ownership. Political camp unassigned.",
+      "placementSource": "https://he.wikipedia.org/wiki/גלובס"
+    },
+    {
+      "id": "Ashams",
+      "name": "Radio Ashams",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.53,
+      "y": 0.22,
+      "metric": "37% listened for at least five minutes yesterday · Arab society in Israel, age 15+ · August 2022",
+      "na": false,
+      "audience": {
+        "value": 37,
+        "medium": "Arab radio survey 2022",
+        "unit": "listened for at least five minutes yesterday (%)",
+        "period": "August 2022",
+        "population": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=31",
+        "excerpt": "אלשאמס 37%",
+        "estimate": false
+      }
+    },
+    {
+      "id": "HaDerech",
+      "name": "HaDerech",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.22,
+      "y": 0.24,
+      "metric": "No verified print exposure figure",
+      "na": true,
+      "audience": null
+    },
+    {
+      "id": "Radio103",
+      "name": "103FM",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.08,
+      "y": 0.17,
+      "metric": "7.6% radio exposure · TGI 2025",
+      "na": false,
+      "audience": {
+        "value": 7.6,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/research/news/article/1101449",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "רדיו 103 עם 7.6% בסיכום השנתי"
+      }
+    },
+    {
+      "id": "AlIttihad",
+      "name": "Al-Ittihad",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.34,
+      "y": 0.25,
+      "metric": "12% read or browsed in the preceding week · Arab society in Israel, age 15+ · August 2022",
+      "na": false,
+      "audience": {
+        "value": 12,
+        "medium": "Arab print survey 2022",
+        "unit": "read or browsed in the preceding week (%)",
+        "period": "August 2022",
+        "population": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=26",
+        "excerpt": "אל איתיחאד 12%",
+        "estimate": false
+      }
+    },
+    {
+      "id": "ZoHaDerekh",
+      "name": "Zo HaDerekh",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.41,
+      "y": 0.16,
+      "metric": "Publisher reported about 1,000 print copies per week in February 2021",
+      "na": true,
+      "audience": null,
+      "metricSource": "https://maki.org.il/en/?p=26460"
+    },
+    {
+      "id": "p_maki",
+      "name": "Maki · Communist Party of Israel",
+      "kind": "party",
+      "camp": "L",
+      "x": 0.29,
+      "y": 0.84,
+      "ring": null,
+      "placement": "Maki is the Communist Party of Israel and a founding member of the left-wing Hadash alliance.",
+      "placementSource": "https://en.wikipedia.org/wiki/Maki_(political_party)"
+    },
+    {
+      "id": "aida_touma_sliman",
+      "name": "Aida Touma-Sliman",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.317,
+      "y": 0.851,
+      "ring": 1,
+      "placement": "Maki identified Touma-Sliman as a political bureau member and head of its international department in April 2011.",
+      "placementSource": "https://maki.org.il/en/?p=120",
+      "placementContext": "p_maki",
+      "coreService": {
+        "text": "Represented Hadash–Ta’al in the 25th Knesset from November 15, 2022 to November 10, 2026.",
+        "url": "https://oknesset.org/members/948.html"
+      }
+    },
+    {
+      "id": "suhail_karram",
+      "name": "Suhail Karram",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.75,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Owned the Ashams radio group when it bid to renew its Arabic-language broadcasting franchise in 2019.",
+      "placementSource": "https://www.ice.co.il/media/news/article/758694"
+    },
+    {
+      "id": "saar",
+      "name": "Gideon Sa’ar",
+      "kind": "person",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.44,
+      "y": 0.79,
+      "placementContext": "p_likud",
+      "placementSource": "https://oknesset.org/members/725.html",
+      "placement": "Represented Likud in the 26th Knesset. He earlier represented New Hope and National Unity.",
+      "coreService": {
+        "text": "Entered the 26th Knesset as a Likud MK on November 10, 2026.",
+        "url": "https://oknesset.org/members/725.html"
+      }
+    },
+    {
+      "id": "p_rz",
+      "name": "Religious Zionist Party",
+      "kind": "party",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.39,
+      "y": 0.79,
+      "placement": "Religious Zionist party on the Israeli right. It ran on a joint electoral list in 2022.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/religious-zionism/"
+    },
+    {
+      "id": "arnonsegal",
+      "name": "Arnon Segal",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.41,
+      "y": 0.875,
+      "placementContext": "p_rz",
+      "placementSource": "https://www.inn.co.il/news/571502",
+      "placement": "Ran in the Religious Zionist Party’s 2022 Knesset-list primary."
+    },
+    {
+      "id": "miriam_adelson",
+      "name": "Miriam Adelson",
+      "kind": "person",
+      "camp": "U",
+      "ring": null,
+      "x": 0.8,
+      "y": 0.24,
+      "placement": "Published Israel Hayom and supported US Republican campaigns. The displayed records leave her Israeli political camp unassigned.",
+      "placementSource": "https://en.wikipedia.org/wiki/Miriam_Adelson"
     }
   ],
   "links": [
@@ -1067,92 +1607,182 @@
       "s": "netanyahu",
       "t": "p_likud",
       "type": "party",
-      "word": "Led Likud and served as prime minister as its leader.",
-      "src": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+      "word": "Represented Likud in the 25th and 26th Knessets and served as prime minister.",
+      "src": "https://oknesset.org/members/90.html"
     },
     {
       "s": "karhi",
       "t": "p_likud",
       "type": "party",
-      "word": "Represented Likud in the Knesset and served as communications minister.",
-      "src": "https://en.wikipedia.org/wiki/Shlomo_Karhi"
+      "word": "Represented Likud in the 25th and 26th Knessets and served as communications minister.",
+      "src": "https://oknesset.org/members/30704.html"
     },
     {
       "s": "kara",
       "t": "p_likud",
       "type": "party",
-      "word": "Represented Likud in the Knesset over four terms between 1999 and 2021.",
-      "src": "https://en.wikipedia.org/wiki/Ayoob_Kara"
+      "word": "Represented Likud in five Knessets between 1999 and 2021. His last term ended April 6, 2021.",
+      "src": "https://oknesset.org/members/1194.html"
     },
     {
       "s": "erdan",
       "t": "p_likud",
       "type": "party",
-      "word": "Represented Likud in the Knesset from 2003 to 2020.",
-      "src": "https://en.wikipedia.org/wiki/Gilad_Erdan"
+      "word": "Represented Likud in the Knesset from 2003 to July 5, 2020.",
+      "src": "https://oknesset.org/members/734.html"
     },
     {
       "s": "bismuth",
       "t": "IH",
       "type": "role",
-      "word": "Editor-in-chief > Likud MK",
-      "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth"
+      "word": "Edited Israel Hayom as editor-in-chief from 2017 to 2022.",
+      "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
+          "excerpt": "served as editor-in-chief of Israel Hayom between April 2017 and January 2022"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "IH",
+          "word": "Editor-in-chief > Likud MK",
+          "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "bismuth",
       "t": "p_likud",
       "type": "party",
-      "word": "Entered the Knesset on the Likud list in 2022.",
-      "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth"
+      "word": "Represented Likud in the 25th and 26th Knessets.",
+      "src": "https://oknesset.org/members/30835.html"
     },
     {
       "s": "bardugo",
       "t": "Ch14",
       "type": "role",
-      "word": "Host > Likud MK '26",
-      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
+      "word": "Was a political commentator for Channel 14 before entering the Knesset for Likud in 2026.",
+      "src": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
+          "excerpt": "Jacob Bardugo, a prominent pro-Netanyahu commentator on Channel 14, is now a freshman Knesset member for Likud"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Host > Likud MK '26",
+          "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "bardugo",
       "t": "Galatz",
       "type": "role",
       "word": "Hosted a current-affairs program and worked as a political commentator for Army Radio.",
-      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
+      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
+          "excerpt": "Bardugo returned to Army Radio in 2013 as a political commentator, hosting a show alongside Eitan Lifschitz and later Moshe Schlonsky"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Galatz",
+          "word": "Hosted a current-affairs program and worked as a political commentator for Army Radio.",
+          "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "bardugo",
       "t": "p_likud",
       "type": "party",
-      "word": "Elected to the Knesset on the Likud list in 2026.",
-      "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo"
+      "word": "Entered the 26th Knesset on the Likud list in November 2026.",
+      "src": "https://oknesset.org/members/30936.html"
     },
     {
       "s": "distel",
       "t": "IH",
       "type": "role",
-      "word": "Columnist > Likud minister",
-      "src": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
+      "word": "Wrote opinion articles for Israel Hayom.",
+      "src": "https://www.israelhayom.com/writer/galit-distel-atbaryan/",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.com/writer/galit-distel-atbaryan/",
+          "excerpt": "Our freedom of choice has been compromised\nThe Right is about to miss the opportunity of a lifetime"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "IH",
+          "word": "Columnist > Likud minister",
+          "src": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
+        },
+        "verdict": "new source"
+      },
+      "evidenceSources": []
     },
     {
       "s": "distel",
       "t": "p_likud",
       "type": "party",
-      "word": "Served as a Likud MK and as public diplomacy minister.",
-      "src": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan"
+      "word": "Represented Likud in the 25th Knesset in two periods separated by cabinet service.",
+      "src": "https://oknesset.org/members/30809.html"
     },
     {
       "s": "hefetz",
       "t": "Yedioth",
       "type": "role",
-      "word": "Senior editor > PM media chief",
-      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+      "word": "Edited the 7 Days weekend supplement of Yedioth Ahronoth.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+          "excerpt": "וב-2006 התמנה לעורך המוסף \"7 ימים\""
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yedioth",
+          "word": "Senior editor > PM media chief",
+          "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "hefetz",
       "t": "Maariv",
       "type": "role",
-      "word": "Editor-in-chief '11-12",
-      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+      "word": "Was editor-in-chief of Maariv from August 2011 to November 2012.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+          "excerpt": "באוגוסט 2011 מונה על ידי דנקנר לעורך הראשי של העיתון \"מעריב\", תפקיד אותו מילא עד לרכישת העיתון בידי שלמה בן צבי בנובמבר 2012"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Maariv",
+          "word": "Editor-in-chief '11-12",
+          "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "hefetz",
@@ -1165,8 +1795,23 @@
       "s": "heinrich",
       "t": "Ch14",
       "type": "role",
-      "word": "Correspondent > PM spokesperson",
-      "src": "https://en.wikipedia.org/wiki/Tal_Heinrich"
+      "word": "Occasionally reported and provided commentary for Channel 14.",
+      "src": "https://allisrael.com/looking-for-new-wartime-spokeswoman-israeli-prime-ministers-office",
+      "evidence": [
+        {
+          "url": "https://allisrael.com/looking-for-new-wartime-spokeswoman-israeli-prime-ministers-office",
+          "excerpt": "occasionally appear as a correspondent and commentator for Israel’s Channel 14 news"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Correspondent > PM spokesperson",
+          "src": "https://en.wikipedia.org/wiki/Tal_Heinrich"
+        },
+        "verdict": "qualify"
+      },
+      "evidenceSources": []
     },
     {
       "s": "heinrich",
@@ -1179,8 +1824,23 @@
       "s": "baratz",
       "t": "Mida",
       "type": "role",
-      "word": "Founder > PMO diplomacy head",
-      "src": "https://en.wikipedia.org/wiki/Ran_Baratz"
+      "word": "Helped launch the news and opinion website Mida.",
+      "src": "https://en.wikipedia.org/wiki/Mida_(website)",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mida_(website)",
+          "excerpt": "Mida was launched by Ran Baratz, a former media advisor for Benjamin Netanyahu,[3] and El Haprat"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Mida",
+          "word": "Founder > PMO diplomacy head",
+          "src": "https://en.wikipedia.org/wiki/Ran_Baratz"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "baratz",
@@ -1200,8 +1860,23 @@
       "s": "magal",
       "t": "Ch14",
       "type": "role",
-      "word": "Former MK > host",
-      "src": "https://en.wikipedia.org/wiki/Yinon_Magal"
+      "word": "Hosted The Patriots on Channel 14.",
+      "src": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
+          "excerpt": "Magal was anchoring “The Patriots,” a popular nightly talk show on the pro-Netanyahu Channel 14"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Former MK > host",
+          "src": "https://en.wikipedia.org/wiki/Yinon_Magal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "magal",
@@ -1214,22 +1889,52 @@
       "s": "chetboun",
       "t": "Ch14",
       "type": "role",
-      "word": "Panelist on Channel 14’s The Patriots.",
-      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F"
+      "word": "Was a panelist on Channel 14’s The Patriots from 2023.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F",
+          "excerpt": "החל משנת 2023 משתתף כפאנליסט בתוכנית הפטריוטים המשודרת בעכשיו 14"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Panelist on Channel 14’s The Patriots.",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "chetboun",
       "t": "p_by",
       "type": "party",
-      "word": "Joined The Jewish Home in 2012 and entered the 19th Knesset on its list.",
-      "src": "https://en.wikipedia.org/wiki/Yoni_Chetboun"
+      "word": "Represented The Jewish Home faction in the 19th Knesset, February 5, 2013 to March 31, 2015.",
+      "src": "https://oknesset.org/members/898.html"
     },
     {
       "s": "orbach",
       "t": "Galatz",
       "type": "role",
-      "word": "Journalist > minister",
-      "src": "https://en.wikipedia.org/wiki/Uri_Orbach"
+      "word": "Co-hosted The Last Word on Army Radio.",
+      "src": "https://en.wikipedia.org/wiki/Uri_Orbach",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uri_Orbach",
+          "excerpt": "serving as a co-host for the Army Radio mid-morning show The Last Word"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Galatz",
+          "word": "Journalist > minister",
+          "src": "https://en.wikipedia.org/wiki/Uri_Orbach"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "orbach",
@@ -1242,8 +1947,23 @@
       "s": "glick",
       "t": "Maariv",
       "type": "role",
-      "word": "Wrote for Maariv and The Jerusalem Post.",
-      "src": "https://en.wikipedia.org/wiki/Caroline_Glick"
+      "word": "Wrote for Maariv.",
+      "src": "https://en.wikipedia.org/wiki/Caroline_Glick",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caroline_Glick",
+          "excerpt": "She writes for Israel Hayom, Breitbart News, The Jerusalem Post, Jewish News Syndicate and Maariv"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Maariv",
+          "word": "Wrote for Maariv and The Jerusalem Post.",
+          "src": "https://en.wikipedia.org/wiki/Caroline_Glick"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "glick",
@@ -1256,8 +1976,23 @@
       "s": "riklin",
       "t": "Ch14",
       "type": "role",
-      "word": "Anchor at Channel 14.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F_(%D7%90%D7%99%D7%A9_%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA)"
+      "word": "Hosted Riklin & Co. on Channel 14.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F",
+          "excerpt": "כיום מגיש את התוכנית 'ריקלין ושות' בערוץ עכשיו 14"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Anchor at Channel 14.",
+          "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F_(%D7%90%D7%99%D7%A9_%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA)"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "riklin",
@@ -1270,8 +2005,27 @@
       "s": "sgal",
       "t": "Ch13",
       "type": "role",
-      "word": "Hosted Five with Sharon Gal on Channel 13.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C"
+      "word": "Hosted Five with Sharon Gal on Channel 13 from 2020. He left the channel in 2023.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
+          "excerpt": "באפריל 2020 החל להגיש את התכנית \"חמש עם שרון גל\" בערוץ 13"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
+          "excerpt": "בפברואר 2023 הודיע כי החליט לעזוב את ערוץ 13"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch13",
+          "word": "Hosted Five with Sharon Gal on Channel 13.",
+          "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "sgal",
@@ -1284,8 +2038,23 @@
       "s": "ketzaleh",
       "t": "Arutz",
       "type": "role",
-      "word": "Founder > National Union MK",
-      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
+      "word": "Helped establish the Arutz Sheva radio station.",
+      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+          "excerpt": "In 1987 Katz bought an oceangoing vessel upon which to set up a radio station, Arutz Sheva (Channel 7)"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Arutz",
+          "word": "Founder > National Union MK",
+          "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "ketzaleh",
@@ -1298,134 +2067,399 @@
       "s": "eichler",
       "t": "p_utj",
       "type": "party",
-      "word": "An Agudat Yisrael member, Eichler represented the United Torah Judaism alliance in the Knesset.",
-      "src": "https://en.wikipedia.org/wiki/Yisrael_Eichler"
+      "word": "An Agudat Yisrael member, Eichler represented United Torah Judaism during the 25th Knesset.",
+      "src": "https://oknesset.org/members/754.html"
     },
     {
       "s": "p_shas",
       "t": "YomLeYom",
       "type": "organ",
-      "word": "Former party paper. Shas ended its formal affiliation in 2017.",
-      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D"
+      "word": "Yom LeYom was a Shas party newspaper until the formal affiliation ended in 2017.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D",
+          "excerpt": "בשנת 2017 נקנה העיתון בידי נעמה עידן. בעקבות חילוקי דעות בין הנהלת העיתון והמפלגה, הודיע אריה דרעי על ניתוק הזיקה הרשמית בין שני הגופים"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "YomLeYom",
+          "word": "Former party paper. Shas ended its formal affiliation in 2017.",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "p_agudat",
       "t": "Hamodia",
       "type": "organ",
-      "word": "Hamodia is the newspaper of Agudat Yisrael.",
-      "src": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2"
+      "word": "Hamodia serves as the party newspaper of Agudat Yisrael.",
+      "src": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2",
+          "excerpt": "הוא הביטאון של מפלגת אגודת ישראל"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Hamodia",
+          "word": "Hamodia is the newspaper of Agudat Yisrael.",
+          "src": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "p_degel",
       "t": "Yated",
       "type": "organ",
-      "word": "Yated Ne’eman is the newspaper of Degel HaTorah.",
-      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F"
+      "word": "The Israeli edition of Yated Ne’eman serves as the party newspaper of Degel HaTorah.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F",
+          "excerpt": "יתד נאמן הוא יומון חרדי-ליטאי המשמש כביטאונה של מפלגת דגל התורה"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yated",
+          "word": "Yated Ne’eman is the newspaper of Degel HaTorah.",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "mozes",
       "t": "Yedioth",
       "type": "own",
-      "word": "Owner of Yedioth Ahronoth.",
-      "src": "https://en.wikipedia.org/wiki/Arnon_Mozes"
+      "word": "Was identified as the controlling owner of Yedioth Ahronoth.",
+      "src": "https://en.wikipedia.org/wiki/Arnon_Mozes",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnon_Mozes",
+          "excerpt": "controlling owner and chair of the board of directors in the Israeli newspaper Yedioth Ahronoth"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yedioth",
+          "word": "Owner of Yedioth Ahronoth.",
+          "src": "https://en.wikipedia.org/wiki/Arnon_Mozes"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "elovitch",
       "t": "Walla",
       "type": "own",
-      "word": "Former owners of Walla.",
-      "src": "https://en.wikipedia.org/wiki/Shaul_Elovitch"
+      "word": "Shaul Elovitch controlled Bezeq when it owned Walla.",
+      "src": "https://en.wikipedia.org/wiki/Walla!",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walla!",
+          "excerpt": "Until 2020, it was fully owned by Bezeq"
+        },
+        {
+          "url": "https://www.timesofisrael.com/bezeq-ex-owner-elovitch-indicted-in-case-that-led-to-probe-against-netanyahu/",
+          "excerpt": "The former owner of telecommunications giant Bezeq, Shaul Elovitch"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Walla",
+          "word": "Former owners of Walla.",
+          "src": "https://en.wikipedia.org/wiki/Shaul_Elovitch"
+        },
+        "verdict": "correct identity and indirect ownership"
+      },
+      "evidenceSources": [
+        "https://www.timesofisrael.com/bezeq-ex-owner-elovitch-indicted-in-case-that-led-to-probe-against-netanyahu/"
+      ]
     },
     {
       "s": "yeshua",
       "t": "Walla",
       "type": "role",
-      "word": "Former CEO of Walla.",
-      "src": "https://en.wikipedia.org/wiki/Ilan_Yeshua"
+      "word": "Was CEO of Walla Communications from 2006 to 2019.",
+      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94",
+          "excerpt": "באוקטובר 2006 מונה למנכ\"ל חברת וואלה! תקשורת"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94",
+          "excerpt": "ב-11 ביוני 2019 הודיע ישועה על פרישתו מוואלה"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Walla",
+          "word": "Former CEO of Walla.",
+          "src": "https://en.wikipedia.org/wiki/Ilan_Yeshua"
+        },
+        "verdict": "new source"
+      },
+      "evidenceSources": []
     },
     {
       "s": "azur",
       "t": "Walla",
       "type": "own",
-      "word": "Owner of Walla.",
-      "src": "https://en.wikipedia.org/wiki/Walla!"
+      "word": "Acquired Walla from Bezeq in 2020 through the Jerusalem Post group he controlled.",
+      "src": "https://en.wikipedia.org/wiki/Walla!",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walla!",
+          "excerpt": "At the end of 2020, the transfer of ownership of Walla! Media to Jerusalem Post, controlled by Eli Azur, was approved"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Walla",
+          "word": "Owner of Walla.",
+          "src": "https://en.wikipedia.org/wiki/Walla!"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "adelson",
       "t": "IH",
       "type": "own",
-      "word": "Owners, funders (USD 190M losses)",
-      "src": "https://en.wikipedia.org/wiki/Israel_Hayom"
+      "word": "Financed the launch of Israel Hayom in 2007.",
+      "src": "https://en.wikipedia.org/wiki/Israel_Hayom",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Israel_Hayom",
+          "excerpt": "financed by the American casino billionaire Sheldon Adelson"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "IH",
+          "word": "Owners, funders (USD 190M losses)",
+          "src": "https://en.wikipedia.org/wiki/Israel_Hayom"
+        },
+        "verdict": "qualify owners and amount"
+      },
+      "evidenceSources": []
     },
     {
       "s": "regev",
       "t": "IH",
       "type": "role",
-      "word": "Former editor of Israel Hayom.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91"
+      "word": "Was editor-in-chief of Israel Hayom from 2007 to 2017.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
+          "excerpt": "העורך הראשי של העיתון \"ישראל היום\" מייסודו ביולי 2007 ועד מאי 2017"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "IH",
+          "word": "Former editor of Israel Hayom.",
+          "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "amrousi",
       "t": "IH",
       "type": "role",
       "word": "Wrote a weekend column for Israel Hayom.",
-      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99"
+      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
+          "excerpt": "והייתה עיתונאית ובעלת טור במוספי סוף השבוע של \"ישראל היום\""
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "IH",
+          "word": "Wrote a weekend column for Israel Hayom.",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "hsegal",
       "t": "MakorRishon",
       "type": "role",
-      "word": "Former editor of Makor Rishon.",
-      "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
+      "word": "Edited Makor Rishon from 2014 to 2023.",
+      "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hagai_Segal",
+          "excerpt": "From 2014 to 2023, Segal was the editor of the Makor Rishon newspaper"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "MakorRishon",
+          "word": "Former editor of Makor Rishon.",
+          "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "hsegal",
       "t": "Arutz",
       "type": "role",
-      "word": "Directed the news department at Arutz Sheva.",
-      "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
+      "word": "Directed the news department at Arutz Sheva radio.",
+      "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hagai_Segal",
+          "excerpt": "Segal was the director of the news department at Arutz Sheva"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Arutz",
+          "word": "Directed the news department at Arutz Sheva.",
+          "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "esegal",
       "t": "Ch14",
       "type": "role",
-      "word": "Anchor at Channel 14.",
-      "src": "https://en.wikipedia.org/wiki/Erel_Segal"
+      "word": "Worked as a commentator and presenter on Channel 14.",
+      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+          "excerpt": "פרשן ומנחה בערוץ \"עכשיו 14\""
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Anchor at Channel 14.",
+          "src": "https://en.wikipedia.org/wiki/Erel_Segal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "drahi",
       "t": "i24",
       "type": "own",
-      "word": "Owner of i24NEWS.",
-      "src": "https://en.wikipedia.org/wiki/Patrick_Drahi"
+      "word": "Was identified in March 2026 as the owner of i24NEWS.",
+      "src": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+          "excerpt": "Drahi — who also owns the HOT cable network and the i24NEWS channel"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "i24",
+          "word": "Owner of i24NEWS.",
+          "src": "https://en.wikipedia.org/wiki/Patrick_Drahi"
+        },
+        "verdict": "new source"
+      },
+      "evidenceSources": []
     },
     {
       "s": "asegal",
       "t": "Ch12",
       "type": "role",
-      "word": "Political commentator for Channel 12.",
-      "src": "https://en.wikipedia.org/wiki/Amit_Segal"
+      "word": "Was the political commentator for Channel 12 News.",
+      "src": "https://en.wikipedia.org/wiki/Amit_Segal",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amit_Segal",
+          "excerpt": "He serves as the political commentator of Israel's Channel 12 news"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch12",
+          "word": "Political commentator for Channel 12.",
+          "src": "https://en.wikipedia.org/wiki/Amit_Segal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "ylapid",
       "t": "Yedioth",
       "type": "role",
-      "word": "Columnist > founded Yesh Atid",
-      "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
+      "word": "Wrote a weekly column for the weekend edition of Yedioth Ahronoth.",
+      "src": "https://en.wikipedia.org/wiki/Yair_Lapid",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yair_Lapid",
+          "excerpt": "he began writing a weekly column in a nationwide newspaper's weekend supplement—first for Maariv, and later for its competitor, Yedioth Ahronoth"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yedioth",
+          "word": "Columnist > founded Yesh Atid",
+          "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "ylapid",
       "t": "p_ya",
       "type": "party",
-      "word": "Founded and led Yesh Atid.",
-      "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
+      "word": "Represented the Yesh Atid faction in the 25th Knesset from November 15, 2022 to November 10, 2026.",
+      "src": "https://oknesset.org/members/878.html"
     },
     {
       "s": "shelah",
       "t": "Yedioth",
       "type": "role",
-      "word": "Journalist > Yesh Atid MK",
-      "src": "https://en.wikipedia.org/wiki/Ofer_Shelah"
+      "word": "Worked as a journalist at Yedioth Ahronoth.",
+      "src": "https://en.wikipedia.org/wiki/Ofer_Shelah",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ofer_Shelah",
+          "excerpt": "He started working as a journalist for Maariv and then for Yedioth Ahronoth"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yedioth",
+          "word": "Journalist > Yesh Atid MK",
+          "src": "https://en.wikipedia.org/wiki/Ofer_Shelah"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "shelah",
@@ -1445,15 +2479,30 @@
       "s": "shai",
       "t": "Galatz",
       "type": "role",
-      "word": "Commander > Kadima MK",
-      "src": "https://en.wikipedia.org/wiki/Nachman_Shai"
+      "word": "Served as commander and chief editor of Army Radio.",
+      "src": "https://en.wikipedia.org/wiki/Nachman_Shai",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nachman_Shai",
+          "excerpt": "worked in Israel Army Radio as its commander and chief editor"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Galatz",
+          "word": "Commander > Kadima MK",
+          "src": "https://en.wikipedia.org/wiki/Nachman_Shai"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "shai",
       "t": "p_kad",
       "type": "party",
-      "word": "Entered the Knesset with Kadima in 2009. This placement records that term. He later joined Labor and became its nominee for diaspora affairs minister.",
-      "src": "https://en.wikipedia.org/wiki/Nachman_Shai"
+      "word": "Kadima MK from February 24, 2009 to February 5, 2013.",
+      "src": "https://oknesset.org/members/12961.html"
     },
     {
       "s": "haimovich",
@@ -1473,15 +2522,49 @@
       "s": "even",
       "t": "Kan",
       "type": "role",
-      "word": "Presented the evening news on Kan 11.",
-      "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8"
+      "word": "Presented the main evening news on Kan 11 from May 2017 to December 2018.",
+      "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
+          "excerpt": "ב-15 במאי 2017 החלה לשדר את מהדורת החדשות המרכזית של \"כאן 11\" בתאגיד השידור הישראלי, עד פרישתה מהתפקיד ב-24 בדצמבר 2018"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Kan",
+          "word": "Presented the evening news on Kan 11.",
+          "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "yachimovich",
       "t": "Kan",
       "type": "role",
-      "word": "Co-hosted a Kan Reshet Bet radio program from 2020 to 2022.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5"
+      "word": "Co-hosted a Kan Reshet Bet radio show from March 2020 to February 2022.",
+      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
+          "excerpt": "במרץ 2020 החלה להגיש תוכנית רדיו בימים ראשון–רביעי בכאן רשת ב' עם חבר הכנסת לשעבר יגאל גואטה"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
+          "excerpt": "בפברואר 2022 הודיעה על פרישתה מהתאגיד"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Kan",
+          "word": "Co-hosted a Kan Reshet Bet radio program from 2020 to 2022.",
+          "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "yachimovich",
@@ -1494,22 +2577,52 @@
       "s": "michaeli",
       "t": "Haaretz",
       "type": "role",
-      "word": "Columnist > Labor leader",
-      "src": "https://en.wikipedia.org/wiki/Merav_Michaeli"
+      "word": "Wrote opinion columns for Haaretz.",
+      "src": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+          "excerpt": "later worked as a columnist for Haaretz"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Haaretz",
+          "word": "Columnist > Labor leader",
+          "src": "https://en.wikipedia.org/wiki/Merav_Michaeli"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "michaeli",
       "t": "p_labor",
       "type": "party",
-      "word": "Represented Labor in the Knesset and led the party.",
-      "src": "https://en.wikipedia.org/wiki/Merav_Michaeli"
+      "word": "Represented Labor through the end of the 25th Knesset on November 10, 2026.",
+      "src": "https://oknesset.org/members/881.html"
     },
     {
       "s": "bensimon",
       "t": "Haaretz",
       "type": "role",
-      "word": "Journalist > Labor MK '09",
-      "src": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon"
+      "word": "Worked as a journalist for Haaretz.",
+      "src": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon",
+          "excerpt": "He worked for Davar for over a decade and later for Haaretz"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Haaretz",
+          "word": "Journalist > Labor MK '09",
+          "src": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "bensimon",
@@ -1536,22 +2649,52 @@
       "s": "horowitz",
       "t": "Haaretz",
       "type": "role",
-      "word": "Correspondent > Meretz leader",
-      "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
+      "word": "Was a Haaretz correspondent in Paris and Washington.",
+      "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
+          "excerpt": "He served as a Haaretz correspondent in Paris between 1993 and 1998, covering the European Union, and as a Haaretz correspondent in Washington"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Haaretz",
+          "word": "Correspondent > Meretz leader",
+          "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "horowitz",
       "t": "p_meretz",
       "type": "party",
-      "word": "Led Meretz and represented the party in the Knesset.",
-      "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz"
+      "word": "Represented Meretz in the Knesset and served as health minister in the Bennett–Lapid government.",
+      "src": "https://oknesset.org/members/843.html"
     },
     {
       "s": "sarid",
       "t": "Haaretz",
       "type": "role",
-      "word": "Meretz leader > columnist",
-      "src": "https://en.wikipedia.org/wiki/Yossi_Sarid"
+      "word": "Wrote a weekly column for Haaretz.",
+      "src": "https://en.wikipedia.org/wiki/Yossi_Sarid",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yossi_Sarid",
+          "excerpt": "Sarid wrote a weekly column for Haaretz newspaper"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Haaretz",
+          "word": "Meretz leader > columnist",
+          "src": "https://en.wikipedia.org/wiki/Yossi_Sarid"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "sarid",
@@ -1564,29 +2707,86 @@
       "s": "svetlova",
       "t": "Ch9",
       "type": "role",
-      "word": "Journalist > Zionist Union MK",
-      "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova"
+      "word": "Joined Israel Plus, later renamed Channel 9, in 2002 as an Arab affairs commentator.",
+      "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
+          "excerpt": "In 2002, Svetlova joined the Russian language \"Israel Plus\" channel as a commentator on Arab affairs"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Channel_9_(Israel)",
+          "excerpt": "is a television station in Israel, formerly known as Israel Plus"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch9",
+          "word": "Journalist > Zionist Union MK",
+          "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Channel_9_(Israel)"
+      ]
     },
     {
       "s": "svetlova",
       "t": "p_zu",
       "type": "party",
-      "word": "Elected to the Knesset in 2015 on the Zionist Union list, in a slot allocated to Hatnua.",
-      "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova"
+      "word": "Represented the Zionist Union faction from March 31, 2015 to January 1, 2019.",
+      "src": "https://oknesset.org/members/934.html"
     },
     {
       "s": "blavatnik",
       "t": "Ch13",
       "type": "own",
-      "word": "Majority owner until 2025",
-      "src": "https://en.wikipedia.org/wiki/Channel_13_(Israel)"
+      "word": "Blavatnik’s Access Industries held a controlling stake in Channel 13. Israel’s Second Authority approved the transfer of control to the Merit Foundation in September 2026.",
+      "src": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+          "excerpt": "Billionaire Len Blavatnik’s Access Industries signed a memorandum of understanding on Friday to sell control in Channel 13"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/1130118",
+          "excerpt": "מועצת הרשות השנייה, בראשות היו\"ר מרדכי מרדכי, אישרה בישיבתה היום (רביעי) את עסקת רכישת רשת 13 על ידי קרן מריט"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch13",
+          "word": "Majority owner until 2025",
+          "src": "https://en.wikipedia.org/wiki/Channel_13_(Israel)"
+        },
+        "verdict": "correct false end date"
+      },
+      "evidenceSources": [
+        "https://www.ice.co.il/media/news/article/1130118"
+      ]
     },
     {
       "s": "mirilashvili",
       "t": "Ch14",
       "type": "own",
-      "word": "Controlling owner of Channel 14 (verified Dec 9)",
-      "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)"
+      "word": "Yitzchak Mirilashvili was identified as Channel 14’s controlling shareholder.",
+      "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
+          "excerpt": "The controlling shareholder of the channel is Yitzchak Mirilashvili"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Ch14",
+          "word": "Controlling owner of Channel 14 (verified Dec 9)",
+          "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "ngo_s",
@@ -1606,21 +2806,57 @@
       "s": "el_haprat",
       "t": "Mida",
       "type": "publisher",
-      "word": "Mida describes the publication as an initiative of the nonprofit El Haprat.",
-      "src": "https://mida.org.il/about/"
+      "word": "Mida describes itself as an initiative of the nonprofit El Haprat.",
+      "src": "https://mida.org.il/about-mida/",
+      "evidence": [
+        {
+          "url": "https://mida.org.il/about-mida/",
+          "excerpt": "The ‘Mida’ site is an initiative of El Haprat: Herut Ve’ahrayut Ezrahit (To the Individual: Civic Freedom and Responsibility), a non-profit organization"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Mida",
+          "word": "Mida describes the publication as an initiative of the nonprofit El Haprat.",
+          "src": "https://mida.org.il/about/"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "histadrut",
       "t": "Davar",
       "type": "publisher",
-      "word": "Davar was the Histadrut’s daily newspaper from 1925 to 1996. The federation launched its online successor in 2016.",
-      "src": "https://en.wikipedia.org/wiki/Davar"
+      "word": "The Histadrut owns the company that publishes today’s digital Davar, launched in 2016 after the original newspaper closed in 1996.",
+      "src": "https://www.davar1.co.il/about/",
+      "evidence": [
+        {
+          "url": "https://www.davar1.co.il/about/",
+          "excerpt": "המוציאה לאור: מערכת ״דבר העובדים בארץ ישראל בע״מ״ בעלים: ההסתדרות"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Davar",
+          "excerpt": "between 1925 and May 1996.[1] A similarly named website was launched in 2016, under the name Davar Rishon as an online outlet by the Histadrut"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Davar",
+          "word": "Davar was the Histadrut’s daily newspaper from 1925 to 1996. The federation launched its online successor in 2016.",
+          "src": "https://en.wikipedia.org/wiki/Davar"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Davar"
+      ]
     },
     {
       "s": "adelson",
       "t": "f_trump",
       "type": "donation",
-      "word": "Sheldon and Miriam Adelson contributed to Trump’s campaigns and inauguration.",
+      "word": "Contributed to Donald Trump’s US political campaigns with Miriam Adelson.",
       "src": "https://en.wikipedia.org/wiki/Miriam_Adelson"
     },
     {
@@ -1634,15 +2870,49 @@
       "s": "tlapid",
       "t": "Maariv",
       "type": "role",
-      "word": "Wrote for Maariv and served as an editor there.",
-      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93"
+      "word": "Wrote for Maariv and was appointed its editorial secretary in 1974.",
+      "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
+          "excerpt": "ב-1974 מונה למזכיר המערכת ב\"מעריב\""
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
+          "excerpt": "עוד באותה שנה החל לפיד לכתוב בעיתון,[6] ומילא ב\"מעריב\" מגוון תפקידים"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Maariv",
+          "word": "Wrote for Maariv and served as an editor there.",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93"
+        },
+        "verdict": "qualify job title"
+      },
+      "evidenceSources": []
     },
     {
       "s": "rosenthal",
       "t": "Yedioth",
       "type": "role",
-      "word": "Worked at Yedioth Ahronoth from 1986 to 1999.",
-      "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C"
+      "word": "Worked for Yedioth Ahronoth from 1986 to 1999, including as its deputy editor.",
+      "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C",
+      "evidence": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C",
+          "excerpt": "בשנים 1986–1999 שימש בתפקידים שונים בעיתון \"ידיעות אחרונות\", בהם ראש מערכת החדשות וסגן עורך העיתון"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Yedioth",
+          "word": "Worked at Yedioth Ahronoth from 1986 to 1999.",
+          "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": []
     },
     {
       "s": "plesner",
@@ -1659,18 +2929,519 @@
       "src": "https://en.wikipedia.org/wiki/Yohanan_Plesner"
     },
     {
-      "s": "plesner",
-      "t": "Maariv",
-      "type": "role",
-      "word": "Writes opinion articles for The Jerusalem Post.",
-      "src": "https://www.jpost.com/author/yohanan-plesner"
-    },
-    {
       "s": "baratz",
       "t": "el_haprat",
       "type": "role",
       "word": "Served as chief executive of El Haprat.",
       "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5"
+    },
+    {
+      "s": "plesner",
+      "t": "JPost",
+      "type": "role",
+      "word": "Contributed multiple opinion articles to The Jerusalem Post.",
+      "src": "https://www.jpost.com/author/yohanan-plesner",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/author/yohanan-plesner",
+          "excerpt": "Yohanan Plesner\nIsrael's next government must answer the real 'day after' question - opinion"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Maariv",
+          "word": "Writes opinion articles for The Jerusalem Post.",
+          "src": "https://www.jpost.com/author/yohanan-plesner"
+        },
+        "verdict": "wrong endpoint if standalone Maariv"
+      },
+      "evidenceSources": []
+    },
+    {
+      "s": "glick",
+      "t": "JPost",
+      "type": "role",
+      "word": "Became deputy managing editor of The Jerusalem Post in March 2002.",
+      "src": "https://www.jpost.com/author/caroline-b-glick",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/author/caroline-b-glick",
+          "excerpt": "In March 2002, she accepted the position of deputy managing editor of The Jerusalem Post."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "shelah",
+      "t": "Ynet",
+      "type": "role",
+      "word": "Was one of Ynet’s original columnists when it launched in 2000.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=201459",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=201459",
+          "excerpt": "בין כותבי הטורים האישיים: אמנון לוי, עופר שלח, מוטי אשכנזי וגדי טאוב."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yedioth_group",
+      "t": "Ynet",
+      "type": "publisher",
+      "word": "Yedioth Media Group launched Ynet in 2000.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=201459",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=201459",
+          "excerpt": "\"ידיעות אחרונות\" פיתח את אתר YNet ועבד עליו במתכונת פיילוט כ-3 שנים."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yedioth_group",
+      "t": "Yedioth",
+      "type": "publisher",
+      "word": "Yedioth Media Group publishes the Yedioth Ahronoth newspaper.",
+      "src": "https://www.ynetnews.com/articles/0,7340,L-3028645,00.html",
+      "evidence": [
+        {
+          "url": "https://www.ynetnews.com/articles/0,7340,L-3028645,00.html",
+          "excerpt": "Yedioth Media Group, which publishes Yedioth Ahronoth"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "schocken_family",
+      "t": "Haaretz",
+      "type": "own",
+      "word": "The family held 75% of the Haaretz Group after the December 2019 share purchase. The September 2021 chart also identifies the family as owners.",
+      "src": "https://en.wikipedia.org/wiki/Haaretz#History_and_ownership",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "wertheim_family",
+      "t": "Ch12",
+      "type": "own",
+      "word": "The September 2021 chart identifies Dudi and Drorit Wertheim in the ownership chain of Keshet, the Channel 12 broadcaster.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001277785",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "globes_owners",
+      "t": "Globes",
+      "type": "own",
+      "word": "The September 2021 ownership chart lists the Bar-On family and Anat Agmon at Globes and names Alona Bar-On as chair. The newspaper’s ownership history identifies both women as owners.",
+      "src": "https://he.wikipedia.org/wiki/גלובס",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "shai",
+      "t": "p_labor",
+      "type": "party",
+      "word": "Labor MK from February 5, 2013 to March 31, 2015 and again from January 1 to April 30, 2019.",
+      "src": "https://oknesset.org/members/12961.html"
+    },
+    {
+      "s": "shai",
+      "t": "p_zu",
+      "type": "party",
+      "word": "Represented Zionist Union from March 31, 2015 to January 1, 2019.",
+      "src": "https://oknesset.org/members/12961.html"
+    },
+    {
+      "s": "ylapid",
+      "t": "p_bw",
+      "type": "party",
+      "word": "Represented the Blue and White parliamentary faction in the 21st, 22nd and early 23rd Knessets, 2019–2020.",
+      "src": "https://oknesset.org/members/878.html"
+    },
+    {
+      "s": "eichler",
+      "t": "p_agudat",
+      "type": "party",
+      "word": "Represented Agudat Yisrael as a distinct faction during the 24th Knesset, August 15 to November 15, 2022.",
+      "src": "https://oknesset.org/members/754.html"
+    },
+    {
+      "s": "glick",
+      "t": "MakorRishon",
+      "type": "role",
+      "word": "Served as Makor Rishon’s chief diplomatic commentator until March 2002 and returned as lead columnist in 2004.",
+      "src": "https://www.jpost.com/author/caroline-b-glick",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/author/caroline-b-glick",
+          "excerpt": "in 2004, in addition to her work at the Post, she resumed writing for Makor Rishon as the paper’s lead columnist and commentator."
+        }
+      ],
+      "date": "2000–March 2002; 2004",
+      "evidenceSources": []
+    },
+    {
+      "s": "magal",
+      "t": "Walla",
+      "type": "role",
+      "word": "Was editor of Walla when he announced his move into politics in December 2014.",
+      "src": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+          "excerpt": "Magal, the editor of the Hebrew-language news website Walla"
+        }
+      ],
+      "date": "2014-12-28",
+      "evidenceSources": []
+    },
+    {
+      "s": "magal",
+      "t": "Galatz",
+      "type": "role",
+      "word": "Reported for Army Radio before December 2014.",
+      "src": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+          "excerpt": "in the past a reporter for Army Radio and Channel 10"
+        }
+      ],
+      "date": "Before December 2014 (reported 2014-12-28)",
+      "evidenceSources": []
+    },
+    {
+      "s": "bahloul",
+      "t": "Ashams",
+      "type": "role",
+      "word": "Radio Ashams listed Bahloul as presenter of Al-Mustashar and Yom Jadid in December 2026.",
+      "src": "https://ashams.com/author/2525-زهير-بهلول",
+      "evidence": [
+        {
+          "url": "https://ashams.com/author/2525-زهير-بهلول",
+          "excerpt": "مقدّم برنامجي \"المستشار\" و\"يوم جديد\" في إذاعة الشمس، عضو كنيست سابق عن حزب العمل الإسرائيلي حتى عام 2018."
+        },
+        {
+          "url": "https://ashams.com/article/432366",
+          "excerpt": "لقاء مع المحامي مرشد جبالي · من تقديم زهير بهلول"
+        }
+      ],
+      "date": "Staff page checked 2026-12-09; broadcast 2026-12-09",
+      "evidenceSources": [
+        "https://ashams.com/article/432366"
+      ]
+    },
+    {
+      "s": "p_shas",
+      "t": "HaDerech",
+      "type": "organ",
+      "word": "Shas launched HaDerech as its party newspaper in August 2017 after it lost control of Yom LeYom.",
+      "src": "https://www.kikar.co.il/haredim-news/240760",
+      "evidence": [
+        {
+          "url": "https://www.kikar.co.il/haredim-news/240760",
+          "excerpt": "הודיע יו״ר התנועה השר אריה דרעי באופן רשמי על הקמת עיתון חדש שישמש כביטאונה של המפלגה"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5001270,00.html",
+          "excerpt": "תנועת ש״ס השיקה הבוקר (יום ה׳) עיתון חדש שייתן ביטוי בולט לפעילות הפוליטית והפרלמנטרית של המפלגה"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "מפלגת ש״ס · הדרך"
+        }
+      ],
+      "date": "2017-07-30 announced; 2017-08-10 launched",
+      "evidenceSources": [
+        "https://www.ynet.co.il/articles/0,7340,L-5001270,00.html",
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "magal",
+      "t": "Radio103",
+      "type": "role",
+      "word": "Co-hosted a 103FM current-affairs show with Ben Caspit, documented in 2025 and December 2026.",
+      "src": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
+      "evidence": [
+        {
+          "url": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
+          "excerpt": "ינון מגל ובן כספית פותחים את המיקרופון בימים שני עד רביעי ב-09:00"
+        },
+        {
+          "url": "https://www.ice.co.il/research/news/article/1076966",
+          "excerpt": "ינון מגל ובן כספית שבירידה קלה"
+        }
+      ],
+      "date": "Program and episodes checked 2026-12-09; independent corroboration 2025-07-30",
+      "evidenceSources": [
+        "https://www.ice.co.il/research/news/article/1076966"
+      ]
+    },
+    {
+      "s": "esegal",
+      "t": "Radio103",
+      "type": "role",
+      "word": "Co-hosted a 103FM show with Eyal Berkovic in 2025 and December 2026.",
+      "src": "https://103fm.maariv.co.il/program/אראל-סגל.aspx",
+      "evidence": [
+        {
+          "url": "https://103fm.maariv.co.il/program/אראל-סגל.aspx",
+          "excerpt": "אראל סג\"ל ואיל ברקוביץ'"
+        },
+        {
+          "url": "https://www.ice.co.il/research/news/article/1076966",
+          "excerpt": "תוכניתם המשותפת של אראל סג\"ל ואייל ברקוביץ' ברדיו 103"
+        }
+      ],
+      "date": "2025-07-30; episodes checked 2026-12-09",
+      "evidenceSources": [
+        "https://www.ice.co.il/research/news/article/1076966"
+      ]
+    },
+    {
+      "s": "p_maki",
+      "t": "AlIttihad",
+      "type": "own",
+      "word": "The Communist Party of Israel identified itself as owner and manager of the Haifa Arabic newspaper Al-Ittihad in February 2019.",
+      "src": "https://maki.org.il/en/?p=17560",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=17560",
+          "excerpt": "owned and managed by the the Communist Party of Israel"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "המפלגה הקומוניסטית הישראלית (מק״י) · אל-איתיחאד"
+        }
+      ],
+      "date": "2019-02-06",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "aida_touma_sliman",
+      "t": "AlIttihad",
+      "type": "role",
+      "word": "Aida Touma-Sliman was named editor-in-chief of Al-Ittihad in April 2011.",
+      "src": "https://maki.org.il/en/?p=120",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "Aida Touma-Sliman Named New Editor-in-Chief of Al-Ittihad, Daily Communist Newspaper in Israel"
+        }
+      ],
+      "date": "2011-04-16",
+      "evidenceSources": []
+    },
+    {
+      "s": "aida_touma_sliman",
+      "t": "p_maki",
+      "type": "party",
+      "word": "The party identified Touma-Sliman as a member of its political bureau and head of its international department.",
+      "src": "https://maki.org.il/en/?p=120",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "member of the Political Bureau of the CPI"
+        }
+      ],
+      "date": "2011-04-16",
+      "evidenceSources": []
+    },
+    {
+      "s": "azur",
+      "t": "Maariv",
+      "type": "own",
+      "word": "The Jerusalem Post acquired the Maariv brand under Eli Azur in 2014. Globes identified Maariv as his asset in 2020.",
+      "src": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+      "evidence": [
+        {
+          "url": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+          "excerpt": "also bought \"Ma’ariv’s\" subscriber base, archives, and brand"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-eli-azur-buying-walla-from-bezeq-1001342782",
+          "excerpt": "Azur owns several media assets, among them local radio stations, sports channels, street hoardings, and Hebrew daily Ma'ariv."
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "אלי עזור · מעריב"
+        }
+      ],
+      "date": "2014–2020; also mapped September 2021",
+      "evidenceSources": [
+        "https://en.globes.co.il/en/article-eli-azur-buying-walla-from-bezeq-1001342782",
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "azur",
+      "t": "JPost",
+      "type": "own",
+      "word": "Globes identified Eli Azur as the owner of The Jerusalem Post in April 2014. The September 2021 ownership map also places the paper in his group.",
+      "src": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+      "evidence": [
+        {
+          "url": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+          "excerpt": "\"The Jerusalem Post\", owned by publisher Eli Azur"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "אלי עזור · ג׳רוזלם פוסט"
+        }
+      ],
+      "date": "2014 and September 2021",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "azur",
+      "t": "Radio103",
+      "type": "own",
+      "word": "Globes identified Eli Azur as a co-owner of Radio Lelo Hafsaka (103FM) in 2007. The September 2021 ownership map includes 103FM in his regional radio holdings.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1000281142",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000281142",
+          "excerpt": "רדיו ללא הפסקה, שנמצאת בבעלות אלי עזור, דודי ויסמן, אמנון דיק ורשת קלאב הוטל"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "אלי עזור · רדיו אזורי · 103FM (רדיו ללא הפסקה)"
+        }
+      ],
+      "date": "2007 and September 2021",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "p_maki",
+      "t": "ZoHaDerekh",
+      "type": "publisher",
+      "word": "Maki published the Hebrew weekly Zo HaDerekh and launched its daily website in February 2021.",
+      "src": "https://maki.org.il/en/?p=26460",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=26460",
+          "excerpt": "the Hebrew-language newspaper of the Communist Party of Israel (CPI)"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "המפלגה הקומוניסטית הישראלית (מק״י) · זו-הדרך"
+        }
+      ],
+      "date": "February and September 2021",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "suhail_karram",
+      "t": "Ashams",
+      "type": "own",
+      "word": "ICE identified Suhail Karram as owner of Radio Ashams in January 2019. The September 2021 ownership map also names him at the station.",
+      "src": "https://www.ice.co.il/media/news/article/758694",
+      "evidence": [
+        {
+          "url": "https://www.ice.co.il/media/news/article/758694",
+          "excerpt": "קבוצת א שמס בבעלות סוהיל כראם"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "excerpt": "סוהיל כראם · רדיו א-שמס"
+        }
+      ],
+      "date": "2019 and September 2021",
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf"
+      ]
+    },
+    {
+      "s": "saar",
+      "t": "p_likud",
+      "type": "party",
+      "word": "Represented Likud in the 26th Knesset from November 10, 2026.",
+      "src": "https://oknesset.org/members/725.html"
+    },
+    {
+      "s": "arnonsegal",
+      "t": "p_rz",
+      "type": "candidacy",
+      "word": "Ran in the Religious Zionist Party’s 2022 Knesset-list primary.",
+      "src": "https://www.inn.co.il/news/571502"
+    },
+    {
+      "s": "arnonsegal",
+      "t": "MakorRishon",
+      "type": "role",
+      "word": "Described writing a weekly Makor Rishon column on the Temple Mount for nine and a half years in a 2021 interview.",
+      "src": "https://www.inn.co.il/news/489865"
+    },
+    {
+      "s": "even",
+      "t": "saar",
+      "type": "personal",
+      "word": "Geula Even married Gideon Sa’ar in May 2013. Sa’ar represented Likud in the 26th Knesset.",
+      "src": "https://www.walla.co.il/celebs/local-news/2642684"
+    },
+    {
+      "s": "asegal",
+      "t": "arnonsegal",
+      "type": "personal",
+      "word": "Amit Segal is Arnon Segal’s brother. Arnon ran in the Religious Zionist Party primary in 2022.",
+      "src": "https://www.israelhayom.co.il/health/article/14380783"
+    },
+    {
+      "s": "asegal",
+      "t": "hsegal",
+      "type": "personal",
+      "word": "Hagai Segal is Amit Segal’s father. Hagai’s historical organizational affiliation belongs to Hagai.",
+      "src": "https://www.israelhayom.co.il/health/article/14380783"
+    },
+    {
+      "s": "ylapid",
+      "t": "tlapid",
+      "type": "personal",
+      "word": "Yair Lapid is Tommy Lapid’s son. Each had his own parliamentary and party career.",
+      "src": "https://en.wikipedia.org/wiki/Yair_Lapid"
+    },
+    {
+      "s": "regev",
+      "t": "netanyahu",
+      "type": "personal",
+      "word": "In a 2017 court case, Benjamin Netanyahu described Amos Regev as a personal friend.",
+      "src": "https://www.the7eye.org.il/259365"
+    },
+    {
+      "s": "adelson",
+      "t": "netanyahu",
+      "type": "personal",
+      "word": "Netanyahu described Sheldon Adelson as a personal friend in a 2017 court case.",
+      "src": "https://www.the7eye.org.il/259365"
+    },
+    {
+      "s": "miriam_adelson",
+      "t": "IH",
+      "type": "publisher",
+      "word": "Miriam is the publisher of Israel Hayom. The Adelson family owns the company identified by the newspaper as its primary shareholder.",
+      "src": "https://www.israelhayom.com/writer/dr-miriam-adelson/"
+    },
+    {
+      "s": "miriam_adelson",
+      "t": "f_trump",
+      "type": "donation",
+      "word": "Supported Donald Trump’s US presidential campaigns.",
+      "src": "https://en.wikipedia.org/wiki/Miriam_Adelson"
     }
   ],
   "camps": [
@@ -1679,21 +3450,21 @@
       "cx": 1.42,
       "cy": 0.79,
       "r": 0.28,
-      "title": "RIGHT CAMP - Likud & allies"
+      "title": "Right camp"
     },
     {
       "id": "C",
       "cx": 0.8,
       "cy": 0.84,
       "r": 0.155,
-      "title": "CENTER - Yesh Atid / Kadima / B&W"
+      "title": "Center camp"
     },
     {
       "id": "L",
       "cx": 0.33,
       "cy": 0.84,
       "r": 0.165,
-      "title": "LEFT - Labor / Meretz / ZU"
+      "title": "Left camp"
     },
     {
       "id": "NR",
@@ -1724,7 +3495,7 @@
       "cx": 0.81,
       "cy": 0.24,
       "r": 0.105,
-      "title": "Camp unassigned"
+      "title": "Unassigned"
     }
   ]
 }
