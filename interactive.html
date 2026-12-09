@@ -122,6 +122,94 @@ const raw = byId('netdata').textContent;
 // The supplied snapshot includes Markdown escapes that JSON does not accept.
 const {nodes, links, camps} = JSON.parse(raw.replace(/\\([~_()])/g, '$1'));
 const portraits = {"netanyahu": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu", "name": "Benjamin Netanyahu"}, "karhi": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Shlomo_Karhi_%28SHL_8894%29.jpg/330px-Shlomo_Karhi_%28SHL_8894%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shlomo_Karhi", "name": "Shlomo Karhi"}, "kara": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ayob_Kara_%281%29_%28cropped%29.JPG/330px-Ayob_Kara_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Ayoob_Kara", "name": "Ayoob Kara"}, "erdan": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Michael_Regan_met_with_Gilad_Erdan_at_EPA_HQ_2021_%28cropped%29.jpg/330px-Michael_Regan_met_with_Gilad_Erdan_at_EPA_HQ_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Gilad_Erdan", "name": "Gilad Erdan"}, "bismuth": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Boaz_Bismuth_%28cropped%29.jpeg/330px-Boaz_Bismuth_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Boaz_Bismuth", "name": "Boaz Bismuth"}, "bardugo": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Yaakov_Bardugo_1.jpg/330px-Yaakov_Bardugo_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yaakov_Bardugo", "name": "Yaakov Bardugo"}, "distel": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Galit_Distel-Atbaryan.jpg/330px-Galit_Distel-Atbaryan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Galit_Distel-Atbaryan", "name": "Galit Distel-Atbaryan"}, "heinrich": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tal_Heinrich4146.JPG/330px-Tal_Heinrich4146.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Tal_Heinrich", "name": "Tal Heinrich"}, "filber": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Shlomo_Filber.jpg/330px-Shlomo_Filber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shlomo_Filber", "name": "Shlomo Filber"}, "magal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Yinon_Magal_%28cropped2%29.jpg/330px-Yinon_Magal_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yinon_Magal", "name": "Yinon Magal"}, "ylapid": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yair_Lapid_%28D1237-011%29.jpg/330px-Yair_Lapid_%28D1237-011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yair_Lapid", "name": "Yair Lapid"}, "tlapid": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tommy_Lapid_%2800360860%29.jpg/330px-Tommy_Lapid_%2800360860%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Tommy_Lapid", "name": "Tommy Lapid"}, "asegal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Amit_Segal_2015_%28cropped%29.jpg/330px-Amit_Segal_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Amit_Segal", "name": "Amit Segal"}, "chetboun": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Yoni_Chetboun_Profile.jpg/330px-Yoni_Chetboun_Profile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Yoni_Chetboun", "name": "Yoni Chetboun"}, "orbach": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uri-Orbach-0001.jpg/330px-Uri-Orbach-0001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Uri_Orbach", "name": "Uri Orbach"}, "glick": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/65/CarolineGlick.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled", "source": "https://en.wikipedia.org/wiki/Caroline_Glick", "name": "Caroline Glick"}, "shelah": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D7%A2%D7%95%D7%A4%D7%A8_%D7%A9%D7%9C%D7%971.jpg/330px-%D7%A2%D7%95%D7%A4%D7%A8_%D7%A9%D7%9C%D7%971.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Ofer_Shelah", "name": "Ofer Shelah"}, "yachimovich": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA_%D7%A4%D7%A8%D7%95%D7%A4%D7%99%D7%9C_%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5.png/330px-%D7%AA%D7%9E%D7%95%D7%A0%D7%AA_%D7%A4%D7%A8%D7%95%D7%A4%D7%99%D7%9C_%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Shelly_Yachimovich", "name": "Shelly Yachimovich"}, "michaeli": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Merav_Michaeli_%28R_H_4127%29.jpg/330px-Merav_Michaeli_%28R_H_4127%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Merav_Michaeli", "name": "Merav Michaeli"}, "bensimon": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Daniel_Ben-Simon.JPG/330px-Daniel_Ben-Simon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon", "name": "Daniel Ben-Simon"}, "rosenthal": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Miki-102_%281%29.jpg/330px-Miki-102_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Mickey_Rosenthal", "name": "Mickey Rosenthal"}, "bahloul": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Zouheir_Bahloul.jpg/330px-Zouheir_Bahloul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail", "source": "https://en.wikipedia.org/wiki/Zouheir_Bahloul", "name": "Zouheir Bahloul"}};
+const displayNames = {
+  "netanyahu": "Benjamin Netanyahu",
+  "karhi": "Shlomo Karhi",
+  "kara": "Ayoob Kara",
+  "erdan": "Gilad Erdan",
+  "bismuth": "Boaz Bismuth",
+  "bardugo": "Yaakov Bardugo",
+  "distel": "Galit Distel-Atbaryan",
+  "hefetz": "Nir Hefetz",
+  "heinrich": "Tal Heinrich",
+  "baratz": "Ran Baratz",
+  "filber": "Shlomo Filber",
+  "magal": "Yinon Magal",
+  "chetboun": "Yoni Chetboun",
+  "orbach": "Uri Orbach",
+  "glick": "Caroline Glick",
+  "riklin": "Shimon Riklin",
+  "ylapid": "Yair Lapid",
+  "shelah": "Ofer Shelah",
+  "yachimovich": "Shelly Yachimovich",
+  "michaeli": "Merav Michaeli",
+  "bensimon": "Daniel Ben-Simon",
+  "rosenthal": "Mickey Rosenthal",
+  "bahloul": "Zouheir Bahloul",
+  "horowitz": "Nitzan Horowitz",
+  "sarid": "Yossi Sarid",
+  "bensasson": "Menahem Ben-Sasson",
+  "shai": "Nachman Shai",
+  "haimovich": "Miki Haimovich",
+  "tlapid": "Tommy Lapid",
+  "sgal": "Sharon Gal",
+  "svetlova": "Ksenia Svetlova",
+  "ketzaleh": "Yaakov Katz (Ketzaleh)",
+  "eichler": "Yisrael Eichler",
+  "mozes": "Noni Mozes",
+  "elovitch": "Shaul & Iris Elovitch",
+  "azur": "Eli Azur",
+  "adelson": "Sheldon & Miriam Adelson",
+  "regev": "Amos Regev",
+  "amrousi": "Emily Amrousi",
+  "hsegal": "Hagai Segal",
+  "esegal": "Erel Segal",
+  "yeshua": "Ilan Yeshua",
+  "drahi": "Patrick Drahi",
+  "blavatnik": "Len Blavatnik",
+  "even": "Geula Even",
+  "asegal": "Amit Segal",
+  "mirilashvili": "Michael Mirilashvili",
+  "p_shas": "Shas",
+  "p_agudat": "Agudat Yisrael",
+  "p_degel": "Degel HaTorah",
+  "Ch14": "Channel 14",
+  "IH": "Israel Hayom",
+  "Walla": "Walla",
+  "Maariv": "Maariv/JPost",
+  "Arutz": "Arutz Sheva",
+  "Mida": "Mida",
+  "Yated": "Yated Ne'eman",
+  "YomLeYom": "Yom LeYom",
+  "Hamodia": "Hamodia",
+  "MakorRishon": "Makor Rishon",
+  "i24": "i24NEWS",
+  "Galatz": "Galei Tzahal",
+  "Ch12": "Channel 12",
+  "Kan": "Kan (public)",
+  "Yedioth": "Yedioth / Ynet",
+  "Ch13": "Channel 13",
+  "Haaretz": "Haaretz",
+  "Ch9": "Channel 9",
+  "p_ya": "Yesh Atid",
+  "p_bw": "Blue and White",
+  "p_shin": "Shinui",
+  "p_kad": "Kadima",
+  "p_likud": "Likud",
+  "p_labor": "Labor",
+  "p_meretz": "Meretz",
+  "p_zu": "Zionist Union",
+  "p_utj": "United Torah Judaism",
+  "p_yb": "Yisrael Beiteinu",
+  "p_nu": "National Union",
+  "p_by": "Bayit Yehudi",
+  "ngo_s": "Settler movement",
+  "ngo_j": "Jewish Underground",
+  "f_ad": "Sheldon & Miriam Adelson",
+  "f_bl": "Len Blavatnik",
+  "f_trump": "Donald Trump / Republican Party"
+};
+for (const node of nodes) node.name = displayNames[node.id] || node.name;
 const colors = {R:'#1f4e9c', C:'#17a589', L:'#c0392b', F:'#7f8c8d', N:'#6c3483'};
 const types = {
   court:{label:'Court', color:'#a93226'},
@@ -253,6 +341,53 @@ function text(label,x,y,size,ink,weight=600,halo=false) {
   ctx.fillStyle = ink;
   ctx.fillText(label,x,y);
 }
+const bandFractions = [0.30, 0.53, 0.74, 1];
+const campMembers = new Map(camps.map(camp =>
+  [camp.id, nodes.filter(node => !isOutlet(node) && node.camp === camp.id)]
+));
+
+// A band keeps its home disk. Members near its edge make a local bulge;
+// beyond that edge the same fill forms a separate island around the member.
+function drawCampBands(context, camp) {
+  const members = campMembers.get(camp.id);
+  const center = screen(camp.cx, camp.cy);
+  for (let level = 4; level >= 1; level--) {
+    const base = camp.r * bandFractions[level - 1];
+    const disks = [{x:center.x, y:center.y, r:base * view.scale}];
+    for (const node of members) {
+      const rank = node.ring || 1;
+      if (rank > level) continue;
+      const radius = node.radius + camp.r * (0.055 + 0.035 * (level - rank));
+      if (Math.hypot(node.x - camp.cx, node.y - camp.cy) + radius > base) {
+        disks.push({...screen(node.x, node.y), r:radius * view.scale});
+      }
+    }
+
+    context.save();
+    // Cut holes independently so overlapping exclusions stay empty.
+    for (const node of nodes) {
+      if (!isOutlet(node) && node.camp === camp.id && (node.ring || 1) <= level) continue;
+      const point = screen(node.x, node.y);
+      const marker = node.image ? Math.max(view.scale < 340 ? 3.5 : 7, node.radius * view.scale) : node.radius * view.scale;
+      const clearRadius = marker + 2;
+      if (!disks.some(disk => Math.hypot(disk.x-point.x, disk.y-point.y) < disk.r + clearRadius)) continue;
+      context.beginPath();
+      context.rect(0, 0, view.width, view.height);
+      context.moveTo(point.x + clearRadius, point.y);
+      context.arc(point.x, point.y, clearRadius, 0, Math.PI * 2);
+      context.clip('evenodd');
+    }
+    context.beginPath();
+    for (const disk of disks) {
+      context.moveTo(disk.x + disk.r, disk.y);
+      context.arc(disk.x, disk.y, disk.r, 0, Math.PI * 2);
+    }
+    context.fillStyle = colors[camp.id] + '14';
+    context.fill();
+    context.restore();
+  }
+}
+
 function draw() {
   ctx.setTransform(view.dpr,0,0,view.dpr,0,0);
   ctx.clearRect(0,0,view.width,view.height);
@@ -271,17 +406,8 @@ function draw() {
   for (const camp of camps) {
     const {x,y} = screen(camp.cx,camp.cy);
     const ink = colors[camp.id];
-    const members = nodes.filter(node => !isOutlet(node) && node.camp === camp.id);
-    const limits = [0,.30,.53,.74,1].map(fraction => camp.r*fraction);
-    for (let ring=1; ring<=4; ring++) {
-      for (const node of members.filter(node => (node.ring || 1) === ring)) {
-        limits[ring] = Math.max(limits[ring], Math.hypot(node.x-camp.cx,node.y-camp.cy)+node.radius+.012);
-      }
-      limits[ring] = Math.max(limits[ring],limits[ring-1]+.008);
-    }
-    const r = limits[4]*scale;
-    for (let ring=4; ring>=1; ring--) circle(x,y,limits[ring]*scale,ink+'14');
-
+    drawCampBands(ctx, camp);
+    const r = camp.r * scale;
     const [title, subtitle] = camp.title.split(' - ');
     const size = compact ? (camp.id === 'N' ? 7 : 9) : clamp(scale*.020,12,21);
     text(title,x,y-r-(subtitle ? size*.75+8 : 6),size,ink,800,true);
@@ -472,7 +598,10 @@ function showDetails(node, pin=false, trigger=null) {
     dot.style.setProperty('--ink',types[type].color);
     title.append(other.name);
     append(item,'p',types[type].label).className='link-meta';
-    if (word) append(item,'p',word);
+    if (type === 'affinity') {
+      const actor = lookup.get(word?.split(': ').pop());
+      append(item,'p',actor ? 'Shared actor: ' + actor.name : word);
+    } else if (word) append(item,'p',word);
     const source=sourceURL(src);
     if (source) {
       if (!source.complete) {
