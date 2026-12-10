@@ -4054,33 +4054,27 @@
     },
     {
       "id": "Kan",
-      "name": "Kan",
-      "kind": "outlet",
-      "camp": "",
-      "x": 1.4828,
-      "y": 0.3774,
-      "metric": "Reshet Bet · 19.1% radio exposure · TGI 2025",
-      "na": false,
-      "audience": {
-        "value": 19.1,
-        "medium": "radio",
-        "source": "https://www.ice.co.il/research/news/article/1101449",
-        "unit": "radio exposure (%)",
-        "period": "2025",
-        "population": "Israeli TGI survey, named station only",
-        "estimate": false,
-        "excerpt": "כאן רשת ב' עם 19.1%"
-      },
-      "previousMetric": {
-        "label": "radio 936K/day TGI · TV top 3.5%",
-        "audience": {
-          "value": 936000.0,
-          "medium": "radio",
-          "source": "https://www.ice.co.il/media/news/article/1101457"
-        }
-      },
+      "name": "Kan (Israeli Public Broadcasting Corporation)",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.84,
+      "y": 0.24,
+      "ring": null,
       "servicePeriods": [],
-      "placementPeriods": []
+      "placementPeriods": [],
+      "placement": "Israel’s public broadcaster operates Kan 11 television and Kan Reshet Bet radio. Its broadcasting services began on May 15, 2017.",
+      "placementSource": "https://www.kan.org.il/content-pages/about/",
+      "sourceReview": {
+        "previousMetric": {
+          "label": "radio 936K/day TGI · TV top 3.5%",
+          "audience": {
+            "value": 936000.0,
+            "medium": "radio",
+            "source": "https://www.ice.co.il/media/news/article/1101457"
+          }
+        },
+        "verdict": "Retired combined radio/television note. The service nodes carry independently attributed measurements."
+      }
     },
     {
       "id": "Ch9",
@@ -5765,6 +5759,163 @@
       "placementSource": "https://cdn.the7eye.org.il/uploads/2017/09/makor-rishon21022022.pdf",
       "servicePeriods": [],
       "placementPeriods": []
+    },
+    {
+      "id": "Kan11",
+      "name": "Kan 11",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.46,
+      "y": 0.36,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": true,
+      "audience": null,
+      "metric": "3.9% prime-time rating · 2025",
+      "metricSource": "https://www.ice.co.il/tv-rating/news/article/1097838",
+      "audienceNote": "Annual average for the 20:00–23:00 slot. ICE’s main evening news comparison omits Kan 11, so this separate prime-time figure is excluded from the main-news bubble-size scale.",
+      "supplementalAudience": [
+        {
+          "value": 3.9,
+          "medium": "TV",
+          "source": "https://www.ice.co.il/tv-rating/news/article/1097838",
+          "unit": "prime-time average rating (%)",
+          "period": "2025",
+          "population": "Israeli TV ratings panel, 20:00–23:00",
+          "estimate": false,
+          "excerpt": "פריים טיים (20:00-23:00): קשת 12 - 14.8% | רשת 13 - 6.8% | ערוץ 14 - 5.9% | כאן 11 - 3.9%"
+        }
+      ]
+    },
+    {
+      "id": "KanBet",
+      "name": "Kan Reshet Bet",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.51,
+      "y": 0.39,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": false,
+      "audience": {
+        "value": 19.1,
+        "medium": "radio",
+        "source": "https://www.ice.co.il/research/news/article/1101449",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "כאן רשת ב' עם 19.1%"
+      },
+      "metric": "19.1% radio exposure · TGI 2025",
+      "audienceNote": "Full-year TGI radio exposure for Kan Reshet Bet, January–December 2025."
+    },
+    {
+      "id": "schlein",
+      "name": "schlein",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.309,
+      "y": 0.904,
+      "ring": 4,
+      "placement": "Lior Schlein is Merav Michaeli’s partner. Michaeli represented Labor in the Knesset.",
+      "placementSource": "https://www.ynet.co.il/news/article/sk7uganc1g",
+      "placementContext": "p_labor",
+      "indirectPlacement": {
+        "via": "michaeli",
+        "party": "p_labor",
+        "relationshipSource": "https://www.ynet.co.il/news/article/sk7uganc1g",
+        "partySource": "https://oknesset.org/members/881.html",
+        "period": "Partners since 2007. Party dates follow Michaeli’s documented Labor representation and leadership.",
+        "note": "The placement identifies Michaeli’s party. Schlein’s own political views are unassigned."
+      },
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 19",
+          "camp": "L"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-01-01",
+          "src": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+          "label": "Via partner Merav Michaeli: Labor, in the Zionist Union faction, Knesset 20",
+          "camp": "L"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-01-01",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Zionist Union parliamentary faction, Knesset 20",
+          "camp": "L"
+        },
+        {
+          "from": "2019-01-01",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 20",
+          "camp": "L"
+        },
+        {
+          "from": "2019-08-01",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 21",
+          "camp": "L"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 22",
+          "camp": "L"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-03-23",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor–Meretz joint faction parliamentary faction, Knesset 23",
+          "camp": "L"
+        },
+        {
+          "from": "2020-03-23",
+          "to": "2020-04-06",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor–Meretz joint faction parliamentary faction, Knesset 23",
+          "camp": "L"
+        },
+        {
+          "from": "2020-04-06",
+          "to": "2021-04-06",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 23",
+          "camp": "L"
+        },
+        {
+          "from": "2021-01-24",
+          "to": "2024-05-28",
+          "src": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+          "label": "Via partner Merav Michaeli: Labor leader",
+          "camp": "L"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-11-15",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 24",
+          "camp": "L"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://oknesset.org/members/881.html",
+          "label": "Via partner Merav Michaeli: Labor parliamentary faction, Knesset 25",
+          "camp": "L"
+        }
+      ]
     }
   ],
   "links": [
@@ -7693,7 +7844,7 @@
     },
     {
       "s": "even",
-      "t": "Kan",
+      "t": "Kan11",
       "type": "role",
       "word": "Presented the main evening news on Kan 11 from May 2017 to December 2018.",
       "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
@@ -7724,7 +7875,7 @@
     },
     {
       "s": "yachimovich",
-      "t": "Kan",
+      "t": "KanBet",
       "type": "role",
       "word": "Co-hosted a Kan Reshet Bet radio show from March 2020 to February 2022.",
       "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
@@ -10785,6 +10936,283 @@
         "https://www.the7eye.org.il/263175"
       ],
       "strokeClass": "terms"
+    },
+    {
+      "s": "Kan",
+      "t": "Kan11",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation launched Kan 11 television on May 15, 2017 and operates the service.",
+      "src": "https://www.kan.org.il/lobby/kan11/",
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Kan_11"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.kan.org.il/lobby/kan11/",
+          "date": "2026-12-10",
+          "excerpt": "כאן 11: סדרות ותכניות טלוויזיה לצפייה ישירה בחינם [VOD]"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kan_11",
+          "excerpt": "Operated by the Israeli Public Broadcasting Corporation (IPBC), it launched on 15 May 2017"
+        }
+      ],
+      "periods": [
+        {
+          "from": "2017-05-15",
+          "to": "2026-12-10",
+          "src": "https://en.wikipedia.org/wiki/Kan_11",
+          "label": "Public broadcaster’s Kan 11 television service from its launch; operation also verified on the broadcaster’s site on December 10, 2026."
+        }
+      ]
+    },
+    {
+      "s": "Kan",
+      "t": "KanBet",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation launched Kan Reshet Bet radio on May 15, 2017 and operates the service.",
+      "src": "https://www.kan.org.il/content/kan/kan-b/",
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%A8%D7%A9%D7%AA_%D7%91%27"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-b/",
+          "date": "2026-12-10",
+          "excerpt": "כאן חדשות ברשת ב': תחנת האקטואליה והחדשות המובילה בשידור חי"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%A8%D7%A9%D7%AA_%D7%91%27",
+          "excerpt": "התחנה התחדשה במסגרת תאגיד השידור הישראלי ב-15 במאי 2017 בשם כאן רשת ב'"
+        }
+      ],
+      "periods": [
+        {
+          "from": "2017-05-15",
+          "to": "2026-12-10",
+          "src": "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%A8%D7%A9%D7%AA_%D7%91%27",
+          "label": "Public broadcaster’s Kan Reshet Bet radio service from its launch; operation also verified on the broadcaster’s site on December 10, 2026."
+        }
+      ]
+    },
+    {
+      "s": "ylapid",
+      "t": "JPost",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote signed opinion and commentary for The Jerusalem Post. Each date links to an individual piece.",
+      "src": "https://www.jpost.com/author/yair-lapid",
+      "periods": [
+        {
+          "src": "https://www.jpost.com/opinion/article-780862",
+          "label": "Signed commentary: Lapid to 'Post': How Israel can involve PA in post-war Gaza - opinion",
+          "from": "2024-01-05",
+          "to": "2024-01-05"
+        },
+        {
+          "src": "https://www.jpost.com/israel-hamas-war/article-798257",
+          "label": "Signed commentary: Why each generation must know our Exodus - comment",
+          "from": "2024-04-22",
+          "to": "2024-04-22"
+        },
+        {
+          "src": "https://www.jpost.com/opinion/article-823764",
+          "label": "Signed commentary: Yair Lapid: Israel must embrace democratic, liberal ideals to defeat its enemies - opinion",
+          "from": "2024-10-08",
+          "to": "2024-10-08"
+        },
+        {
+          "src": "https://www.jpost.com/opinion/article-857792",
+          "label": "Signed commentary: Yair Lapid: As Iran vows our destruction, Israel unites - opinion",
+          "from": "2025-06-15",
+          "to": "2025-06-15"
+        },
+        {
+          "src": "https://www.jpost.com/opinion/article-912425",
+          "label": "Signed commentary: Yair Lapid: The upcoming election is about what we want Israel to be - opinion",
+          "from": "2026-10-23",
+          "to": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "s": "ylapid",
+      "t": "IH",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote a signed election opinion piece for Israel Hayom on March 21, 2021.",
+      "src": "https://www.israelhayom.com/2021/03/21/we-will-foster-unity/",
+      "periods": [
+        {
+          "src": "https://www.israelhayom.com/2021/03/21/we-will-foster-unity/",
+          "label": "Signed election opinion: We will foster unity",
+          "from": "2021-03-21",
+          "to": "2021-03-21"
+        }
+      ]
+    },
+    {
+      "s": "ylapid",
+      "t": "TimesIL",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published signed posts on The Times of Israel’s contributor platform, The Blogs.",
+      "src": "https://blogs.timesofisrael.com/author/yair-lapid/",
+      "periods": [
+        {
+          "src": "https://blogs.timesofisrael.com/only-the-center-can-hold-democracy-and-the-battle-of-ideas/",
+          "label": "Contributor post on The Blogs: Only the center can hold: Democracy and the battle of ideas",
+          "from": "2020-04-22",
+          "to": "2020-04-22"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/the-netanyahu-failure-a-lockdown-instead-of-a-plan/",
+          "label": "Contributor post on The Blogs: The Netanyahu failure: A lockdown instead of a plan",
+          "from": "2020-09-24",
+          "to": "2020-09-24"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/yitzhak-rabins-true-legacy-is-trust/",
+          "label": "Contributor post on The Blogs: Yitzhak Rabin's true legacy is trust",
+          "from": "2020-10-29",
+          "to": "2020-10-29"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/this-is-your-country-and-we-will-not-let-the-violence-win/",
+          "label": "Contributor post on The Blogs: This is your country and we will not let the violence win",
+          "from": "2021-05-14",
+          "to": "2021-05-14"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/its-not-about-me-its-about-us/",
+          "label": "Contributor post on The Blogs: It's not about me – it's about us",
+          "from": "2022-10-31",
+          "to": "2022-10-31"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/the-deep-democratic-instinct-of-patriotic-israelis/",
+          "label": "Contributor post on The Blogs: The deep democratic instinct of patriotic Israelis",
+          "from": "2023-03-13",
+          "to": "2023-03-13"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/three-questions-for-the-global-far-left/",
+          "label": "Contributor post on The Blogs: Three questions for the global far left",
+          "from": "2023-10-25",
+          "to": "2023-10-25"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/so-now-were-not-allowed-to-eliminate-terrorists/",
+          "label": "Contributor post on The Blogs: So now we're not allowed to eliminate terrorists?",
+          "from": "2024-08-19",
+          "to": "2024-08-19"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/iran-declared-war-on-israel-long-ago-now-it-is-facing-the-consequences/",
+          "label": "Contributor post on The Blogs: Iran declared war on Israel long ago; now it is facing the consequences",
+          "from": "2025-06-13",
+          "to": "2025-06-13"
+        },
+        {
+          "src": "https://blogs.timesofisrael.com/what-makes-countries-successful/",
+          "label": "Contributor post on The Blogs: What makes countries successful",
+          "from": "2026-10-15",
+          "to": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "s": "michaeli",
+      "t": "TimesIL",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published a signed video post on The Times of Israel’s contributor platform, The Blogs, on July 4, 2017.",
+      "src": "https://blogs.timesofisrael.com/watch-without-secular-jews-there-would-be-no-israel-and-no-jews/",
+      "periods": [
+        {
+          "src": "https://blogs.timesofisrael.com/watch-without-secular-jews-there-would-be-no-israel-and-no-jews/",
+          "label": "Contributor post on The Blogs: WATCH: Without secular Jews there would be no Israel and no Jews",
+          "from": "2017-07-04",
+          "to": "2017-07-04"
+        }
+      ]
+    },
+    {
+      "s": "schlein",
+      "t": "michaeli",
+      "type": "personal",
+      "strokeClass": "family",
+      "relationshipLabel": "Partners",
+      "word": "Lior Schlein and Merav Michaeli have been partners since 2007.",
+      "src": "https://www.ynet.co.il/news/article/sk7uganc1g",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/sk7uganc1g",
+          "date": "2025-04-16",
+          "excerpt": "הפכה לאם לשלושה יחד עם בן זוגה ליאור שליין"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%99%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%99%D7%99%D7%9F",
+          "excerpt": "בת זוגו משנת 2007 היא חברת הכנסת ומנחת הטלוויזיה לשעבר מרב מיכאלי"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%9C%D7%99%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%99%D7%99%D7%9F"
+      ],
+      "periods": [
+        {
+          "from": "2007",
+          "to": "2026-12-10",
+          "src": "https://he.wikipedia.org/wiki/%D7%9C%D7%99%D7%90%D7%95%D7%A8_%D7%A9%D7%9C%D7%99%D7%99%D7%9F",
+          "label": "Partners since 2007 according to Schlein’s biography, checked December 10, 2026. Ynet also identified them as partners in April 2025."
+        }
+      ]
+    },
+    {
+      "s": "schlein",
+      "t": "Ch13",
+      "type": "role",
+      "strokeClass": "role",
+      "relationshipLabel": "Presenter",
+      "word": "Presented Gav HaUma on Reshet 13 from January 2019 through its March 2020 finale. Reshet cancelled the program in August 2020.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001340565",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001340565",
+          "date": "2020-08-25",
+          "excerpt": "בתוך ההפקה הוא חובש מספר כובעים: של מגיש, מפיק וכותב."
+        },
+        {
+          "url": "https://13tv.co.il/item/entertainment/gav-hauma/season-10/episodes/bfpu0-1009400/",
+          "date": "2019-01-30",
+          "excerpt": "מוכנים לצחוק? ליאור שליין, גלית חוגי, רותם אבוהב, עידו רוזנבלום וגיא לואל רוצים לשמוע סוף סוף את בני גנץ מדבר"
+        },
+        {
+          "url": "https://13tv.co.il/item/entertainment/gav-hauma/season-11/episodes/q-tmi-2005401/",
+          "date": "2020-03-15",
+          "excerpt": "גב האומה, עונה 11, פרק 30: סוף עונה"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%91_%D7%94%D7%90%D7%95%D7%9E%D7%94",
+          "excerpt": "העונה העשירית של \"גב האומה\" (שודרה בערוץ רשת 13) החלה ב-18 בינואר 2019 והסתיימה ב-26 ביוני 2019."
+        }
+      ],
+      "evidenceSources": [
+        "https://13tv.co.il/entertainment/gav-hauma/",
+        "https://13tv.co.il/item/entertainment/gav-hauma/season-10/episodes/bfpu0-1009400/",
+        "https://13tv.co.il/item/entertainment/gav-hauma/season-11/episodes/q-tmi-2005401/",
+        "https://he.wikipedia.org/wiki/%D7%92%D7%91_%D7%94%D7%90%D7%95%D7%9E%D7%94"
+      ],
+      "periods": [
+        {
+          "from": "2019-01-18",
+          "to": "2020-03-15",
+          "src": "https://he.wikipedia.org/wiki/%D7%92%D7%91_%D7%94%D7%90%D7%95%D7%9E%D7%94",
+          "label": "Presenter of the Reshet 13 run from the season 10 premiere to the season 11 finale. The series had breaks between broadcasts."
+        }
+      ]
     }
   ],
   "camps": [
