@@ -4310,7 +4310,7 @@
     },
     {
       "id": "Arutz",
-      "name": "Arutz",
+      "name": "Arutz Sheva / Israel National News · website",
       "kind": "outlet",
       "camp": "",
       "x": 0.7976,
@@ -7168,6 +7168,1981 @@
         "text": "Entered the 26th Knesset as an MK on November 10, 2026. He served as prime minister from June 13, 2021 to July 1, 2022.",
         "url": "https://oknesset.org/members/864.html"
       }
+    },
+    {
+      "id": "VestyPrint",
+      "name": "Vesti newspaper (print, closed 2018)",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.59,
+      "y": 0.35,
+      "r": 0.016,
+      "metric": "n/a",
+      "na": true,
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "Vesty",
+      "name": "Vesty (Russian-language website)",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.99,
+      "y": 0.28,
+      "r": 0.016,
+      "metric": "n/a",
+      "na": true,
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "NewsRuIL",
+      "name": "NEWSru.co.il",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.03,
+      "y": 0.33,
+      "r": 0.016,
+      "metric": "n/a",
+      "na": true,
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "yedioth_internet",
+      "name": "Yedioth Internet",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.78,
+      "y": 0.25,
+      "ring": null,
+      "placement": "Named operator of Vesty and Ynet in the 2026 terms of use.",
+      "placementSource": "https://www.vesty.co.il/main/article/7ke7pjfao",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "media_ru_ltd",
+      "name": "Media.Ru Ltd",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.78,
+      "y": 0.25,
+      "ring": null,
+      "placement": "Operator named in the Hebrew legal terms on the NEWSru.co.il masthead.",
+      "placementSource": "https://www.newsru.co.il/info/team",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "evgeny_finkel",
+      "name": "Evgeny Finkel",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.78,
+      "y": 0.25,
+      "ring": null,
+      "placement": "Named as NEWSru.co.il editor-in-chief on its Russian-language masthead.",
+      "placementSource": "https://www.newsru.co.il/info/team",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "gabi_wolfson",
+      "name": "Gabi Wolfson",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.78,
+      "y": 0.25,
+      "ring": null,
+      "placement": "Named as NEWSru.co.il political commentator on its masthead.",
+      "placementSource": "https://www.newsru.co.il/info/team",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "Makan33",
+      "name": "Makan 33",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "18% · watched at least five minutes weekly (%) · August 2022",
+      "audience": {
+        "value": 18,
+        "medium": "Arab TV survey 2022",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=39",
+        "unit": "watched at least five minutes weekly (%)",
+        "period": "August 2022",
+        "population": "Arab society in Israel, age 15+, excluding East Jerusalem. Representative sample of 1,000.",
+        "estimate": false,
+        "excerpt": "כאן 33 18%"
+      },
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Arab society in Israel, age 15+, excluding East Jerusalem. Representative sample of 1,000.; watched at least five minutes weekly (%); August 2022."
+    },
+    {
+      "id": "MakanRadio",
+      "name": "Makan Radio",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "28% · listened for at least five minutes yesterday (%) · August 2022",
+      "audience": {
+        "value": 28,
+        "medium": "Arab radio survey 2022",
+        "unit": "listened for at least five minutes yesterday (%)",
+        "period": "August 2022",
+        "population": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=31",
+        "excerpt": "רדיו מכאן 28%",
+        "estimate": false
+      },
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem; listened for at least five minutes yesterday (%); August 2022."
+    },
+    {
+      "id": "KanReka",
+      "name": "Kan REKA",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Audience figure not verified in this broadcast census."
+    },
+    {
+      "id": "alexander_levin",
+      "name": "Alexander Levin",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "The regulator traces control of Channel 9 through a corporate holding.",
+      "placementSource": "https://www.rashut2.org.il/media/1859/%D7%A2%D7%A8%D7%95%D7%A5-9.png",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "ronit_ganon_amit",
+      "name": "Ronit Ganon-Amit",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Appointed network CEO of i24NEWS in January 2025.",
+      "placementSource": "https://www.jpost.com/israel-news/article-836626",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "RadioNas",
+      "name": "Radio Nas",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "26% · listened for at least five minutes yesterday (%) · August 2022",
+      "audience": {
+        "value": 26,
+        "medium": "Arab radio survey 2022",
+        "unit": "listened for at least five minutes yesterday (%)",
+        "period": "August 2022",
+        "population": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem",
+        "source": "https://cdn.the7eye.org.il/uploads/2022/12/%D7%9E%D7%97%D7%A7%D7%A8-%D7%9E%D7%93%D7%99%D7%94-%D7%91%D7%9E%D7%92%D7%96%D7%A8-%D7%94%D7%A2%D7%A8%D7%91%D7%992-2022.pdf#page=31",
+        "excerpt": "א-נאס 26%",
+        "estimate": false
+      },
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Representative sample of 1,000 respondents aged 15+ in Arab society in Israel, excluding East Jerusalem; listened for at least five minutes yesterday (%); August 2022."
+    },
+    {
+      "id": "KolBarama",
+      "name": "Kol Barama",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Audience figure not verified in this broadcast census."
+    },
+    {
+      "id": "GaleiIsrael",
+      "name": "Galei Israel",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Audience figure not verified in this broadcast census."
+    },
+    {
+      "id": "RadioHaifa",
+      "name": "Radio Haifa",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.7,
+      "y": 0.13,
+      "ring": null,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audienceNote": "Audience figure not verified in this broadcast census."
+    },
+    {
+      "id": "firas_khatib",
+      "name": "Firas Khatib",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Radio Nas station CEO listed in the regulator’s regional radio directory.",
+      "placementSource": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "yaakov_grodka",
+      "name": "Yaakov Grodka",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.81,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Kol Barama credits Grodka with presenting its main current-affairs edition.",
+      "placementSource": "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "p_hadash",
+      "name": "Hadash · Democratic Front for Peace and Equality",
+      "kind": "party",
+      "camp": "L",
+      "ring": null,
+      "x": 0.315,
+      "y": 0.835,
+      "placement": "Hadash is the left-wing front established by Rakah and other movements for the 1977 election.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "1977",
+          "to": "2026-12-10",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+          "label": "Hadash, founded for the ninth Knesset election and active at the date of review",
+          "camp": "L"
+        }
+      ]
+    },
+    {
+      "id": "shlomo_benizri",
+      "name": "Shlomo Benizri",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.39,
+      "y": 0.8,
+      "placement": "A former Shas MK and minister, he became editor of Yom LeYom after Shas moved its newspaper operation to HaDerech.",
+      "placementSource": "https://oknesset.org/members/25.html",
+      "placementContext": "p_shas",
+      "servicePeriods": [
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 15"
+        },
+        {
+          "from": "1999-07-06",
+          "to": "2000-07-11",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 28"
+        },
+        {
+          "from": "2001-03-07",
+          "to": "2002-05-23",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 29"
+        },
+        {
+          "from": "2002-06-03",
+          "to": "2003-02-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 29"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 16"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2003-02-27",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 29"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-04-27",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 17"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 13",
+          "camp": "R"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 14",
+          "camp": "R"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 15",
+          "camp": "R"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 16",
+          "camp": "R"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-04-27",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 17",
+          "camp": "R"
+        }
+      ]
+    },
+    {
+      "id": "yulia_shamalov_berkovich",
+      "name": "Yulia Shamalov-Berkovich",
+      "kind": "person",
+      "camp": "C",
+      "ring": 2,
+      "x": 0.79,
+      "y": 0.76,
+      "placement": "Kadima Knesset member. The dated record concerns a past parliamentary term.",
+      "placementSource": "https://oknesset.org/members/848.html",
+      "placementContext": "p_kad",
+      "servicePeriods": [
+        {
+          "from": "2009-07-02",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/848.html",
+          "label": "Kadima parliamentary service, Knesset 18"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2009-07-02",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/848.html",
+          "label": "Kadima parliamentary service, Knesset 18",
+          "camp": "C"
+        }
+      ]
+    },
+    {
+      "id": "tamar_gozansky",
+      "name": "Tamar Gozansky",
+      "kind": "person",
+      "camp": "L",
+      "ring": 2,
+      "x": 0.32,
+      "y": 0.76,
+      "placement": "Hadash, including the 1996 joint Hadash–Balad faction Knesset member. The dated record concerns a past parliamentary term.",
+      "placementSource": "https://oknesset.org/members/31.html",
+      "placementContext": "p_hadash",
+      "servicePeriods": [
+        {
+          "from": "1990-07-04",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 12"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-03-08",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-03-08",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 15"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "1990-07-04",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 12",
+          "camp": "L"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 13",
+          "camp": "L"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-03-08",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14",
+          "camp": "L"
+        },
+        {
+          "from": "1999-03-08",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14",
+          "camp": "L"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 15",
+          "camp": "L"
+        }
+      ]
+    },
+    {
+      "id": "moshe_gafni",
+      "name": "Moshe Gafni",
+      "kind": "person",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.38,
+      "y": 0.76,
+      "placement": "United Torah Judaism Knesset member. The 25th Knesset records include independently dated parliamentary service.",
+      "placementSource": "https://oknesset.org/members/35.html",
+      "placementContext": "p_utj",
+      "servicePeriods": [
+        {
+          "from": "1994-06-28",
+          "to": "1996-04-08",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-10-23",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 15"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2005-01-12",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 16"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-12-18",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 17"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 18"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 19"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-01-09",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 20"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "1994-06-28",
+          "to": "1996-04-08",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 13",
+          "camp": "R"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-10-23",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 14",
+          "camp": "R"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 15",
+          "camp": "R"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2005-01-12",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 16",
+          "camp": "R"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-12-18",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 17",
+          "camp": "R"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 18",
+          "camp": "R"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 19",
+          "camp": "R"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-01-09",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25",
+          "camp": "R"
+        }
+      ],
+      "coreService": {
+        "text": "Represented United Torah Judaism in Knesset 25 from November 15, 2022 to November 10, 2026.",
+        "url": "https://oknesset.org/members/35.html"
+      }
+    },
+    {
+      "id": "yaakov_tesler",
+      "name": "Yaakov Tesler",
+      "kind": "person",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.38,
+      "y": 0.76,
+      "placement": "United Torah Judaism Knesset member. The 25th Knesset records include independently dated parliamentary service.",
+      "placementSource": "https://oknesset.org/members/996.html",
+      "placementContext": "p_utj",
+      "servicePeriods": [
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23"
+        },
+        {
+          "from": "2021-04-08",
+          "to": "2021-06-13",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-06-03",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2025-07-02",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2021-04-08",
+          "to": "2021-06-13",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-06-03",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2025-07-02",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25",
+          "camp": "R"
+        }
+      ],
+      "coreService": {
+        "text": "The 25th Knesset record includes November 15, 2022 to July 2, 2025. A further term begins July 17, 2025; its endpoint is not supplied in the cited page.",
+        "url": "https://oknesset.org/members/996.html"
+      }
+    },
+    {
+      "id": "Besheva",
+      "name": "B’Sheva",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.28,
+      "y": 0.26,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": false,
+      "metric": "5.6% print exposure · TGI 2025",
+      "audience": {
+        "value": 5.6,
+        "medium": "print",
+        "unit": "print exposure (%)",
+        "period": "2025",
+        "source": "https://www.inn.co.il/news/688700",
+        "population": "Israeli TGI survey, readership of the religious weekly",
+        "estimate": false,
+        "excerpt": "״בשבע״ ירד מ-7.0% ל-5.6%"
+      },
+      "audienceNote": "Full-year 2025 TGI report on the Hebrew-language religious weekly."
+    },
+    {
+      "id": "ArutzRadio",
+      "name": "Arutz Sheva · historical radio station",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.17,
+      "y": 0.34,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "audienceNote": "Offshore and terrestrial broadcasts ended on October 20, 2003. No comparable archived audience measure was established.",
+      "status": "Historical radio station; terrestrial broadcasts ended in 2003."
+    },
+    {
+      "id": "israel_national_news_ltd",
+      "name": "Israel National News · company 512977950",
+      "kind": "organization",
+      "camp": "U",
+      "ring": null,
+      "x": 0.93,
+      "y": 0.34,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "placement": "The terms of service name Israel National News as operator of the Arutz Sheva news websites.",
+      "placementSource": "https://www.inn.co.il/terms"
+    },
+    {
+      "id": "gilad_sharon",
+      "name": "Gilad Sharon",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.39,
+      "y": 0.74,
+      "ring": 2,
+      "placement": "Publicly explained registering for Likud in 2016. His membership duration was reported again in 2019.",
+      "placementSource": "https://www.inn.co.il/news/327198",
+      "placementPeriods": [
+        {
+          "from": "2016-07-29",
+          "to": "2019-01-09",
+          "src": "https://www.maariv.co.il/news/politics/Article-679533",
+          "label": "Likud enrollment described in a 2016 interview and independently documented at the 2019 primary eligibility dispute",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "michael_kleiner",
+      "name": "Michael Kleiner",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.42,
+      "y": 0.81,
+      "ring": 1,
+      "placement": "Headed Likud’s internal party court in 2013 and was identified as its serving president in August 2026. His last recorded parliamentary term ended in 2003.",
+      "placementSource": "https://www.timesofisrael.com/head-of-party-court-among-likud-figures-detained-for-questioning-in-tax-fraud-probe/",
+      "placementPeriods": [
+        {
+          "from": "2013-07-03",
+          "to": "2013-07-03",
+          "src": "https://www.jpost.com/diplomacy-and-politics/likud-court-head-vows-to-put-law-above-ideology-318513",
+          "label": "New head of Likud’s internal party court",
+          "camp": "R"
+        },
+        {
+          "from": "2026-08-05",
+          "to": "2026-08-05",
+          "src": "https://www.timesofisrael.com/head-of-party-court-among-likud-figures-detained-for-questioning-in-tax-fraud-probe/",
+          "label": "Identified as serving president of Likud’s internal party court",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1982-01-19",
+          "to": "1984-08-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK, Knesset 10"
+        },
+        {
+          "from": "1988-12-06",
+          "to": "1992-07-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK, Knesset 12"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK, Knesset 15"
+        }
+      ],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "eldad_yaniv",
+      "name": "Eldad Yaniv",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.35,
+      "y": 0.75,
+      "ring": 2,
+      "placement": "Maariv’s NRG profile identified Yaniv as Labor’s legal counsel in August 2004.",
+      "placementSource": "https://www.makorrishon.co.il/nrg/online/1/ART/770/088.html",
+      "placementPeriods": [
+        {
+          "from": "2004-08-21",
+          "to": "2004-08-21",
+          "src": "https://www.makorrishon.co.il/nrg/online/1/ART/770/088.html",
+          "label": "Identified as Labor party legal counsel",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_labor"
+    },
+    {
+      "id": "efraim_davidi",
+      "name": "Efraim Davidi",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.8,
+      "ring": 1,
+      "placement": "Maki published Davidi’s name on its elected political bureau roster in April 2012.",
+      "placementSource": "https://maki.org.il/en/?p=449",
+      "placementPeriods": [
+        {
+          "from": "2012-04-22",
+          "to": "2012-04-22",
+          "src": "https://maki.org.il/en/?p=449",
+          "label": "CPI published the elected political bureau roster",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_maki"
+    },
+    {
+      "id": "michaeli_a",
+      "name": "Anastassia Michaeli",
+      "camp": "R",
+      "kind": "person",
+      "x": 1.39,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented Yisrael Beiteinu in the 18th Knesset. She previously presented Russian-language television.",
+      "placementSource": "https://oknesset.org/members/834.html",
+      "placementPeriods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/834.html",
+          "label": "Yisrael Beiteinu, Knesset 18",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 18"
+        }
+      ]
+    },
+    {
+      "id": "lipman_dov",
+      "name": "Dov Lipman",
+      "camp": "C",
+      "kind": "person",
+      "x": 0.82,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented Yesh Atid in the 19th Knesset and subsequently contributed commentary.",
+      "placementSource": "https://oknesset.org/members/877.html",
+      "placementPeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/877.html",
+          "label": "Yesh Atid, Knesset 19",
+          "camp": "C"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 19"
+        }
+      ]
+    },
+    {
+      "id": "einat_wilf",
+      "name": "Einat Wilf",
+      "camp": "C",
+      "kind": "person",
+      "x": 0.82,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented Labor and then Independence. In September 2026 she joined Yoaz Hendel’s Reservists electoral slate after founding Oz. Her Labor link is historical.",
+      "placementSource": "https://www.timesofisrael.com/liveblog_entry/former-labor-mk-einat-wilf-joins-yoaz-hendels-reservists-party/",
+      "placementPeriods": [
+        {
+          "from": "2010-01-10",
+          "to": "2011-01-17",
+          "src": "https://oknesset.org/members/849.html",
+          "label": "Labor, Knesset 18",
+          "camp": "L"
+        },
+        {
+          "from": "2011-01-17",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/849.html",
+          "label": "Independence, Knesset 18",
+          "camp": "C"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2010-01-10",
+          "to": "2013-02-05",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 18"
+        }
+      ]
+    },
+    {
+      "id": "emile_habibi",
+      "name": "Emile Habibi",
+      "camp": "L",
+      "kind": "person",
+      "x": 0.29,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented the original Communist Party and then Rakah after the 1965 split. He edited Al-Ittihad in Arabic.",
+      "placementSource": "https://oknesset.org/members/414.html",
+      "placementPeriods": [
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Original Maki, before the 1965 split, Knesset 2",
+          "camp": "L"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Original Maki, before the 1965 split, Knesset 3",
+          "camp": "L"
+        },
+        {
+          "from": "1961-10-09",
+          "to": "1965-09-01",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Original Maki, before the 1965 split, Knesset 5",
+          "camp": "L"
+        },
+        {
+          "from": "1965-09-01",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 5",
+          "camp": "L"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 6",
+          "camp": "L"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1972-02-16",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 7",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 2"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 3"
+        },
+        {
+          "from": "1961-10-09",
+          "to": "1965-11-22",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1972-02-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 7"
+        }
+      ]
+    },
+    {
+      "id": "ahmad_saad",
+      "name": "Ahmad Sa’ad",
+      "camp": "L",
+      "kind": "person",
+      "x": 0.29,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented Hadash in the 14th Knesset. A party paper also identifies him as a member of Hadash’s bureau and editor of Al-Ittihad.",
+      "placementSource": "https://oknesset.org/members/95.html",
+      "placementPeriods": [
+        {
+          "from": "1996-06-17",
+          "to": "1999-03-08",
+          "src": "https://oknesset.org/members/95.html",
+          "label": "Hadash–Balad electoral faction, Knesset 14",
+          "camp": "L"
+        },
+        {
+          "from": "1999-03-08",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/95.html",
+          "label": "Hadash, Knesset 14",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 14"
+        }
+      ]
+    },
+    {
+      "id": "tzipi_hot",
+      "name": "Tzipi Hotovely",
+      "camp": "R",
+      "kind": "person",
+      "x": 1.39,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented Likud in the Knesset. Before entering parliament, she wrote opinion pieces in Maariv.",
+      "placementSource": "https://oknesset.org/members/825.html",
+      "placementPeriods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 18",
+          "camp": "R"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2014-07-09",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 19",
+          "camp": "R"
+        },
+        {
+          "from": "2014-07-09",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 19",
+          "camp": "R"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 21",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-07-05",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 23",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 18"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 19"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-04-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 20"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 22"
+        },
+        {
+          "from": "2020-01-21",
+          "to": "2020-03-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-05-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-07-05",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 23"
+        },
+        {
+          "from": "2020-05-17",
+          "to": "2020-08-02",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 35"
+        }
+      ]
+    },
+    {
+      "id": "erez_tadmor",
+      "name": "Erez Tadmor",
+      "camp": "R",
+      "kind": "person",
+      "x": 1.39,
+      "y": 0.8,
+      "ring": 1,
+      "placement": "Represented Likud in the 26th Knesset and previously served as Netanyahu’s speechwriter. The mapped person is distinct from the filmmaker of the same name.",
+      "placementSource": "https://oknesset.org/members/30941.html",
+      "placementPeriods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "src": "https://oknesset.org/members/30941.html",
+          "label": "Likud, Knesset 26",
+          "camp": "R"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%96_%D7%AA%D7%93%D7%9E%D7%95%D7%A8_(%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99)",
+          "label": "Was a spokesperson in Likud’s campaign communications operation",
+          "camp": "R",
+          "basis": "association"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 26"
+        }
+      ],
+      "coreService": {
+        "text": "Entered the 26th Knesset for Likud on November 10, 2026.",
+        "url": "https://oknesset.org/members/30941.html"
+      },
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "gershom_schocken",
+      "name": "Gershom Schocken",
+      "camp": "C",
+      "kind": "person",
+      "x": 0.82,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Editor of Haaretz for more than 50 years. Represented the Progressive Party in the third Knesset.",
+      "placementSource": "https://oknesset.org/members/640.html",
+      "placementPeriods": [
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/640.html",
+          "label": "Progressive Party, Knesset 3",
+          "camp": "C"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 3"
+        }
+      ]
+    },
+    {
+      "id": "p_progressive",
+      "name": "Progressive Party",
+      "kind": "party",
+      "ring": null,
+      "x": 0.8,
+      "y": 0.81,
+      "camp": "C",
+      "placement": "A liberal-socialist party founded in 1948. It merged with the General Zionists ahead of the 1961 elections.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/progressive-party/",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "1948",
+          "to": "1961",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/progressive-party/",
+          "label": "Progressive Party before its merger into the Liberal Party",
+          "camp": "C"
+        }
+      ]
+    },
+    {
+      "id": "hila_shay_vazan",
+      "name": "Hila Shay-Vazan",
+      "camp": "C",
+      "kind": "person",
+      "x": 0.82,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented the Blue and White faction in 2020–2021. Previously stood for Jewish Home at the municipal level and worked as a newspaper producer and local reporter.",
+      "placementSource": "https://oknesset.org/members/30766.html",
+      "placementPeriods": [
+        {
+          "from": "2020-06-21",
+          "to": "2020-10-06",
+          "src": "https://oknesset.org/members/30766.html",
+          "label": "Blue and White parliamentary faction after the breakup of the 2019 alliance, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2020-10-06",
+          "to": "2021-02-02",
+          "src": "https://oknesset.org/members/30766.html",
+          "label": "Blue and White parliamentary faction after the breakup of the 2019 alliance, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2013-10-16",
+          "to": "2013-10-16",
+          "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+          "label": "Named No. 2 on the Jewish Home list in the Modi’in municipal election",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2020-06-21",
+          "to": "2020-10-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 23"
+        },
+        {
+          "from": "2020-10-06",
+          "to": "2021-02-02",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 23"
+        }
+      ]
+    },
+    {
+      "id": "tawfik_toubi",
+      "name": "Tawfik Toubi",
+      "camp": "L",
+      "kind": "person",
+      "x": 0.29,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Represented the original Communist Party, Rakah and later Hadash in the Knesset. The publisher names him as a former editor-in-chief.",
+      "placementSource": "https://oknesset.org/members/430.html",
+      "placementPeriods": [
+        {
+          "from": "1949-02-14",
+          "to": "1951-08-20",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Original Maki, before the 1965 split, Knesset 1",
+          "camp": "L"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Original Maki, before the 1965 split, Knesset 2",
+          "camp": "L"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Original Maki, before the 1965 split, Knesset 3",
+          "camp": "L"
+        },
+        {
+          "from": "1959-11-30",
+          "to": "1961-09-04",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Original Maki, before the 1965 split, Knesset 4",
+          "camp": "L"
+        },
+        {
+          "from": "1961-09-04",
+          "to": "1965-09-01",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Original Maki, before the 1965 split, Knesset 5",
+          "camp": "L"
+        },
+        {
+          "from": "1965-09-01",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 5",
+          "camp": "L"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 6",
+          "camp": "L"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1974-01-21",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 7",
+          "camp": "L"
+        },
+        {
+          "from": "1974-01-21",
+          "to": "1977-03-15",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 8",
+          "camp": "L"
+        },
+        {
+          "from": "1977-03-15",
+          "to": "1977-06-13",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 8",
+          "camp": "L"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 9",
+          "camp": "L"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 10",
+          "camp": "L"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 11",
+          "camp": "L"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1990-07-04",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 12",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1949-02-14",
+          "to": "1951-08-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 1"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 2"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 3"
+        },
+        {
+          "from": "1959-11-30",
+          "to": "1961-09-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 4"
+        },
+        {
+          "from": "1961-09-04",
+          "to": "1965-11-22",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1974-01-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 7"
+        },
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 8"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 9"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 10"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 11"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1990-07-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 12"
+        }
+      ]
+    },
+    {
+      "id": "itzhak_meir_levin",
+      "name": "Yitzhak-Meir Levin",
+      "camp": "R",
+      "kind": "person",
+      "x": 1.39,
+      "y": 0.8,
+      "ring": 2,
+      "placement": "Led Agudat Yisrael. His son Yehuda Leib was Hamodia’s founding editor.",
+      "placementSource": "https://oknesset.org/members/477.html",
+      "placementPeriods": [
+        {
+          "from": "1948-05-04",
+          "to": "1949-02-10",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 0",
+          "camp": "R"
+        },
+        {
+          "from": "1949-02-14",
+          "to": "1951-08-20",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 1",
+          "camp": "R"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 2",
+          "camp": "R"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1955-11-03",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 3",
+          "camp": "R"
+        },
+        {
+          "from": "1955-11-03",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 3",
+          "camp": "R"
+        },
+        {
+          "from": "1959-11-30",
+          "to": "1960-08-09",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 4",
+          "camp": "R"
+        },
+        {
+          "from": "1960-08-09",
+          "to": "1961-09-04",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 4",
+          "camp": "R"
+        },
+        {
+          "from": "1961-09-04",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 5",
+          "camp": "R"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 6",
+          "camp": "R"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1971-08-07",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 7",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1948-05-04",
+          "to": "1949-02-14",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 0"
+        },
+        {
+          "from": "1948-05-14",
+          "to": "1949-02-14",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 0"
+        },
+        {
+          "from": "1949-02-14",
+          "to": "1951-08-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 1"
+        },
+        {
+          "from": "1949-02-14",
+          "to": "1949-03-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 0"
+        },
+        {
+          "from": "1949-03-10",
+          "to": "1950-11-01",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 1"
+        },
+        {
+          "from": "1950-11-01",
+          "to": "1951-08-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 2"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 2"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1951-10-08",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 2"
+        },
+        {
+          "from": "1951-10-08",
+          "to": "1952-09-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 3"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 3"
+        },
+        {
+          "from": "1959-11-30",
+          "to": "1961-09-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 4"
+        },
+        {
+          "from": "1961-09-04",
+          "to": "1965-11-22",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1971-08-07",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 7"
+        }
+      ]
+    },
+    {
+      "id": "yehuda_leib_levin",
+      "name": "Yehuda Leib Levin",
+      "camp": "R",
+      "kind": "person",
+      "x": 1.39,
+      "y": 0.8,
+      "ring": 3,
+      "placement": "His father, Yitzhak-Meir Levin, led Agudat Yisrael. Yehuda Leib served as Hamodia’s founding editor.",
+      "placementSource": "https://forward.com/news/165737/ruth-lichtenstein/",
+      "placementPeriods": [
+        {
+          "from": "1950",
+          "to": "1950",
+          "src": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "label": "Founding editor of Hamodia when it began publication in 1950",
+          "camp": "R",
+          "basis": "indirect",
+          "via": "itzhak_meir_levin"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_agudat",
+      "indirectPlacement": {
+        "via": "itzhak_meir_levin",
+        "party": "p_agudat",
+        "relationshipSource": "https://forward.com/news/165737/ruth-lichtenstein/",
+        "partySource": "https://oknesset.org/members/477.html",
+        "period": "1950, the newspaper’s founding year",
+        "note": "The documented party role belongs to his father."
+      }
+    },
+    {
+      "id": "AmitSegalTelegram",
+      "name": "Amit Segal · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "372 529 subscribers · 2026-12-10",
+      "audience": {
+        "value": 372529,
+        "medium": "Telegram",
+        "source": "https://t.me/amitsegal",
+        "unit": "Telegram subscribers",
+        "period": "2026-12-10",
+        "population": "Accounts subscribed to this public channel; no geographic restriction established.",
+        "estimate": false,
+        "excerpt": "372 529 subscribers"
+      },
+      "audienceNote": "Platform-reported Telegram subscribers observed December 10, 2026. Users may subscribe to multiple feeds.",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "AmitSegalWhatsApp",
+      "name": "Amit Segal · WhatsApp Channel",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "365K followers · 2026-12-10",
+      "audience": {
+        "value": 365000,
+        "medium": "WhatsApp",
+        "source": "https://www.whatsapp.com/channel/0029VaK2DLJEgGfPSYhs4u1Y",
+        "unit": "WhatsApp Channel followers (rounded)",
+        "period": "2026-12-10",
+        "population": "Accounts subscribed to this public channel; no geographic restriction established.",
+        "estimate": true,
+        "excerpt": "365K followers"
+      },
+      "audienceNote": "Platform-reported WhatsApp Channel followers (rounded) observed December 10, 2026. Display is rounded. Users may subscribe to multiple feeds.",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "IamShulmanFB",
+      "name": "I Am Shulman · civic Facebook group",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.85,
+      "y": 0.13,
+      "ring": null,
+      "na": false,
+      "metric": "more than 140,000 group members · Nov 2019",
+      "audience": {
+        "value": 140000,
+        "medium": "Facebook civic group",
+        "unit": "Facebook group members (historical lower bound)",
+        "source": "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+        "period": "November 18, 2019",
+        "population": "Membership accounts of the I Am Shulman Facebook group; location and activity not measured.",
+        "estimate": true,
+        "excerpt": "יותר מ-140 אלף חברים"
+      },
+      "audienceNote": "Reported historical lower bound for group membership. This metric does not measure readership, views, a 2026 audience or political support. Current group visibility was not verified.",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "abir_kara",
+      "name": "Abir Kara",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.38,
+      "y": 0.8,
+      "placement": "Co-founded the I Am Shulman civic Facebook group before serving as an MK elected on the Yamina list. Later established Economic Freedom in September 2022.",
+      "placementSource": "https://oknesset.org/members/1065.html",
+      "placementContext": "p_yamina",
+      "servicePeriods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-11-15",
+          "src": "https://he.wikipedia.org/wiki/אביר_קארה",
+          "label": "MK in the 24th Knesset."
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-26",
+          "src": "https://oknesset.org/members/1065.html",
+          "label": "Elected with Yamina in April 2021. On August 26, 2022 Kara announced he would not run with the successor list.",
+          "camp": "R"
+        }
+      ]
+    },
+    {
+      "id": "p_yamina",
+      "name": "Yamina",
+      "kind": "party",
+      "camp": "R",
+      "ring": null,
+      "x": 1.42,
+      "y": 0.8,
+      "placement": "Israeli right-wing electoral alliance. Its 24th Knesset activity is documented in Open Knesset; its composition changed over time.",
+      "placementSource": "https://en.wikipedia.org/wiki/Yamina",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-26",
+          "src": "https://oknesset.org/members/1065.html",
+          "label": "Yamina in the 24th Knesset during the dates of Kara’s documented affiliation shown here.",
+          "camp": "R"
+        }
+      ]
+    },
+    {
+      "id": "adelson_family",
+      "name": "Adelson family",
+      "kind": "ownership group",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.27,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "placement": "Israel Hayom identifies the family as owner of its primary shareholder. This statement establishes no Israeli party affiliation for the ownership group.",
+      "placementSource": "https://www.israelhayom.com/writer/dr-miriam-adelson/"
+    },
+    {
+      "id": "rockefeller_brothers_fund",
+      "name": "Rockefeller Brothers Fund",
+      "kind": "organization",
+      "camp": "U",
+      "x": 0.8,
+      "y": 0.27,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "placement": "Listed in the publisher’s funding disclosures. The disclosure establishes no Israeli party affiliation.",
+      "placementSource": "https://www.972mag.com/how-we-are-funded/"
     }
   ],
   "links": [
@@ -8062,10 +10037,32 @@
           "to": "2026-12-09",
           "src": "https://en.wikipedia.org/wiki/Caroline_Glick",
           "label": "International affairs adviser to the prime minister"
+        },
+        {
+          "from": "2025-02-02",
+          "to": "2025-02-02",
+          "src": "https://www.jns.org/israel-news/caroline-glick-appointed-as-adviser-to-netanyahu",
+          "label": "JNS reported Glick’s appointment as international affairs adviser"
+        },
+        {
+          "from": "2025-10-08",
+          "to": "2025-10-08",
+          "src": "https://www.jns.org/opinion/caroline-b-glick/what-have-we-learned-since-oct-7",
+          "label": "Glick identified as international affairs adviser alongside her signed opinion"
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "political"
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://www.jns.org/israel-news/caroline-glick-appointed-as-adviser-to-netanyahu",
+          "excerpt": "International Affairs Adviser to Israeli Prime Minister Benjamin Netanyahu"
+        },
+        {
+          "url": "https://www.jns.org/opinion/caroline-b-glick/what-have-we-learned-since-oct-7",
+          "excerpt": "international affairs advisor to Israeli Prime Minister Benjamin Netanyahu"
+        }
+      ]
     },
     {
       "s": "riklin",
@@ -8183,37 +10180,6 @@
       ],
       "evidenceSources": [],
       "strokeClass": "political"
-    },
-    {
-      "s": "ketzaleh",
-      "t": "Arutz",
-      "type": "role",
-      "word": "Helped establish the Arutz Sheva radio station.",
-      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
-      "evidence": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
-          "excerpt": "In 1987 Katz bought an oceangoing vessel upon which to set up a radio station, Arutz Sheva (Channel 7)"
-        }
-      ],
-      "sourceReview": {
-        "previous": {
-          "outlet": "Arutz",
-          "word": "Founder > National Union MK",
-          "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
-        },
-        "verdict": "supported"
-      },
-      "evidenceSources": [],
-      "periods": [
-        {
-          "from": "1987",
-          "to": "1987",
-          "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
-          "label": "Purchased a ship to establish the Arutz Sheva radio station."
-        }
-      ],
-      "strokeClass": "contribution"
     },
     {
       "s": "ketzaleh",
@@ -8431,7 +10397,8 @@
           "label": "Arnon Mozes is in the ownership chain of Yedioth Ahronoth in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "elovitch",
@@ -8468,7 +10435,8 @@
           "label": "Contemporary Walla management messages document Shaul’s control through Bezeq."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "yeshua",
@@ -8540,7 +10508,8 @@
           "label": "Walla is shown under Azur in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "adelson",
@@ -8667,37 +10636,6 @@
       "strokeClass": "authority"
     },
     {
-      "s": "hsegal",
-      "t": "Arutz",
-      "type": "role",
-      "word": "Directed the news department at Arutz Sheva radio.",
-      "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
-      "evidence": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Hagai_Segal",
-          "excerpt": "Segal was the director of the news department at Arutz Sheva"
-        }
-      ],
-      "sourceReview": {
-        "previous": {
-          "outlet": "Arutz",
-          "word": "Directed the news department at Arutz Sheva.",
-          "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
-        },
-        "verdict": "supported"
-      },
-      "evidenceSources": [],
-      "periods": [
-        {
-          "from": "1995",
-          "to": "1998",
-          "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
-          "label": "The Arutz Sheva biography identifies Segal as news director among the staff involved in the station’s broadcasts in this period; exact directorship dates are unspecified."
-        }
-      ],
-      "strokeClass": "leadership"
-    },
-    {
       "s": "esegal",
       "t": "Ch14",
       "type": "role",
@@ -8774,7 +10712,8 @@
           "label": "Contemporary reporting identified Drahi as owner of i24NEWS."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "asegal",
@@ -9811,10 +11750,12 @@
           "from": "2026-09-16",
           "to": "2026-09-16",
           "src": "https://www.ice.co.il/media/news/article/1130118",
-          "label": "Regulator approved transfer of control to the Merit Foundation."
+          "label": "Regulator approved transfer of control to the Merit Foundation.",
+          "equityOwnership": false
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "mirilashvili",
@@ -9843,7 +11784,8 @@
           "to": "2013-08",
           "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
           "label": "Awarded the licence for the heritage service later branded Channel 14.",
-          "strokeClass": "terms"
+          "strokeClass": "terms",
+          "equityOwnership": false
         },
         {
           "from": "2021-09",
@@ -9852,7 +11794,8 @@
           "label": "Shown as the owner of the Channel 20 predecessor in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "ngo_s",
@@ -10193,12 +12136,20 @@
       "s": "glick",
       "t": "JPost",
       "type": "role",
-      "word": "Became deputy managing editor of The Jerusalem Post in March 2002.",
+      "word": "Became deputy managing editor in March 2002. Her December 27, 2018 and January 4, 2019 opinion columns document later work for the Post.",
       "src": "https://www.jpost.com/author/caroline-b-glick",
       "evidence": [
         {
           "url": "https://www.jpost.com/author/caroline-b-glick",
           "excerpt": "In March 2002, she accepted the position of deputy managing editor of The Jerusalem Post."
+        },
+        {
+          "url": "https://www.jpost.com/opinion/column-one-do-election-results-matter-in-israel-575663",
+          "excerpt": "CAROLINE B. GLICK"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/column-one-the-next-stop-on-my-zionist-journey-576312",
+          "excerpt": "CAROLINE B. GLICK"
         }
       ],
       "evidenceSources": [],
@@ -10207,7 +12158,22 @@
           "from": "2002-03",
           "to": "2002-03",
           "src": "https://www.jpost.com/author/caroline-b-glick",
-          "label": "Accepted the deputy managing editor position."
+          "label": "Accepted the deputy managing editor position.",
+          "strokeClass": "leadership"
+        },
+        {
+          "from": "2018-12-27",
+          "to": "2018-12-27",
+          "src": "https://www.jpost.com/opinion/column-one-do-election-results-matter-in-israel-575663",
+          "label": "Published a signed opinion column on elections",
+          "strokeClass": "contribution"
+        },
+        {
+          "from": "2019-01-04",
+          "to": "2019-01-04",
+          "src": "https://www.jpost.com/opinion/column-one-the-next-stop-on-my-zionist-journey-576312",
+          "label": "Published a signed opinion column about her Knesset candidacy",
+          "strokeClass": "contribution"
         }
       ],
       "strokeClass": "leadership"
@@ -10310,7 +12276,8 @@
           "label": "Family holdings are identified in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "wertheim_family",
@@ -10329,7 +12296,8 @@
           "label": "Dudi and Drorit Wertheim appear in the Keshet ownership chain in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "globes_owners",
@@ -10348,7 +12316,8 @@
           "label": "The Bar-On family and Anat Agmon appear in the Globes ownership chain in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "shai",
@@ -10778,7 +12747,8 @@
           "label": "The Communist party and Al-Ittihad are linked in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "aida_touma_sliman",
@@ -10803,30 +12773,6 @@
         }
       ],
       "strokeClass": "authority"
-    },
-    {
-      "s": "aida_touma_sliman",
-      "t": "p_maki",
-      "type": "party",
-      "word": "The party identified Touma-Sliman as a member of its political bureau and head of its international department.",
-      "src": "https://maki.org.il/en/?p=120",
-      "evidence": [
-        {
-          "url": "https://maki.org.il/en/?p=120",
-          "excerpt": "member of the Political Bureau of the CPI"
-        }
-      ],
-      "date": "2011-04-16",
-      "evidenceSources": [],
-      "periods": [
-        {
-          "from": "2011-04-16",
-          "to": "2011-04-16",
-          "src": "https://maki.org.il/en/?p=120",
-          "label": "Maki political bureau membership stated by the party"
-        }
-      ],
-      "strokeClass": "political"
     },
     {
       "s": "azur",
@@ -10873,7 +12819,8 @@
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "azur",
@@ -10909,7 +12856,8 @@
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "azur",
@@ -10945,7 +12893,8 @@
           "label": "103FM is listed in Azur’s regional radio holdings in the September 2021 ownership chart."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "p_maki",
@@ -11853,7 +13802,8 @@
           "label": "Ownership observed in contemporary reporting"
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "panorama_group",
@@ -11990,7 +13940,8 @@
           "label": "Jaber described himself as sole owner after buying the remaining shares."
         }
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "eichler",
@@ -12090,7 +14041,8 @@
           "label": "Identified as owner of the group operating Kol Chai at the time of the franchise tender."
         }
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "paley",
@@ -12170,7 +14122,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "radio_ashams_ltd",
@@ -12193,7 +14146,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "aida_jaber",
@@ -12222,7 +14176,8 @@
       "evidenceSources": [
         "https://www.globes.co.il/news/article.aspx?did=1001418665"
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "akiva_aton",
@@ -12251,7 +14206,8 @@
       "evidenceSources": [
         "https://www.kikar.co.il/haredim-news/240760"
       ],
-      "strokeClass": "authority"
+      "strokeClass": "authority",
+      "equityOwnership": true
     },
     {
       "s": "d_horovitz",
@@ -12280,7 +14236,8 @@
       "evidenceSources": [
         "https://www.timesofisrael.com/about/"
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "israel_hayom_newspaper_ltd",
@@ -12309,7 +14266,8 @@
       "evidenceSources": [
         "https://www.the7eye.org.il/263175"
       ],
-      "strokeClass": "terms"
+      "strokeClass": "terms",
+      "equityOwnership": true
     },
     {
       "s": "Kan",
@@ -12903,7 +14861,7 @@
       "t": "yedioth_group",
       "type": "role",
       "strokeClass": "role",
-      "word": "Lihi Lapid wrote a weekly column in Yedioth’s local newspaper network. Ynet identified her column in 2003. In May 2019 she described the end of her column after roughly 15 years.",
+      "word": "Lihi Lapid wrote a weekly column for Yedioth’s local newspaper network. In May 2019 she said her column was ending. The publisher said it had not made a final decision about her employment.",
       "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
       "evidence": [
         {
@@ -12918,14 +14876,15 @@
         }
       ],
       "evidenceSources": [
-        "https://www.ynet.co.il/articles/0,7340,L-2732058,00.html"
+        "https://www.ynet.co.il/articles/0,7340,L-2732058,00.html",
+        "https://13tv.co.il/item/news/domestic/culture-entertainment/lihi-lapid-fired-242107/"
       ],
       "periods": [
         {
           "from": "2003-08-20",
-          "to": "2019",
-          "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
-          "label": "Column documented by August 2003. In May 2019 she reported her column had ended after an election-period hiatus."
+          "to": "2019-05-11",
+          "src": "https://13tv.co.il/item/news/domestic/culture-entertainment/lihi-lapid-fired-242107/",
+          "label": "Column documented in 2003. In May 2019 Lapid described its ending after a hiatus. The employer disputed that it had made a final decision. The end of this observation is the report date."
         }
       ],
       "timeDomain": "outlet"
@@ -13963,6 +15922,2555 @@
       "evidenceSources": [],
       "strokeClass": "political",
       "relationshipLabel": "Joint electoral slate"
+    },
+    {
+      "s": "yedioth_group",
+      "t": "VestyPrint",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "Published the Russian-language Vesti print newspaper. Walla identified it as a Yedioth group title in 2014. The final print edition closed in December 2018.",
+      "src": "https://b.walla.co.il/item/2795899",
+      "periods": [
+        {
+          "from": "2014-10-26",
+          "to": "2014-10-26",
+          "src": "https://b.walla.co.il/item/2795899",
+          "label": "Walla identified the print title as part of the Yedioth group."
+        },
+        {
+          "from": "2018-12",
+          "to": "2018-12",
+          "src": "https://www.davar1.co.il/168812/",
+          "label": "Davar’s January 2019 retrospective dates the group’s print closure to December 2018."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.davar1.co.il/168812/"
+      ]
+    },
+    {
+      "s": "yedioth_internet",
+      "t": "Vesty",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "Yedioth Internet is the operator named for Vesty in the site’s Russian-language terms.",
+      "src": "https://www.vesty.co.il/main/article/7ke7pjfao",
+      "periods": [
+        {
+          "from": "2026-08-24",
+          "to": "2026-08-24",
+          "src": "https://www.vesty.co.il/main/article/7ke7pjfao",
+          "label": "Dated terms name Yedioth Internet and explicitly list Vesty."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yedioth_internet",
+      "t": "Ynet",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "Yedioth Internet is the operator named for Ynet in the shared terms of use.",
+      "src": "https://www.vesty.co.il/main/article/7ke7pjfao",
+      "periods": [
+        {
+          "from": "2026-08-24",
+          "to": "2026-08-24",
+          "src": "https://www.vesty.co.il/main/article/7ke7pjfao",
+          "label": "The sites listed in Yedioth Internet’s terms include Ynet and Vesty."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "media_ru_ltd",
+      "t": "NewsRuIL",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The outlet’s Hebrew terms name Media.Ru Ltd as operator.",
+      "src": "https://www.newsru.co.il/info/team",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.newsru.co.il/info/team",
+          "label": "Public terms inspected on this date; the page gives no start date."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "evgeny_finkel",
+      "t": "NewsRuIL",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "The NEWSru.co.il masthead identifies Evgeny Finkel as editor-in-chief.",
+      "src": "https://www.newsru.co.il/info/team",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.newsru.co.il/info/team",
+          "label": "Masthead observation: Евгений Финкель – главный редактор."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "gabi_wolfson",
+      "t": "NewsRuIL",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "The NEWSru.co.il masthead lists Gabi Wolfson as its political commentator.",
+      "src": "https://www.newsru.co.il/info/team",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.newsru.co.il/info/team",
+          "label": "Masthead observation: Габи Вольфсон – политический обозреватель."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "Kan",
+      "t": "Makan33",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation operates Makan 33 as its Arabic television service.",
+      "src": "https://www.makan.org.il/lobby-makan/mtv/",
+      "evidence": [
+        {
+          "url": "https://www.makan.org.il/lobby-makan/mtv/",
+          "excerpt": "برامج تلفزيون مكان"
+        }
+      ],
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Israeli_Public_Broadcasting_Corporation"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.makan.org.il/lobby-makan/mtv/",
+          "label": "Observed on the public broadcaster’s service site."
+        }
+      ]
+    },
+    {
+      "s": "Kan",
+      "t": "MakanRadio",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation operates Makan Radio as its Arabic radio service.",
+      "src": "https://www.makan.org.il/content/makan/mradio/",
+      "evidence": [
+        {
+          "url": "https://www.makan.org.il/content/makan/mradio/",
+          "excerpt": "البث مباشر من راديو مكان صوت إسرائيل"
+        }
+      ],
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Israeli_Public_Broadcasting_Corporation"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.makan.org.il/content/makan/mradio/",
+          "label": "Observed on the public broadcaster’s service site."
+        }
+      ]
+    },
+    {
+      "s": "Kan",
+      "t": "KanReka",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation operates Kan REKA as a multilingual news and current-affairs radio service.",
+      "src": "https://www.kan.org.il/content/kan/kan-reka/",
+      "evidence": [
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-reka/",
+          "excerpt": "כאן רקע: הבית הישראלי של השפות הזרות"
+        }
+      ],
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Israeli_Public_Broadcasting_Corporation"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.kan.org.il/content/kan/kan-reka/",
+          "label": "Observed on the public broadcaster’s service site."
+        }
+      ]
+    },
+    {
+      "s": "alexander_levin",
+      "t": "Ch9",
+      "type": "own",
+      "strokeClass": "terms",
+      "word": "The Second Authority’s control chart traces Alexander Levin through Telealliance Israel Ltd, which holds 98.3% of Channel 9 Ltd. The percentage is the company’s direct stake.",
+      "src": "https://www.rashut2.org.il/media/1859/%D7%A2%D7%A8%D7%95%D7%A5-9.png",
+      "evidence": [
+        {
+          "url": "https://www.rashut2.org.il/media/1859/%D7%A2%D7%A8%D7%95%D7%A5-9.png",
+          "excerpt": "אלכסנדר לוין → טלאלאינס ישראל בע״מ → 98.3% → ערוץ 9 בע״מ"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+        "https://en.wikipedia.org/wiki/Channel_9_(Israel)"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.rashut2.org.il/media/1859/%D7%A2%D7%A8%D7%95%D7%A5-9.png",
+          "label": "Undated regulator control chart observed on December 10, 2026."
+        }
+      ],
+      "equityOwnership": true
+    },
+    {
+      "s": "bassam_jaber",
+      "t": "HalaTV",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "The regulator lists Bassam Jaber as Hala TV Ltd CEO.",
+      "src": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+      "evidence": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "excerpt": "מנכ\"ל באסם ג'אבר"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "label": "Listed as CEO in the regulator’s directory."
+        }
+      ]
+    },
+    {
+      "s": "yulia_shamalov_berkovich",
+      "t": "Ch9",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Shamalov-Berkovich was already identified as CEO of Israel Plus in November 2001, before the Russian-language channel went on air. Haaretz reported her dismissal in February 2004.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=539860",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=539860",
+          "date": "2001-11-21",
+          "excerpt": "מנכ\"לית הערוץ היא יוליה ברקוביץ"
+        },
+        {
+          "url": "https://web.archive.org/web/20150603022001/http://www.haaretz.com/print-edition/business/russian-tv-channel-in-talks-to-buy-stake-in-israel-plus-1.115060",
+          "date": "2004-02-25",
+          "excerpt": "the company to fire its CEO, Yulia Shamalov-Berkovich, who had been one of the channel's founders and had led it since its inception."
+        }
+      ],
+      "evidenceSources": [
+        "https://web.archive.org/web/20150603022001/http://www.haaretz.com/print-edition/business/russian-tv-channel-in-talks-to-buy-stake-in-israel-plus-1.115060"
+      ],
+      "periods": [
+        {
+          "from": "2001-11-21",
+          "to": "2004-02",
+          "src": "https://web.archive.org/web/20150603022001/http://www.haaretz.com/print-edition/business/russian-tv-channel-in-talks-to-buy-stake-in-israel-plus-1.115060",
+          "label": "Founding CEO, documented during November 2001 pre-launch preparations and dismissed in February 2004."
+        }
+      ]
+    },
+    {
+      "s": "yulia_shamalov_berkovich",
+      "t": "Ch13",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Shamalov-Berkovich was selected as News 13 CEO in June 2024. On September 2 the company announced an agreement for her departure.",
+      "src": "https://www.ynet.co.il/entertainment/article/s1udv9qh0",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/entertainment/article/s1udv9qh0",
+          "excerpt": "הנהלת הערוץ הגיעה לסיכום עם שמאלוב-ברקוביץ׳ שתעזוב את תפקיד המנכ״לית."
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2024-06",
+          "to": "2024-09-02",
+          "src": "https://www.ynet.co.il/entertainment/article/s1udv9qh0",
+          "label": "News-company CEO, through the documented agreement ending her appointment."
+        }
+      ]
+    },
+    {
+      "s": "ronit_ganon_amit",
+      "t": "i24",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "The network announced Ronit Ganon-Amit’s appointment as global i24NEWS CEO, succeeding Frank Melloul.",
+      "src": "https://www.jpost.com/israel-news/article-836626",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/israel-news/article-836626",
+          "excerpt": "Ronit Ganon-Amit has been appointed CEO of i24NEWS"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2025-01-08",
+          "to": "2025-01-08",
+          "src": "https://www.jpost.com/israel-news/article-836626",
+          "label": "Network-wide CEO appointment announced."
+        }
+      ]
+    },
+    {
+      "s": "firas_khatib",
+      "t": "RadioNas",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "The regulator lists Dr. Firas Khatib as CEO of Radio Nas.",
+      "src": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+      "evidence": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "excerpt": "מנכ\"ל ד\"ר פיראס חטיב"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.nasradio.fm/"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "label": "Radio Nas directory listing, distinct from Ashams."
+        }
+      ]
+    },
+    {
+      "s": "yaakov_grodka",
+      "t": "KolBarama",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Presented the main edition on Haredi station Kol Barama.",
+      "src": "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+      "evidence": [
+        {
+          "url": "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+          "excerpt": "יעקב גרודקה"
+        }
+      ],
+      "evidenceSources": [
+        "https://kol-barama.co.il/"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+          "label": "Station program credit observed December 10, 2026."
+        }
+      ]
+    },
+    {
+      "s": "sgal",
+      "t": "GaleiIsrael",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Sharon Gal presented a morning current-affairs show carried by Galei Israel from July 2017. The station lists his show and credits him on December 9, 2026.",
+      "src": "https://www.gly.co.il",
+      "evidence": [
+        {
+          "url": "https://www.gly.co.il",
+          "excerpt": "שרון גל09.12.2026"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.gly.co.il/item?id=74974"
+      ],
+      "periods": [
+        {
+          "from": "2017-07",
+          "to": "2017-07",
+          "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
+          "label": "Started co-distributed current-affairs program."
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "src": "https://www.gly.co.il",
+          "label": "Presenter credited for the December 9 program segment."
+        }
+      ]
+    },
+    {
+      "s": "sgal",
+      "t": "RadioHaifa",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Radio Haifa carries a program titled Sharon Gal; its program page credits Gal as the presenter.",
+      "src": "https://www.1075.fm/shows/%D7%A9%D7%A8%D7%95%D7%9F-%D7%92%D7%9C",
+      "evidence": [
+        {
+          "url": "https://www.1075.fm/shows/%D7%A9%D7%A8%D7%95%D7%9F-%D7%92%D7%9C",
+          "excerpt": "עם שרון גל"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.1075.fm/shows/%D7%A9%D7%A8%D7%95%D7%9F-%D7%92%D7%9C",
+          "label": "Observed in Radio Haifa’s program catalogue. Syndication or employment arrangements are unspecified."
+        }
+      ]
+    },
+    {
+      "s": "shlomo_benizri",
+      "t": "p_shas",
+      "type": "party",
+      "word": "Shas parliamentary representative.",
+      "src": "https://oknesset.org/members/25.html",
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/25.html",
+          "excerpt": "התאחדות הספרדים שומרי תורה - תנועת ש\"ס"
+        },
+        {
+          "url": "https://oknesset.org/members/25.html",
+          "excerpt": "ש\"ס"
+        },
+        {
+          "url": "https://oknesset.org/members/25.html",
+          "excerpt": "התאחדות הספרדים העולמית שומרי תורה"
+        },
+        {
+          "url": "https://oknesset.org/members/25.html",
+          "excerpt": "ש\"ס-התאחדות הספרדים העולמית שומרי תורה"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 15"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 16"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-04-27",
+          "src": "https://oknesset.org/members/25.html",
+          "label": "Shas, Knesset 17"
+        }
+      ]
+    },
+    {
+      "s": "yulia_shamalov_berkovich",
+      "t": "p_kad",
+      "type": "party",
+      "word": "Yulia Shamalov-Berkovich served in the Knesset under Kadima. Individual periods follow the Knesset faction record.",
+      "src": "https://oknesset.org/members/848.html",
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/848.html",
+          "date": "2026-12-10",
+          "excerpt": "קדימה - עם ציפי לבני לראשות הממשלה"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2009-07-02",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/848.html",
+          "label": "Kadima parliamentary service, Knesset 18"
+        }
+      ]
+    },
+    {
+      "s": "tamar_gozansky",
+      "t": "p_hadash",
+      "type": "party",
+      "word": "Tamar Gozansky served in the Knesset under Hadash, including the 1996 joint Hadash–Balad faction. Individual periods follow the Knesset faction record.",
+      "src": "https://oknesset.org/members/31.html",
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/31.html",
+          "date": "2026-12-10",
+          "excerpt": "חד\"ש"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "1990-07-04",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 12"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-03-08",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-03-08",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/31.html",
+          "label": "Hadash, including the 1996 joint Hadash–Balad faction parliamentary service, Knesset 15"
+        }
+      ]
+    },
+    {
+      "s": "moshe_gafni",
+      "t": "p_utj",
+      "type": "party",
+      "word": "Moshe Gafni served in the Knesset under United Torah Judaism. Individual periods follow the Knesset faction record.",
+      "src": "https://oknesset.org/members/35.html",
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/35.html",
+          "date": "2026-12-10",
+          "excerpt": "יהדות התורה"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "1994-06-28",
+          "to": "1996-04-08",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-10-23",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 14"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2003-02-17",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 15"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2005-01-12",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 16"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-12-18",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 17"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 18"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 19"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-01-09",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 20"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://oknesset.org/members/35.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25"
+        }
+      ]
+    },
+    {
+      "s": "yaakov_tesler",
+      "t": "p_utj",
+      "type": "party",
+      "word": "Yaakov Tesler served in the Knesset under United Torah Judaism. Individual periods follow the Knesset faction record.",
+      "src": "https://oknesset.org/members/996.html",
+      "strokeClass": "political",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/996.html",
+          "date": "2026-12-10",
+          "excerpt": "יהדות התורה"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 23"
+        },
+        {
+          "from": "2021-04-08",
+          "to": "2021-06-13",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-06-03",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 24"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2025-07-02",
+          "src": "https://oknesset.org/members/996.html",
+          "label": "United Torah Judaism parliamentary service, Knesset 25"
+        }
+      ]
+    },
+    {
+      "s": "shlomo_benizri",
+      "t": "YomLeYom",
+      "type": "role",
+      "word": "Appointed editor-in-chief of Yom LeYom in August 2017 after Shas broke from the newspaper. Ynet interviewed him as editor on September 3.",
+      "src": "https://www.bhol.co.il/news/823956",
+      "strokeClass": "authority",
+      "evidence": [
+        {
+          "url": "https://www.bhol.co.il/news/823956",
+          "excerpt": "בניזרי מונה לעורך הראשי של 'יום ליום'"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5010362,00.html",
+          "excerpt": "לא נהסס לבקר את ש\"ס"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.kikar.co.il/journalism/242260"
+      ],
+      "periods": [
+        {
+          "from": "2017-08",
+          "to": "2017-08",
+          "src": "https://www.bhol.co.il/news/823956",
+          "label": "Appointment as editor-in-chief"
+        },
+        {
+          "from": "2017-09-03",
+          "to": "2017-09-03",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-5010362,00.html",
+          "label": "Interviewed as the new editor about the newspaper’s independence from Shas"
+        },
+        {
+          "from": "2017-08-12",
+          "to": "2017-08-12",
+          "label": "Benizri confirmed accepting the editor appointment in an interview.",
+          "src": "https://www.kikar.co.il/journalism/242260"
+        }
+      ]
+    },
+    {
+      "s": "yulia_shamalov_berkovich",
+      "t": "VestyPrint",
+      "type": "role",
+      "word": "Shamalov-Berkovich served as CEO of the Russian print newspaper Vesti. The biographical history dates her tenure to 1992–2001.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001415344",
+      "strokeClass": "authority",
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001415344",
+          "date": "2022-06-16",
+          "excerpt": "קודם לכן הייתה מנכ\"לית עיתון וסטי"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9C%D7%99%D7%94_%D7%A9%D7%9E%D7%90%D7%9C%D7%95%D7%91-%D7%91%D7%A8%D7%A7%D7%95%D7%91%D7%99%D7%A5%27",
+          "date": "2026-12-10",
+          "excerpt": "בין השנים 1992–2001 כיהנה כמנכ״לית העיתון ״וסטי״"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9C%D7%99%D7%94_%D7%A9%D7%9E%D7%90%D7%9C%D7%95%D7%91-%D7%91%D7%A8%D7%A7%D7%95%D7%91%D7%99%D7%A5%27"
+      ],
+      "periods": [
+        {
+          "from": "1992",
+          "to": "2001",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9C%D7%99%D7%94_%D7%A9%D7%9E%D7%90%D7%9C%D7%95%D7%91-%D7%91%D7%A8%D7%A7%D7%95%D7%91%D7%99%D7%A5%27",
+          "label": "CEO of the historical print publication."
+        }
+      ]
+    },
+    {
+      "s": "tamar_gozansky",
+      "t": "ZoHaDerekh",
+      "type": "role",
+      "word": "Tamar Gozansky edited the weekly from 1984 to 2011. The publisher also lists her as a continuing member of the editorial board.",
+      "src": "https://zoha.org.il/about-us/",
+      "strokeClass": "authority",
+      "evidence": [
+        {
+          "url": "https://zoha.org.il/about-us/",
+          "date": "2026-12-10",
+          "excerpt": "מ-1984 ועד 2011 כיהנה כעורכת ראשית תמר גוז׳נסקי"
+        },
+        {
+          "url": "https://zoha.org.il/about-us/",
+          "date": "2026-12-10",
+          "excerpt": "גוז׳נסקי ודוידי מוסיפים לשמש חברי מערכת של השבועון"
+        }
+      ],
+      "evidenceSources": [
+        "https://zoha.org.il/about-us/"
+      ],
+      "periods": [
+        {
+          "from": "1984",
+          "to": "2011",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "Editor-in-chief."
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "Publisher lists Gozansky as an editorial-board member.",
+          "strokeClass": "leadership"
+        }
+      ]
+    },
+    {
+      "s": "moshe_gafni",
+      "t": "Yated",
+      "type": "role",
+      "word": "Gafni worked as a reporter for Yated Ne’eman before his later political career. The occupational survey does not date the assignment.",
+      "src": "https://www.davar1.co.il/408030/",
+      "strokeClass": "role",
+      "evidence": [
+        {
+          "url": "https://www.davar1.co.il/408030/",
+          "date": "2022-11-15",
+          "excerpt": "והיה כתב בעיתון ״יתד נאמן״"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%92%D7%A4%D7%A0%D7%99",
+          "date": "2026-12-10",
+          "excerpt": "שימש כתב בעיתון ״יתד נאמן״"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%92%D7%A4%D7%A0%D7%99"
+      ],
+      "periods": [],
+      "period": "Historical reporting job. Dates unestablished. The survey date is not employment."
+    },
+    {
+      "s": "yaakov_tesler",
+      "t": "Hamodia",
+      "type": "role",
+      "word": "Tesler managed projects for Hamodia in his earlier career. Public biographies describe the work alongside local public service, without giving a verified start or end date.",
+      "src": "https://www.davar1.co.il/408030/",
+      "strokeClass": "role",
+      "evidence": [
+        {
+          "url": "https://www.davar1.co.il/408030/",
+          "date": "2022-11-15",
+          "excerpt": "יעקב טסלר שימש כמנהל פרוייקטים בעיתון המודיע"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A2%D7%A7%D7%91_%D7%98%D7%A1%D7%9C%D7%A8",
+          "date": "2026-12-10",
+          "excerpt": "ובמקביל ניהל מיזמים של העיתון המודיע"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%99%D7%A2%D7%A7%D7%91_%D7%98%D7%A1%D7%9C%D7%A8"
+      ],
+      "periods": [],
+      "period": "Historical projects role. Exact tenure unknown."
+    },
+    {
+      "s": "ketzaleh",
+      "t": "Besheva",
+      "type": "role",
+      "word": "Katz stated in his October 2013 affidavit that he worked at the B’Sheva newspaper, which he distinguished from the operator of the Arutz Sheva website.",
+      "src": "https://www.the7eye.org.il/84534",
+      "strokeClass": "role",
+      "evidence": [
+        {
+          "url": "https://www.the7eye.org.il/84534",
+          "date": "2013-11-12",
+          "excerpt": "כיום אני עובד בעיתון ״בשבע״"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2013/11/yaakov-katz13102013.jpg",
+          "date": "2013-10-13",
+          "excerpt": "כיום אני עובד בעיתון בשבע"
+        }
+      ],
+      "evidenceSources": [
+        "https://cdn.the7eye.org.il/uploads/2013/11/yaakov-katz13102013.jpg"
+      ],
+      "periods": [
+        {
+          "from": "2013-10-13",
+          "to": "2013-10-13",
+          "src": "https://www.the7eye.org.il/84534",
+          "label": "Signed affidavit identifying employment at B’Sheva. Job duties not specified."
+        }
+      ]
+    },
+    {
+      "s": "israel_national_news_ltd",
+      "t": "Arutz",
+      "type": "publisher",
+      "word": "The website’s terms identify Israel National News (company 512977950) as operator of inn.co.il, israelnationalnews.com and 7kanal.co.il. Its archived financial reports identify the website operator in 2006–2015.",
+      "src": "https://www.inn.co.il/terms",
+      "strokeClass": "authority",
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/terms",
+          "date": "2026-12-10",
+          "excerpt": "אתר החדשות של החברה בכתובות: inn.co.il, israelnationalnews.com ו-7kanal.co.il"
+        },
+        {
+          "url": "https://www.the7eye.org.il/294968",
+          "date": "2026-12-10",
+          "excerpt": "הדו״חות הכספיים של חברת ישראל נשיונל ניוז.קום בע״מ, המפעילה את ערוץ 7 (2006–2015)"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.the7eye.org.il/294968"
+      ],
+      "periods": [
+        {
+          "from": "2006",
+          "to": "2015",
+          "src": "https://www.the7eye.org.il/294968",
+          "label": "Archived website operator financial reports."
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://www.inn.co.il/terms",
+          "label": "Named in the website terms as operator of the three domains."
+        }
+      ]
+    },
+    {
+      "s": "ketzaleh",
+      "t": "ArutzRadio",
+      "type": "role",
+      "word": "Helped establish the Arutz Sheva radio station.",
+      "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+          "excerpt": "In 1987 Katz bought an oceangoing vessel upon which to set up a radio station, Arutz Sheva (Channel 7)"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Arutz",
+          "word": "Founder > National Union MK",
+          "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": [
+        "https://www.inn.co.il/about",
+        "https://www.globes.co.il/news/article.aspx?did=733466"
+      ],
+      "periods": [
+        {
+          "from": "1987",
+          "to": "1987",
+          "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+          "label": "Purchased a ship to establish the Arutz Sheva radio station."
+        }
+      ],
+      "strokeClass": "contribution"
+    },
+    {
+      "s": "hsegal",
+      "t": "ArutzRadio",
+      "type": "role",
+      "word": "Directed the news department at Arutz Sheva radio.",
+      "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hagai_Segal",
+          "excerpt": "Segal was the director of the news department at Arutz Sheva"
+        }
+      ],
+      "sourceReview": {
+        "previous": {
+          "outlet": "Arutz",
+          "word": "Directed the news department at Arutz Sheva.",
+          "src": "https://en.wikipedia.org/wiki/Hagai_Segal"
+        },
+        "verdict": "supported"
+      },
+      "evidenceSources": [
+        "https://www.inn.co.il/about",
+        "https://www.globes.co.il/news/article.aspx?did=733466"
+      ],
+      "periods": [
+        {
+          "from": "1995",
+          "to": "1998",
+          "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
+          "label": "The Arutz Sheva biography identifies Segal as news director among the staff involved in the station’s broadcasts in this period; exact directorship dates are unspecified."
+        }
+      ],
+      "strokeClass": "leadership"
+    },
+    {
+      "s": "gilad_sharon",
+      "t": "p_likud",
+      "type": "enrolled",
+      "word": "Gilad Sharon explained his registration for Likud in 2016. In 2019 he fell 100 days short of the membership duration required to contest a primary.",
+      "src": "https://www.inn.co.il/news/327198",
+      "strokeClass": "political",
+      "relationshipLabel": "Registered party member",
+      "periods": [
+        {
+          "from": "2016-07-29",
+          "to": "2019-01-09",
+          "src": "https://www.maariv.co.il/news/politics/Article-679533",
+          "label": "Likud enrollment described in a 2016 interview and independently documented at the 2019 primary eligibility dispute"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/news/327198",
+          "excerpt": "בנו של אריאל שרון מתפקד לליכוד"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-679533",
+          "excerpt": "מפני שחסרים לו 100 ימי חברות"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.maariv.co.il/news/politics/Article-679533"
+      ]
+    },
+    {
+      "s": "gilad_sharon",
+      "t": "JPost",
+      "type": "role",
+      "word": "The Jerusalem Post published signed opinion columns by Gilad Sharon in October 2020 and January 2023.",
+      "src": "https://www.jpost.com/opinion/the-likud-is-a-party-in-paralysis-running-scared-645878",
+      "strokeClass": "contribution",
+      "relationshipLabel": "Opinion contributor",
+      "periods": [
+        {
+          "from": "2020-10-15",
+          "to": "2020-10-15",
+          "src": "https://www.jpost.com/opinion/the-likud-is-a-party-in-paralysis-running-scared-645878",
+          "label": "Signed Jerusalem Post opinion column"
+        },
+        {
+          "from": "2023-01-09",
+          "to": "2023-01-09",
+          "src": "https://www.jpost.com/opinion/article-727976",
+          "label": "Signed Jerusalem Post opinion column"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/opinion/the-likud-is-a-party-in-paralysis-running-scared-645878",
+          "excerpt": "The Likud is a party in paralysis running scared"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-727976",
+          "excerpt": "Jews are the owners of the Temple Mount - opinion"
+        },
+        {
+          "url": "https://www.jpost.com/author/gilad-sharon",
+          "excerpt": "Gilad Sharon"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.jpost.com/opinion/article-727976",
+        "https://www.jpost.com/author/gilad-sharon"
+      ]
+    },
+    {
+      "s": "michael_kleiner",
+      "t": "p_likud",
+      "type": "partyoffice",
+      "word": "Michael Kleiner headed Likud’s internal party court in July 2013 and was identified as its president in August 2026.",
+      "src": "https://www.jpost.com/diplomacy-and-politics/likud-court-head-vows-to-put-law-above-ideology-318513",
+      "strokeClass": "political",
+      "relationshipLabel": "President of the party court",
+      "periods": [
+        {
+          "from": "2013-07-03",
+          "to": "2013-07-03",
+          "src": "https://www.jpost.com/diplomacy-and-politics/likud-court-head-vows-to-put-law-above-ideology-318513",
+          "label": "New head of Likud’s internal party court"
+        },
+        {
+          "from": "2026-08-05",
+          "to": "2026-08-05",
+          "src": "https://www.timesofisrael.com/head-of-party-court-among-likud-figures-detained-for-questioning-in-tax-fraud-probe/",
+          "label": "Identified as serving president of Likud’s internal party court"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/diplomacy-and-politics/likud-court-head-vows-to-put-law-above-ideology-318513",
+          "excerpt": "New head of the Likud’s internal court, former MK Michael Kleiner"
+        },
+        {
+          "url": "https://www.timesofisrael.com/head-of-party-court-among-likud-figures-detained-for-questioning-in-tax-fraud-probe/",
+          "excerpt": "the current president of the Likud party’s internal Supreme Court"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.timesofisrael.com/head-of-party-court-among-likud-figures-detained-for-questioning-in-tax-fraud-probe/"
+      ]
+    },
+    {
+      "s": "michael_kleiner",
+      "t": "Maariv",
+      "type": "role",
+      "word": "Maariv published signed opinion columns by Michael Kleiner in November 2018 and December 2026.",
+      "src": "https://www.maariv.co.il/news/opinions/article-1395210",
+      "strokeClass": "contribution",
+      "relationshipLabel": "Opinion columnist",
+      "periods": [
+        {
+          "from": "2018-11-23",
+          "to": "2018-11-23",
+          "src": "https://www.maariv.co.il/journalists/Article-672153",
+          "label": "Signed Maariv opinion column"
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "src": "https://www.maariv.co.il/news/opinions/article-1395210",
+          "label": "Signed Maariv opinion column"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.maariv.co.il/news/opinions/article-1395210",
+          "excerpt": "סנצ'ס הפסיד - וידידי ישראל התחזקו | מיכאל קליינר"
+        },
+        {
+          "url": "https://www.maariv.co.il/journalists/Article-672153",
+          "excerpt": "השמאל המשיחיסטי מפנטז שצה\"ל ימליך את אבו מאזן על עזה"
+        },
+        {
+          "url": "https://www.maariv.co.il/journalists/michael-kleiner-5904",
+          "excerpt": "מיכאל קליינר"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.maariv.co.il/journalists/Article-672153",
+        "https://www.maariv.co.il/journalists/michael-kleiner-5904"
+      ]
+    },
+    {
+      "s": "eldad_yaniv",
+      "t": "p_labor",
+      "type": "staff",
+      "word": "Maariv’s NRG profile identified Eldad Yaniv as legal counsel to the Labor party in August 2004.",
+      "src": "https://www.makorrishon.co.il/nrg/online/1/ART/770/088.html",
+      "strokeClass": "political",
+      "relationshipLabel": "Party legal counsel",
+      "periods": [
+        {
+          "from": "2004-08-21",
+          "to": "2004-08-21",
+          "src": "https://www.makorrishon.co.il/nrg/online/1/ART/770/088.html",
+          "label": "Identified as Labor party legal counsel"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.makorrishon.co.il/nrg/online/1/ART/770/088.html",
+          "excerpt": "יניב מכהן בין היתר כיועץ המשפטי של מפלגת העבודה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "eldad_yaniv",
+      "t": "Walla",
+      "type": "role",
+      "word": "Yaniv published a series of signed columns on Walla in 2013–2014. Globes reported the end of the series when his columns moved to Liberal.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1000937353",
+      "strokeClass": "contribution",
+      "relationshipLabel": "Columnist",
+      "periods": [
+        {
+          "from": "2013-12",
+          "to": "2014-03",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%93%D7%93_%D7%99%D7%A0%D7%99%D7%91",
+          "label": "Weekly Walla column series, December 2013 to March 2014"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000937353",
+          "excerpt": "אלדד יניב, שפרסום טוריו הנפיצים הופסק באתר וואלה"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%93%D7%93_%D7%99%D7%A0%D7%99%D7%91",
+          "excerpt": "מחודש דצמבר 2013 הוא פרסם באתר \"וואלה\" מדי שבוע"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%93%D7%93_%D7%99%D7%A0%D7%99%D7%91"
+      ]
+    },
+    {
+      "s": "aida_touma_sliman",
+      "t": "p_maki",
+      "type": "partyoffice",
+      "word": "Maki identified Touma-Sliman as a political bureau member and international department head in 2011, and named her in its elected 2012 bureau.",
+      "src": "https://maki.org.il/en/?p=120",
+      "strokeClass": "political",
+      "relationshipLabel": "Party political bureau",
+      "periods": [
+        {
+          "from": "2011-04-16",
+          "to": "2011-04-16",
+          "src": "https://maki.org.il/en/?p=120",
+          "label": "Named as a Maki political bureau member and international department head"
+        },
+        {
+          "from": "2012-04-22",
+          "to": "2012-04-22",
+          "src": "https://maki.org.il/en/?p=449",
+          "label": "Named on the newly elected political bureau roster"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "member of the Political Bureau of the CPI"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=449",
+          "excerpt": "Hassan Sharaf, and Aida Touma-Suleiman"
+        }
+      ],
+      "evidenceSources": [
+        "https://maki.org.il/en/?p=449"
+      ]
+    },
+    {
+      "s": "aida_touma_sliman",
+      "t": "p_hadash",
+      "type": "partyoffice",
+      "word": "Maki’s April 2011 appointment announcement identifies Touma-Sliman as a member of the Hadash executive committee.",
+      "src": "https://maki.org.il/en/?p=120",
+      "strokeClass": "political",
+      "relationshipLabel": "Front executive committee",
+      "periods": [
+        {
+          "from": "2011-04-16",
+          "to": "2011-04-16",
+          "src": "https://maki.org.il/en/?p=120",
+          "label": "Named on the Hadash executive committee"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "member of the Executive Committee of Hadash (the Democratic Front for Peace and Equality)"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "efraim_davidi",
+      "t": "p_maki",
+      "type": "partyoffice",
+      "word": "The Communist Party of Israel listed Efraim Davidi among the members elected to its political bureau in April 2012.",
+      "src": "https://maki.org.il/en/?p=449",
+      "strokeClass": "political",
+      "relationshipLabel": "Elected political bureau member",
+      "periods": [
+        {
+          "from": "2012-04-22",
+          "to": "2012-04-22",
+          "src": "https://maki.org.il/en/?p=449",
+          "label": "CPI published the elected political bureau roster"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=449",
+          "excerpt": "Mansour Dahamshe; Efraim Davidi; MK Dov Khenin"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "efraim_davidi",
+      "t": "ZoHaDerekh",
+      "type": "role",
+      "word": "Davidi succeeded Tamar Gozansky as editor-in-chief and stepped down in 2024. Zo HaDerekh still lists him on the editorial board.",
+      "src": "https://zoha.org.il/about-us/",
+      "strokeClass": "authority",
+      "relationshipLabel": "Editor and editorial board member",
+      "periods": [
+        {
+          "from": "2012",
+          "to": "2024",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "Editor-in-chief until 2024, with 2012 start also documented in Davidi’s biography"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "Listed by the publisher as an editorial board member on review"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zoha.org.il/about-us/",
+          "excerpt": "בשנת 2024 פרש ד\"ר אפרים דוידי מתפקידו ובמקומו מונה אסף טלגם"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A4%D7%A8%D7%99%D7%9D_%D7%93%D7%95%D7%99%D7%93%D7%99",
+          "excerpt": "בשנת 2012 מונה דוידי לתפקיד העורך הראשי"
+        },
+        {
+          "url": "https://zoha.org.il/about-us/",
+          "excerpt": "גוז'נסקי ודוידי מוסיפים לשמש חברי מערכת של השבועון"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%A4%D7%A8%D7%99%D7%9D_%D7%93%D7%95%D7%99%D7%93%D7%99",
+        "https://zoha.org.il/about-us/"
+      ]
+    },
+    {
+      "s": "efraim_davidi",
+      "t": "Ynet",
+      "type": "role",
+      "word": "Ynet published Davidi’s signed article on the arrangements law in October 2006.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-3316510,00.html",
+      "strokeClass": "contribution",
+      "relationshipLabel": "Signed contributor",
+      "periods": [
+        {
+          "from": "2006-10-22",
+          "to": "2006-10-22",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-3316510,00.html",
+          "label": "Signed Ynet article on the arrangements law"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-3316510,00.html",
+          "excerpt": "שיעור ראשון: חוק ההסדרים - השלטון למען ההון"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "glick",
+      "t": "IH",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published signed opinion columns in Israel Hayom in June 2022.",
+      "periods": [
+        {
+          "from": "2022-06-12",
+          "to": "2022-06-12",
+          "src": "https://www.israelhayom.com/2022/06/12/how-to-kill-a-democracy/",
+          "label": "Published “How to kill a democracy”"
+        },
+        {
+          "from": "2022-06-21",
+          "to": "2022-06-21",
+          "src": "https://www.israelhayom.com/2022/06/21/the-generals-marvelous-adventure-in-doha/",
+          "label": "Published “The general’s marvelous adventure in Doha”"
+        }
+      ],
+      "src": "https://www.israelhayom.com/2022/06/21/the-generals-marvelous-adventure-in-doha/",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.com/2022/06/21/the-generals-marvelous-adventure-in-doha/",
+          "excerpt": "Caroline B. Glick"
+        },
+        {
+          "url": "https://www.israelhayom.com/2022/06/12/how-to-kill-a-democracy/",
+          "excerpt": "Caroline B. Glick"
+        },
+        {
+          "url": "https://www.israelhayom.com/writer/caroline-b-glick/",
+          "excerpt": "Caroline B. Glick"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "michaeli_a",
+      "t": "p_yb",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Yisrael Beiteinu parliamentary representative.",
+      "periods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/834.html",
+          "label": "Yisrael Beiteinu, Knesset 18"
+        }
+      ],
+      "src": "https://oknesset.org/members/834.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/834.html",
+          "excerpt": "ישראל ביתנו בראשות אביגדור ליברמן"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "michaeli_a",
+      "t": "Ch9",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Presented Life’s Pleasures on the Russian-language Israel Plus station, now called Channel 9. Ynet interviewed her about presenting the program in January 2004.",
+      "periods": [
+        {
+          "from": "2004-01-14",
+          "to": "2004-01-14",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html",
+          "label": "Presented Life’s Pleasures on Israel Plus"
+        }
+      ],
+      "src": "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html",
+          "excerpt": "היא מנחה את \"תענוגות החיים\" בערוץ ישראל פלוס"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "lipman_dov",
+      "t": "p_ya",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Yesh Atid parliamentary representative.",
+      "periods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/877.html",
+          "label": "Yesh Atid, Knesset 19"
+        }
+      ],
+      "src": "https://oknesset.org/members/877.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/877.html",
+          "excerpt": "יש עתיד בראשות יאיר לפיד"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "lipman_dov",
+      "t": "JPost",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote opinion columns for The Jerusalem Post. His October 16, 2021 column addressed the Knesset’s immigration committee.",
+      "periods": [
+        {
+          "from": "2021-10-16",
+          "to": "2021-10-16",
+          "src": "https://www.jpost.com/opinion/the-knesset-needs-an-aliyah-committee-opinion-682179",
+          "label": "Published a signed Jerusalem Post opinion column"
+        }
+      ],
+      "src": "https://www.jpost.com/opinion/the-knesset-needs-an-aliyah-committee-opinion-682179",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/opinion/the-knesset-needs-an-aliyah-committee-opinion-682179",
+          "excerpt": "DOV LIPMAN"
+        },
+        {
+          "url": "https://www.jpost.com/author/dov-lipman",
+          "excerpt": "The Knesset needs an Aliyah Committee - opinion"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "lipman_dov",
+      "t": "TimesIL",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published signed commentary on The Times of Israel’s community blogging platform.",
+      "periods": [
+        {
+          "from": "2023-11-21",
+          "to": "2023-11-21",
+          "src": "https://blogs.timesofisrael.com/the-power-of-kindness-a-wartime-message/",
+          "label": "Published a first-person entry on The Blogs"
+        }
+      ],
+      "src": "https://blogs.timesofisrael.com/the-power-of-kindness-a-wartime-message/",
+      "evidence": [
+        {
+          "url": "https://blogs.timesofisrael.com/the-power-of-kindness-a-wartime-message/",
+          "excerpt": "The Power of Kindness – A Wartime Message"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/author/dov-lipman/",
+          "excerpt": "Dov Lipman"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "einat_wilf",
+      "t": "p_labor",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Labor parliamentary representative.",
+      "periods": [
+        {
+          "from": "2010-01-10",
+          "to": "2011-01-17",
+          "src": "https://oknesset.org/members/849.html",
+          "label": "Labor, Knesset 18"
+        }
+      ],
+      "src": "https://oknesset.org/members/849.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/849.html",
+          "excerpt": "העבודה בראשות אהוד ברק"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "einat_wilf",
+      "t": "JPost",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published signed opinion pieces in The Jerusalem Post in October 2024 and February 2025.",
+      "periods": [
+        {
+          "from": "2024-10-07",
+          "to": "2024-10-07",
+          "src": "https://www.jpost.com/opinion/article-823551",
+          "label": "Published a signed opinion piece"
+        },
+        {
+          "from": "2025-02-05",
+          "to": "2025-02-05",
+          "src": "https://www.jpost.com/opinion/article-840742",
+          "label": "Published a signed opinion piece"
+        }
+      ],
+      "src": "https://www.jpost.com/opinion/article-840742",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/opinion/article-840742",
+          "excerpt": "EINAT WILF"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-823551",
+          "excerpt": "EINAT WILF"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "emile_habibi",
+      "t": "p_maki",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Represented Rakah after the 1965 Communist-party split. The original pre-split Maki is recorded separately in the historical periods.",
+      "periods": [
+        {
+          "from": "1965-09-01",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1972-02-16",
+          "src": "https://oknesset.org/members/414.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 7"
+        }
+      ],
+      "src": "https://oknesset.org/members/414.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/414.html",
+          "excerpt": "רשימה קומוניסטית חדשה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "emile_habibi",
+      "t": "AlIttihad",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Edited the Arabic-language newspaper Al-Ittihad from 1972 to 1989. Its publisher lists him among its former editors-in-chief.",
+      "periods": [
+        {
+          "from": "1972",
+          "to": "1989",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C_%D7%97%D7%91%D7%99%D7%91%D7%99",
+          "label": "Editor of Al-Ittihad"
+        }
+      ],
+      "src": "https://maki.org.il/en/?p=120",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "Among the former editors-in-chief"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "Emil Habibi, Tawfik Toubi, Salem Jubran and Ahmad Sa’ad."
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C_%D7%97%D7%91%D7%99%D7%91%D7%99",
+          "excerpt": "וכיהן בתפקיד זה עד שנת 1989"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "ahmad_saad",
+      "t": "p_hadash",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Served in Hadash parliamentary factions including the named electoral alliance where applicable.",
+      "periods": [
+        {
+          "from": "1996-06-17",
+          "to": "1999-03-08",
+          "src": "https://oknesset.org/members/95.html",
+          "label": "Hadash–Balad electoral faction, Knesset 14"
+        },
+        {
+          "from": "1999-03-08",
+          "to": "1999-06-07",
+          "src": "https://oknesset.org/members/95.html",
+          "label": "Hadash, Knesset 14"
+        }
+      ],
+      "src": "https://oknesset.org/members/95.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/95.html",
+          "excerpt": "חד\"ש - בל\"ד"
+        },
+        {
+          "url": "https://oknesset.org/members/95.html",
+          "excerpt": "חזית דמוקרטית לשלום ושוויון"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "ahmad_saad",
+      "t": "AlIttihad",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Edited the Arabic-language Al-Ittihad. Zo HaDerekh identifies him as editor when recalling his death on April 20, 2010. The publisher names him among its editors-in-chief.",
+      "periods": [
+        {
+          "from": "2010-04-20",
+          "to": "2010-04-20",
+          "src": "https://zoha.org.il/112113/",
+          "label": "Identified as Al-Ittihad editor at his death, in a retrospective account"
+        }
+      ],
+      "src": "https://zoha.org.il/112113/",
+      "evidence": [
+        {
+          "url": "https://zoha.org.il/112113/",
+          "excerpt": "ועורך העיתון אל-איתיאחד אחמד סעד"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "Emil Habibi, Tawfik Toubi, Salem Jubran and Ahmad Sa’ad."
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "tzipi_hot",
+      "t": "p_likud",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Likud or joint Likud faction parliamentary representative.",
+      "periods": [
+        {
+          "from": "2009-02-24",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 18"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2014-07-09",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 19"
+        },
+        {
+          "from": "2014-07-09",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 19"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 20"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-07-05",
+          "src": "https://oknesset.org/members/825.html",
+          "label": "Likud or joint Likud faction, Knesset 23"
+        }
+      ],
+      "src": "https://oknesset.org/members/825.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/825.html",
+          "excerpt": "הליכוד - אח\"י בהנהגת בנימין נתניהו לראשות הממשלה"
+        },
+        {
+          "url": "https://oknesset.org/members/825.html",
+          "excerpt": "הליכוד - ישראל ביתנו "
+        },
+        {
+          "url": "https://oknesset.org/members/825.html",
+          "excerpt": "הליכוד - תנועה לאומית ליברלית"
+        },
+        {
+          "url": "https://oknesset.org/members/825.html",
+          "excerpt": "הליכוד"
+        },
+        {
+          "url": "https://oknesset.org/members/825.html",
+          "excerpt": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "tzipi_hot",
+      "t": "Maariv",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Began writing opinion pieces on current political issues for Maariv in 2006.",
+      "periods": [
+        {
+          "from": "2006",
+          "to": "2006",
+          "src": "https://jewishvirtuallibrary.org/tzipi-hotovely",
+          "label": "Began contributing political opinion pieces to Maariv"
+        }
+      ],
+      "src": "https://jewishvirtuallibrary.org/tzipi-hotovely",
+      "evidence": [
+        {
+          "url": "https://jewishvirtuallibrary.org/tzipi-hotovely",
+          "excerpt": "she started writing opinion pieces for Maariv concerning current political issues"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A6%D7%99%D7%A4%D7%99_%D7%97%D7%95%D7%98%D7%95%D7%91%D7%9C%D7%99",
+          "excerpt": "טור דעה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "erez_tadmor",
+      "t": "p_likud",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Likud parliamentary representative.",
+      "periods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "src": "https://oknesset.org/members/30941.html",
+          "label": "Likud, Knesset 26"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%96_%D7%AA%D7%93%D7%9E%D7%95%D7%A8_(%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99)",
+          "label": "Was a spokesperson in Likud’s campaign communications operation"
+        }
+      ],
+      "src": "https://oknesset.org/members/30941.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/30941.html",
+          "excerpt": "הליכוד בהנהגת בנימין נתניהו לראשות הממשלה"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%96_%D7%AA%D7%93%D7%9E%D7%95%D7%A8_(%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%90%D7%99)",
+          "excerpt": "כדובר מטה ההסברה של"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "erez_tadmor",
+      "t": "IH",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote signed opinion columns in Israel Hayom, including pieces published in November 2018, December 2021 and January 2022.",
+      "periods": [
+        {
+          "from": "2018-11-03",
+          "to": "2018-11-03",
+          "src": "https://www.israelhayom.co.il/opinion/604699",
+          "label": "Published a signed opinion column"
+        },
+        {
+          "from": "2021-12-08",
+          "to": "2021-12-08",
+          "src": "https://www.israelhayom.co.il/news/politics/article/6163501",
+          "label": "Published a signed opinion column"
+        },
+        {
+          "from": "2022-01-23",
+          "to": "2022-01-23",
+          "src": "https://www.israelhayom.co.il/opinions/article/7279553",
+          "label": "Published a signed opinion column"
+        }
+      ],
+      "src": "https://www.israelhayom.co.il/opinions/article/7279553",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.co.il/opinions/article/7279553",
+          "excerpt": "ארז תדמור"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/news/politics/article/6163501",
+          "excerpt": "ארז תדמור"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/opinion/604699",
+          "excerpt": "ארז תדמור"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "erez_tadmor",
+      "t": "netanyahu",
+      "type": "staff",
+      "strokeClass": "political",
+      "word": "Previously wrote speeches for Benjamin Netanyahu. Srugim identifies the role retrospectively in July 2022. The employment dates are unresolved.",
+      "periods": [],
+      "src": "https://www.srugim.co.il/690410-%D7%90%D7%99%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%94%D7%95%D7%93%D7%99%D7%A2-%D7%90%D7%AA%D7%9E%D7%95%D7%93%D7%93-%D7%91%D7%A4%D7%A8%D7%99%D7%99%D7%9E%D7%A8%D7%99%D7%96-%D7%91%D7%9C",
+      "evidence": [
+        {
+          "url": "https://www.srugim.co.il/690410-%D7%90%D7%99%D7%A9-%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA-%D7%94%D7%95%D7%93%D7%99%D7%A2-%D7%90%D7%AA%D7%9E%D7%95%D7%93%D7%93-%D7%91%D7%A4%D7%A8%D7%99%D7%99%D7%9E%D7%A8%D7%99%D7%96-%D7%91%D7%9C",
+          "excerpt": "תדמור שימש בעבר ככותב הנאומים של בנימין נתניהו"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "gershom_schocken",
+      "t": "p_progressive",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Progressive Party parliamentary representative.",
+      "periods": [
+        {
+          "from": "1955-08-15",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/640.html",
+          "label": "Progressive Party, Knesset 3"
+        }
+      ],
+      "src": "https://oknesset.org/members/640.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/640.html",
+          "excerpt": "מפלגה פרוגרסיבית"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "gershom_schocken",
+      "t": "Haaretz",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Edited Haaretz from 1939 until his death in December 1990.",
+      "periods": [
+        {
+          "from": "1939",
+          "to": "1990-12-20",
+          "src": "https://en.wikipedia.org/wiki/Gershom_Schocken",
+          "label": "Editor of Haaretz"
+        }
+      ],
+      "src": "https://en.wikipedia.org/wiki/Gershom_Schocken",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gershom_Schocken",
+          "excerpt": "He remained editor of the paper until his death in 1990."
+        },
+        {
+          "url": "https://www.newyorker.com/magazine/2011/02/28/the-dissenters",
+          "excerpt": "In 1990, Gershom Schocken, who had ruled"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "hila_shay_vazan",
+      "t": "p_by",
+      "type": "candidacy",
+      "strokeClass": "political",
+      "word": "In October 2013 stood at number two on the Jewish Home list for the Modi’in–Maccabim–Re’ut city council.",
+      "periods": [
+        {
+          "from": "2013-10-16",
+          "to": "2013-10-16",
+          "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+          "label": "Named No. 2 on the Jewish Home list in the Modi’in municipal election"
+        }
+      ],
+      "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+      "evidence": [
+        {
+          "url": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+          "excerpt": "מתמודדת כיום גם כמספר 2 ברשימת ”הבית היהודי“"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "hila_shay_vazan",
+      "t": "Yedioth",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Worked as a producer for Yedioth Ahronoth. She subsequently reported for its local-newspaper group.",
+      "periods": [
+        {
+          "from": "2007",
+          "to": "2009",
+          "src": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%9C%D7%94_%D7%A9%D7%99-%D7%95%D7%96%D7%90%D7%9F",
+          "label": "Worked at Yedioth Ahronoth before moving to the Modi’in local newspaper"
+        }
+      ],
+      "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+      "evidence": [
+        {
+          "url": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+          "excerpt": "הייתי מפיקה בידיעות אחרונות, כתבת בידיעות תקשורת"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%9C%D7%94_%D7%A9%D7%99-%D7%95%D7%96%D7%90%D7%9F",
+          "excerpt": "הייתה מפיקה, כתבת ורכזת חדשות"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "tawfik_toubi",
+      "t": "p_maki",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Represented Rakah after the 1965 Communist-party split. The original pre-split Maki is recorded separately in the historical periods.",
+      "periods": [
+        {
+          "from": "1965-09-01",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1974-01-21",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 7"
+        },
+        {
+          "from": "1974-01-21",
+          "to": "1977-03-15",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Rakah, predecessor name of today’s Maki, Knesset 8"
+        }
+      ],
+      "src": "https://oknesset.org/members/430.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/430.html",
+          "excerpt": "רשימה קומוניסטית חדשה"
+        },
+        {
+          "url": "https://oknesset.org/members/430.html",
+          "excerpt": "הרשימה הקומוניסטית החדשה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "tawfik_toubi",
+      "t": "p_hadash",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Served in Hadash parliamentary factions including the named electoral alliance where applicable.",
+      "periods": [
+        {
+          "from": "1977-03-15",
+          "to": "1977-06-13",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 8"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 9"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 10"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 11"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1990-07-04",
+          "src": "https://oknesset.org/members/430.html",
+          "label": "Hadash, Knesset 12"
+        }
+      ],
+      "src": "https://oknesset.org/members/430.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/430.html",
+          "excerpt": "חזית דמוקרטית לשלום ולשוויון"
+        },
+        {
+          "url": "https://oknesset.org/members/430.html",
+          "excerpt": "חזית דמוקרטית לשלום ושוויון"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "tawfik_toubi",
+      "t": "AlIttihad",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "The Communist Party lists Tawfik Toubi among the former editors-in-chief of Al-Ittihad. His exact editorial service dates have not been verified.",
+      "periods": [],
+      "src": "https://maki.org.il/en/?p=120",
+      "evidence": [
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "excerpt": "Emil Habibi, Tawfik Toubi, Salem Jubran and Ahmad Sa’ad."
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A4%D7%99%D7%A7_%D7%98%D7%95%D7%91%D7%99",
+          "excerpt": "וערך את ביטאונה בשפה"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "itzhak_meir_levin",
+      "t": "p_agudat",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Agudat Yisrael leader and MK, also in joint religious factions.",
+      "periods": [
+        {
+          "from": "1948-05-04",
+          "to": "1949-02-10",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 0"
+        },
+        {
+          "from": "1949-02-14",
+          "to": "1951-08-20",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 1"
+        },
+        {
+          "from": "1951-08-20",
+          "to": "1955-08-15",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 2"
+        },
+        {
+          "from": "1955-08-15",
+          "to": "1955-11-03",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 3"
+        },
+        {
+          "from": "1955-11-03",
+          "to": "1959-11-30",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 3"
+        },
+        {
+          "from": "1959-11-30",
+          "to": "1960-08-09",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 4"
+        },
+        {
+          "from": "1960-08-09",
+          "to": "1961-09-04",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 4"
+        },
+        {
+          "from": "1961-09-04",
+          "to": "1965-11-22",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 5"
+        },
+        {
+          "from": "1965-11-22",
+          "to": "1969-11-17",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 6"
+        },
+        {
+          "from": "1969-11-17",
+          "to": "1971-08-07",
+          "src": "https://oknesset.org/members/477.html",
+          "label": "Agudat Yisrael or joint religious faction, Knesset 7"
+        }
+      ],
+      "src": "https://oknesset.org/members/477.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/477.html",
+          "excerpt": "אגודת ישראל"
+        },
+        {
+          "url": "https://oknesset.org/members/477.html",
+          "excerpt": "חזית דתית מאוחדת"
+        },
+        {
+          "url": "https://oknesset.org/members/477.html",
+          "excerpt": "חזית דתית תורתית"
+        },
+        {
+          "url": "https://oknesset.org/members/477.html",
+          "excerpt": "אגודת ישראל - פועלי אגודת ישראל"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yehuda_leib_levin",
+      "t": "Hamodia",
+      "type": "role",
+      "strokeClass": "authority",
+      "word": "Was Hamodia’s founding editor when the Hebrew newspaper began in 1950.",
+      "periods": [
+        {
+          "from": "1950",
+          "to": "1950",
+          "src": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "label": "Founding editor of Hamodia when it began publication in 1950"
+        }
+      ],
+      "src": "https://forward.com/news/165737/ruth-lichtenstein/",
+      "evidence": [
+        {
+          "url": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "excerpt": "Daughter of Hamodia’s founding editor Rabbi Yehuda Leib Levin"
+        },
+        {
+          "url": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "excerpt": "its founding in 1950"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yehuda_leib_levin",
+      "t": "itzhak_meir_levin",
+      "type": "personal",
+      "strokeClass": "family",
+      "word": "Yehuda Leib Levin was the son of Agudat Yisrael leader Yitzhak-Meir Levin.",
+      "periods": [
+        {
+          "from": "1950",
+          "to": "1950",
+          "src": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "label": "Father and son at the time of the founding of Hamodia"
+        }
+      ],
+      "src": "https://forward.com/news/165737/ruth-lichtenstein/",
+      "evidence": [
+        {
+          "url": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "excerpt": "Daughter of Hamodia’s founding editor Rabbi Yehuda Leib Levin, granddaughter of longtime Agudath Israel world president"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2",
+          "excerpt": "בנו של הרב לוין"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "bennett",
+      "t": "ngo_s",
+      "type": "group",
+      "strokeClass": "political",
+      "word": "Served as director of the Yesha Council before leading Jewish Home.",
+      "periods": [
+        {
+          "from": "2010",
+          "to": "2012",
+          "src": "https://en.wikipedia.org/wiki/Naftali_Bennett",
+          "label": "Director of the Yesha Council"
+        }
+      ],
+      "src": "https://en.wikipedia.org/wiki/Naftali_Bennett",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Naftali_Bennett",
+          "excerpt": "From 2010 to 2012, Bennett served as the director of the"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yesha_Council",
+          "excerpt": "Naftali Bennett"
+        },
+        {
+          "url": "https://forward.com/israel/210833/anti-bds-professors-launch-push-to-ban-4-far-right/",
+          "excerpt": "director of the Yesha Council"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "asegal",
+      "t": "AmitSegalTelegram",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Amit Segal publishes a personal Telegram channel, linked by his own website and identified by the platform.",
+      "src": "https://amitsegal.co.il/",
+      "evidence": [
+        {
+          "url": "https://amitsegal.co.il/",
+          "excerpt": "Website links the channel at https://t.me/amitsegal"
+        },
+        {
+          "url": "https://t.me/amitsegal",
+          "excerpt": "372 529 subscribers"
+        }
+      ],
+      "evidenceSources": [
+        "https://t.me/amitsegal"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://amitsegal.co.il/",
+          "label": "Observed personal channel listing; publication tenure not inferred."
+        }
+      ]
+    },
+    {
+      "s": "asegal",
+      "t": "AmitSegalWhatsApp",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Amit Segal publishes a personal WhatsApp channel, linked by his own website and identified by the platform.",
+      "src": "https://amitsegal.co.il/",
+      "evidence": [
+        {
+          "url": "https://amitsegal.co.il/",
+          "excerpt": "Website links the channel at https://www.whatsapp.com/channel/0029VaK2DLJEgGfPSYhs4u1Y"
+        },
+        {
+          "url": "https://www.whatsapp.com/channel/0029VaK2DLJEgGfPSYhs4u1Y",
+          "excerpt": "365K followers"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.whatsapp.com/channel/0029VaK2DLJEgGfPSYhs4u1Y"
+      ],
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://amitsegal.co.il/",
+          "label": "Observed personal channel listing; publication tenure not inferred."
+        }
+      ]
+    },
+    {
+      "s": "abir_kara",
+      "t": "IamShulmanFB",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Co-founded and publicly represented I Am Shulman, a Facebook civic group discussing economic policy and organizing self-employed workers. Ynet interviewed him as founder in 2019; Zman Yisrael documented his public leadership and policy discussion in 2020.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+          "date": "2019-11-18",
+          "excerpt": "אביר קארה, מייסד קבוצת הפייסבוק \"אני שולמן\""
+        },
+        {
+          "url": "https://www.zman.co.il/107651/",
+          "date": "2020-05-07",
+          "excerpt": "ודיונים למיטיבי לכת על דיני ביטוח לאומי והמשטר הכלכלי הרצוי."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.zman.co.il/107651/",
+        "https://www.facebook.com/groups/ani.shulman/"
+      ],
+      "periods": [
+        {
+          "from": "2019-11-18",
+          "to": "2019-11-18",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+          "label": "Ynet identifies Kara as the group’s founder and spokesperson."
+        },
+        {
+          "from": "2020-05-07",
+          "to": "2020-05-07",
+          "src": "https://www.zman.co.il/107651/",
+          "label": "Zman Yisrael documents his leadership and the group’s economic-policy discussions."
+        }
+      ]
+    },
+    {
+      "s": "abir_kara",
+      "t": "p_yamina",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Elected to the 24th Knesset with Yamina in April 2021. In August 2022 he announced he would not run on the Zionist Spirit list. He launched Economic Freedom on September 4.",
+      "src": "https://oknesset.org/members/1065.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/1065.html",
+          "excerpt": "הכנסת ה-24 מ-06/04/2021 ימינה"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/359263",
+          "date": "2022-09-04",
+          "excerpt": "Yamina MK launches new 'Economic Freedom Party'"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.mako.co.il/news-israel-elections/election_2022/Article-a5b26f943f8d281027.htm",
+        "https://www.israelnationalnews.com/news/359263",
+        "https://he.wikipedia.org/wiki/אביר_קארה"
+      ],
+      "periods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-26",
+          "src": "https://oknesset.org/members/1065.html",
+          "label": "Elected with Yamina in April 2021. On August 26, 2022 Kara announced he would not run with the successor list."
+        }
+      ]
+    },
+    {
+      "s": "adelson_family",
+      "t": "IH",
+      "type": "own",
+      "word": "Israel Hayom states that the Adelson family owns the company that is its primary shareholder. Its profile names Miriam Adelson as publisher and gives no share percentage.",
+      "src": "https://www.israelhayom.com/writer/dr-miriam-adelson/",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Ownership statement on the publisher profile at the snapshot date.",
+          "src": "https://www.israelhayom.com/writer/dr-miriam-adelson/"
+        }
+      ],
+      "strokeClass": "terms",
+      "equityOwnership": true
+    },
+    {
+      "s": "rockefeller_brothers_fund",
+      "t": "Magazine972",
+      "type": "own",
+      "word": "The publisher lists Rockefeller Brothers Fund in its annual funding disclosures for +972 Magazine, 2018–2026.",
+      "src": "https://www.972mag.com/how-we-are-funded/",
+      "periods": [
+        {
+          "from": "2018",
+          "to": "2018",
+          "label": "Grant listed for 2018: US$70,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "label": "Grant listed for 2019: US$70,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2020",
+          "to": "2020",
+          "label": "Grant listed for 2020: US$75,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2021",
+          "to": "2021",
+          "label": "Grant listed for 2021: US$75,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2022",
+          "to": "2022",
+          "label": "Grant listed for 2022: US$100,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2023",
+          "to": "2023",
+          "label": "Grant listed for 2023: US$100,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2024",
+          "to": "2024",
+          "label": "Grant listed for 2024: US$100,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2025",
+          "to": "2025",
+          "label": "Grant listed for 2025: US$100,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2026",
+          "to": "2026",
+          "label": "Grant listed for 2026: US$100,000. Year to date.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        }
+      ],
+      "strokeClass": "terms",
+      "relationshipLabel": "Funding",
+      "equityOwnership": false
+    },
+    {
+      "s": "justvision",
+      "t": "LocalCall",
+      "type": "own",
+      "word": "The publisher reports support through Just Vision for staffing and operations of Local Call in its 2018–2026 disclosures.",
+      "src": "https://www.972mag.com/how-we-are-funded/",
+      "periods": [
+        {
+          "from": "2018",
+          "to": "2018",
+          "label": "Staffing and operations support listed for 2018: US$135,600.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "label": "Staffing and operations support listed for 2019: US$127,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2020",
+          "to": "2020",
+          "label": "Staffing and operations support listed for 2020: US$125,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2021",
+          "to": "2021",
+          "label": "Staffing and operations support listed for 2021: US$130,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2022",
+          "to": "2022",
+          "label": "Staffing and operations support listed for 2022: US$148,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2023",
+          "to": "2023",
+          "label": "Staffing and operations support listed for 2023: US$184,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2024",
+          "to": "2024",
+          "label": "Staffing and operations support listed for 2024: US$177,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2025",
+          "to": "2025",
+          "label": "Staffing and operations support listed for 2025: US$130,000.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        },
+        {
+          "from": "2026",
+          "to": "2026",
+          "label": "Staffing and operations support listed for 2026: US$170,000. Year to date.",
+          "src": "https://www.972mag.com/how-we-are-funded/"
+        }
+      ],
+      "strokeClass": "terms",
+      "relationshipLabel": "Funding",
+      "equityOwnership": false
     }
   ],
   "camps": [
