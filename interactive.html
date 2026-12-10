@@ -9757,7 +9757,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Marriage"
     },
     {
       "s": "asegal",
@@ -9774,7 +9775,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Siblings"
     },
     {
       "s": "asegal",
@@ -9791,7 +9793,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Parent and child"
     },
     {
       "s": "ylapid",
@@ -9808,7 +9811,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Parent and child"
     },
     {
       "s": "regev",
@@ -11028,8 +11032,9 @@ const strokeClasses={
   leadership:{label:'Scoped leadership',description:'Responsibility for a desk, supplement or defined part of an operation, including deputy editorial roles.',width:2.9,alpha:.80,dash:[],pull:2,layer:4},
   role:{label:'Direct participation',description:'A staff role, regular column, reporting assignment or named presenting role.',width:1.85,alpha:.71,dash:[],pull:1.25,layer:3},
   contribution:{label:'Documented contribution',description:'A byline, occasional appearance or launch contribution with no broader remit established.',width:1.25,alpha:.66,dash:[4,3.4],pull:.75,layer:2},
-  personal:{label:'Personal association',description:'A documented family or friendship tie between people.',width:1.05,alpha:.59,dash:[.35,3.4],pull:0,layer:1},
-  terms:{label:'Stake, funding or institutional tie',description:'The evidence identifies a financial or institutional connection but leaves decision rights unspecified.',width:2.05,alpha:.74,dash:[6,3,.45,3],pull:1.15,layer:3},
+  family:{label:'Immediate family',description:'A solid line joins spouses, siblings, or a parent and child. The ring shows the basis for political placement.',width:3.3,alpha:.94,dash:[],pull:0,layer:5},
+  personal:{label:'Reported friendship',description:'A source describes a friendship between the two people.',width:1.05,alpha:.59,dash:[.35,3.4],pull:0,layer:1},
+  terms:{label:'Stake, funding or institutional tie',description:'The evidence identifies a financial or institutional connection but leaves decision rights unspecified.',width:2.05,alpha:.74,dash:[],pull:1.15,layer:3},
   political:{label:'Political or organizational role',description:'Party office, membership, candidacy or advisory work. The endpoints identify where that role was held.',width:1.45,alpha:.60,dash:[6,3],pull:0,layer:1},
   unspecified:{label:'Scope unclassified',description:'See the source record for the nature of this tie.',width:1.45,alpha:.65,dash:[2,3],pull:1,layer:1}
 };
@@ -11065,7 +11070,7 @@ for (const [key,style] of Object.entries(strokeClasses)) {
 }
 for (const key of ['authority','role','personal']) {
   const item=document.createElement('span');sampleStroke(item,key,'#33475b');
-  item.append({authority:'Authority',role:'Participation',personal:'Association'}[key]);byId('compact-key').append(item);
+  item.append({authority:'Authority',role:'Participation',personal:'Friendship'}[key]);byId('compact-key').append(item);
 }
 
 function readControls() {
@@ -11953,7 +11958,7 @@ function showDetails(node, pin=false, trigger=null) {
     const title=append(item,'strong');
     sampleStroke(title,link.activeStroke,types[type].color);
     title.append(other.name);
-    append(item,'p',types[type].label+' · '+strokeClasses[link.activeStroke].label).className='link-meta';
+    append(item,'p',(link.relationshipLabel || types[type].label)+' · '+strokeClasses[link.activeStroke].label).className='link-meta';
     if (word) append(item,'p',word);
     const evidence=matches(link.periods,outletRelationship(link)?outletYears:politicalYears);
     if (evidence.length) showPeriods(item,evidence);

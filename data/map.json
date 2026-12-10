@@ -9609,7 +9609,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Marriage"
     },
     {
       "s": "asegal",
@@ -9626,7 +9627,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Siblings"
     },
     {
       "s": "asegal",
@@ -9643,7 +9645,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Parent and child"
     },
     {
       "s": "ylapid",
@@ -9660,7 +9663,8 @@
         }
       ],
       "evidenceSources": [],
-      "strokeClass": "personal"
+      "strokeClass": "family",
+      "relationshipLabel": "Parent and child"
     },
     {
       "s": "regev",
