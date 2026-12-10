@@ -16,6 +16,8 @@ Each outlet is pulled toward its visible connections, with greater attraction fo
 
 Select an outlet to highlight a sourced path, or open **Trace a connection** from a person or party. Each step links to its evidence. The timeline compares qualifying activity periods, preserving gaps and the precision of the original dates. Kan 11 television and Kan Reshet Bet radio have separate service records and audience measures. The governance section of the source audit identifies appointment and dismissal powers at Kan and Channels 12, 13 and 14.
 
+The optional **Show work-only links** control includes pairs explicitly credited on the same program. Those edges follow the outlet time window. The default still shows each person’s qualifying outlet role. A co-host credit has no weight in political camp placement. [Secondary relationships and supporting sources](audit.html#secondary) lists the public records for the latest coverage pass.
+
 ## Original CSV map
 
 Open `static.html` for the original CSV visualization. It is a static app built with HTML, SVG, CSS and JavaScript. The app loads its four CSVs on each visit and fetches no external resources to draw the map. Citation links open on selection.

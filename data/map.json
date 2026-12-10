@@ -5916,6 +5916,1258 @@
           "camp": "L"
         }
       ]
+    },
+    {
+      "id": "farida_jaber",
+      "name": "Farida Jaber-Bransi",
+      "kind": "person",
+      "camp": "U",
+      "ring": null,
+      "x": 0.765,
+      "y": 0.235,
+      "placement": "Identified as editor-in-chief of Panorama Media Group in July 2022.",
+      "placementSource": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "yaakov_eichler",
+      "name": "Yaakov Eichler",
+      "kind": "person",
+      "camp": "R",
+      "ring": 4,
+      "x": 1.42,
+      "y": 0.53,
+      "placement": "His brother Yisrael Eichler held the documented political role. The map places Yaakov Eichler through this family relationship.",
+      "placementSource": "https://www.israelhayom.co.il/article/508681",
+      "placementContext": "p_utj",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2017-10-12",
+          "to": "2019-01-09",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2019-01-09",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: Agudat Yisrael parliamentary faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-07-10",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 21",
+          "camp": "R"
+        },
+        {
+          "from": "2019-07-10",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: Agudat Yisrael parliamentary faction, Knesset 21",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-12-30",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2019-12-30",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: Agudat Yisrael parliamentary faction, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-12-28",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2020-12-28",
+          "to": "2021-04-06",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: Agudat Yisrael parliamentary faction, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-08-15",
+          "to": "2022-11-15",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: Agudat Yisrael parliamentary faction, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-01-20",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his brother Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 25",
+          "camp": "R"
+        }
+      ],
+      "indirectPlacement": {
+        "via": "eichler",
+        "party": "p_utj",
+        "relationshipSource": "https://www.israelhayom.co.il/article/508681",
+        "partySource": "https://oknesset.org/members/754.html",
+        "period": "Family relationship and parliamentary terms are dated separately.",
+        "note": "The political role belongs to his brother Yisrael Eichler. Yaakov Eichler has no party position established by these records."
+      }
+    },
+    {
+      "id": "dov_eichler",
+      "name": "Dov Eichler",
+      "kind": "person",
+      "camp": "R",
+      "ring": 4,
+      "x": 1.42,
+      "y": 0.55,
+      "placement": "His father Yisrael Eichler held the documented political role. The map places Dov Eichler through this family relationship.",
+      "placementSource": "https://www.inn.co.il/news/661803",
+      "placementContext": "p_utj",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2025-02-20",
+          "to": "2026-01-20",
+          "src": "https://oknesset.org/members/754.html",
+          "label": "Via his father Yisrael Eichler: United Torah Judaism parliamentary faction, Knesset 25",
+          "camp": "R"
+        }
+      ],
+      "indirectPlacement": {
+        "via": "eichler",
+        "party": "p_utj",
+        "relationshipSource": "https://www.inn.co.il/news/661803",
+        "partySource": "https://oknesset.org/members/754.html",
+        "period": "Family relationship and parliamentary terms are dated separately.",
+        "note": "The political role belongs to his father Yisrael Eichler. Dov Eichler has no party position established by these records."
+      }
+    },
+    {
+      "id": "lihi_lapid",
+      "name": "Lihi Lapid",
+      "kind": "person",
+      "camp": "C",
+      "ring": 4,
+      "x": 0.65,
+      "y": 1.03,
+      "placement": "Her husband Yair Lapid held the documented political role. The map places Lihi Lapid through this family relationship.",
+      "placementSource": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+      "placementContext": "p_ya",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 19",
+          "camp": "C"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 20",
+          "camp": "C"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Blue and White parliamentary faction, Knesset 21",
+          "camp": "C"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Blue and White parliamentary faction, Knesset 22",
+          "camp": "C"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-03-29",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Blue and White parliamentary faction, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2020-03-29",
+          "to": "2020-03-29",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2020-03-29",
+          "to": "2021-04-06",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-11-15",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 24",
+          "camp": "C"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2025-08-07",
+          "src": "https://oknesset.org/members/878.html",
+          "label": "Via her husband Yair Lapid: Yesh Atid parliamentary faction, Knesset 25",
+          "camp": "C"
+        }
+      ],
+      "indirectPlacement": {
+        "via": "ylapid",
+        "party": "p_ya",
+        "relationshipSource": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+        "partySource": "https://oknesset.org/members/878.html",
+        "period": "Family relationship and parliamentary terms are dated separately.",
+        "note": "The political role belongs to her husband Yair Lapid. Lihi Lapid has no party position established by these records."
+      }
+    },
+    {
+      "id": "KanMoreshet",
+      "name": "Kan Moreshet",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.57,
+      "y": 0.42,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": false,
+      "metric": "4.2% radio exposure · TGI 2025",
+      "audience": {
+        "value": 4.2,
+        "medium": "radio",
+        "source": "https://www.inn.co.il/news/688700",
+        "unit": "radio exposure (%)",
+        "period": "2025",
+        "population": "Israeli TGI survey, named station only",
+        "estimate": false,
+        "excerpt": "וכאן מורשת עם 4.2%"
+      },
+      "audienceNote": "Full-year TGI radio exposure for Kan Moreshet, January–December 2025."
+    },
+    {
+      "id": "ben_caspit",
+      "name": "Ben Caspit",
+      "kind": "person",
+      "camp": "U",
+      "ring": null,
+      "x": 0.81,
+      "y": 0.24,
+      "placement": "Journalist and co-presenter at 103FM and Channel 12.",
+      "placementSource": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "aryeh_eldad",
+      "name": "Aryeh Eldad",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.34,
+      "y": 0.78,
+      "placement": "Former MK for National Union and allied parliamentary factions. His final faction in the 18th Knesset was Otzma LeYisrael.",
+      "placementSource": "https://oknesset.org/members/752.html",
+      "servicePeriods": [
+        {
+          "from": "2003-02-17",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "MK in the 16th, 17th and 18th Knessets."
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2003-02-17",
+          "to": "2006-02-01",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–Yisrael Beiteinu–Moledet–Tkuma",
+          "camp": "R"
+        },
+        {
+          "from": "2006-02-01",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–Moledet–Tkuma",
+          "camp": "R"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-12-03",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–National Religious Party",
+          "camp": "R"
+        },
+        {
+          "from": "2008-12-03",
+          "to": "2008-12-23",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "The Jewish Home parliamentary faction",
+          "camp": "R"
+        },
+        {
+          "from": "2008-12-23",
+          "to": "2009-02-24",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "Moledet–National Union",
+          "camp": "R"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2012-11-19",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union",
+          "camp": "R"
+        },
+        {
+          "from": "2012-11-19",
+          "to": "2013-02-05",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "Otzma LeYisrael",
+          "camp": "R"
+        }
+      ],
+      "placementContext": "p_nu"
+    },
+    {
+      "id": "yigal_guetta",
+      "name": "Yigal Guetta",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.35,
+      "y": 0.8,
+      "placement": "Represented Shas from January 24, 2016 to September 19, 2017 in the 20th Knesset.",
+      "placementSource": "https://oknesset.org/members/954.html",
+      "servicePeriods": [
+        {
+          "from": "2016-01-24",
+          "to": "2017-09-19",
+          "src": "https://oknesset.org/members/954.html",
+          "label": "Shas parliamentary faction, Knesset 20"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2016-01-24",
+          "to": "2017-09-19",
+          "src": "https://oknesset.org/members/954.html",
+          "label": "Shas parliamentary faction, Knesset 20",
+          "camp": "R"
+        }
+      ],
+      "placementContext": "p_shas"
+    },
+    {
+      "id": "kital",
+      "name": "Shalom Kital",
+      "kind": "person",
+      "camp": "L",
+      "ring": 2,
+      "x": 0.35,
+      "y": 0.79,
+      "placement": "Managed Labor’s 2009 campaign and joined its strategy team for the 2013 election.",
+      "placementContext": "p_labor",
+      "placementSource": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+      "placementPeriods": [
+        {
+          "from": "2008-11",
+          "to": "2009-02",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-3809419,00.html",
+          "label": "Managed Labor’s 2009 national election campaign",
+          "camp": "L",
+          "basis": "association"
+        },
+        {
+          "from": "2012-10-10",
+          "to": "2012-10-10",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+          "label": "Appointed campaign strategy adviser for Labor and Shelly Yachimovich",
+          "camp": "L",
+          "basis": "association"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "ariel_edry",
+      "name": "Ariel Edry",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.39,
+      "y": 0.79,
+      "placement": "Worked on Naftali Bennett’s bid for leadership of Jewish Home and subsequently advised him as economy minister.",
+      "placementContext": "p_by",
+      "placementSource": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+      "placementPeriods": [
+        {
+          "from": "2012-11",
+          "to": "2012-11",
+          "src": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "label": "Worked on Bennett’s field campaign for leadership of Jewish Home",
+          "camp": "R",
+          "basis": "association"
+        },
+        {
+          "from": "2013-12-04",
+          "to": "2013-12-04",
+          "src": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "label": "Identified as adviser to Jewish Home leader and economy minister Naftali Bennett",
+          "camp": "R",
+          "basis": "association"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "haber",
+      "name": "Eitan Haber",
+      "kind": "person",
+      "camp": "L",
+      "ring": 2,
+      "x": 0.35,
+      "y": 0.79,
+      "placement": "Advised Defense Minister Yitzhak Rabin, then headed his office when he became prime minister.",
+      "placementContext": "p_labor",
+      "placementSource": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+      "placementPeriods": [
+        {
+          "from": "1985",
+          "to": "1990",
+          "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "label": "Special media adviser to Defense Minister Yitzhak Rabin",
+          "camp": "L",
+          "basis": "association"
+        },
+        {
+          "from": "1992",
+          "to": "1995-11-04",
+          "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "label": "Headed Prime Minister Yitzhak Rabin’s office",
+          "camp": "L",
+          "basis": "association"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "mark_regev",
+      "name": "Mark Regev",
+      "kind": "person",
+      "camp": "R",
+      "ring": 2,
+      "x": 1.39,
+      "y": 0.79,
+      "placement": "The Prime Minister’s Office employed him under Kadima’s Ehud Olmert and later under Likud’s Benjamin Netanyahu.",
+      "placementContext": "p_likud",
+      "placementSource": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+      "placementPeriods": [
+        {
+          "from": "2007",
+          "to": "2009-03-31",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "International spokesperson for the Prime Minister’s Office under Ehud Olmert",
+          "camp": "C",
+          "basis": "association"
+        },
+        {
+          "from": "2009-03-31",
+          "to": "2016",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "International spokesperson under Benjamin Netanyahu before leaving for London",
+          "camp": "R",
+          "basis": "association"
+        },
+        {
+          "from": "2020-08-12",
+          "to": "2020-08-12",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "Returned to Netanyahu’s office as international spokesperson",
+          "camp": "R",
+          "basis": "association"
+        },
+        {
+          "from": "2023-11-16",
+          "to": "2023-11-16",
+          "src": "https://www.foxnews.com/media/tempers-flare-msnbc-mehdi-hasan-argues-israeli-official-your-government-killed-children",
+          "label": "Appeared on MSNBC as an adviser to Benjamin Netanyahu",
+          "camp": "R",
+          "basis": "association"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "olmert",
+      "name": "Ehud Olmert",
+      "kind": "person",
+      "camp": "C",
+      "ring": 2,
+      "x": 0.83,
+      "y": 0.79,
+      "placement": "Represented Likud and subsequently Kadima, and served as prime minister.",
+      "placementContext": "p_kad",
+      "placementSource": "https://oknesset.org/members/3.html",
+      "placementPeriods": [
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 8",
+          "camp": "R"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 9",
+          "camp": "R"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 10",
+          "camp": "R"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 11",
+          "camp": "R"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 12",
+          "camp": "R"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 13",
+          "camp": "R"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-11-18",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud–Gesher–Tzomet parliamentary faction in Knesset 14",
+          "camp": "R"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2005-11-23",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 16",
+          "camp": "R"
+        },
+        {
+          "from": "2005-11-23",
+          "to": "2006-01-17",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "National Responsibility parliamentary faction in Knesset 16",
+          "camp": "C"
+        },
+        {
+          "from": "2006-01-17",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Kadima parliamentary faction in Knesset 16",
+          "camp": "C"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2009-02-24",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Kadima parliamentary faction in Knesset 17",
+          "camp": "C"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 8"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 9"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 10"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 11"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1992-07-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 12"
+        },
+        {
+          "from": "1988-12-22",
+          "to": "1990-06-11",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 23"
+        },
+        {
+          "from": "1990-06-11",
+          "to": "1992-07-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 24"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-11-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 14"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 16"
+        },
+        {
+          "from": "2003-02-27",
+          "to": "2003-03-23",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2003-03-23",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2003-09-29",
+          "to": "2005-01-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2005-08-09",
+          "to": "2005-11-07",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2005-11-07",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2006-01-04",
+          "to": "2006-01-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2006-01-04",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2006-01-15",
+          "to": "2006-01-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2006-04-14",
+          "to": "2006-04-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 30"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2009-02-24",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 17"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2006-05-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 30"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2006-05-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 30"
+        },
+        {
+          "from": "2006-05-04",
+          "to": "2007-03-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2006-05-04",
+          "to": "2009-02-24",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 31"
+        },
+        {
+          "from": "2006-08-22",
+          "to": "2006-08-23",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2006-11-01",
+          "to": "2006-11-05",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2006-11-23",
+          "to": "2006-11-29",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2007-04-22",
+          "to": "2007-07-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2007-06-13",
+          "to": "2007-07-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2008-01-18",
+          "to": "2008-04-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 31"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2009-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 31"
+        }
+      ]
+    },
+    {
+      "id": "rabin",
+      "name": "Yitzhak Rabin",
+      "kind": "person",
+      "camp": "L",
+      "ring": 2,
+      "x": 0.35,
+      "y": 0.79,
+      "placement": "Represented the Alignment and Labor, and served as prime minister.",
+      "placementContext": "p_labor",
+      "placementSource": "https://oknesset.org/members/168.html",
+      "placementPeriods": [
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Alignment parliamentary faction in Knesset 8",
+          "camp": "L"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Alignment parliamentary faction in Knesset 9",
+          "camp": "L"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Alignment parliamentary faction in Knesset 10",
+          "camp": "L"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Alignment parliamentary faction in Knesset 11",
+          "camp": "L"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1991-10-07",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Alignment parliamentary faction in Knesset 12",
+          "camp": "L"
+        },
+        {
+          "from": "1991-10-07",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Labor parliamentary faction in Knesset 12",
+          "camp": "L"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-04",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Labor parliamentary faction in Knesset 13",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 8"
+        },
+        {
+          "from": "1974-03-10",
+          "to": "1974-06-03",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 16"
+        },
+        {
+          "from": "1974-06-03",
+          "to": "1977-06-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 17"
+        },
+        {
+          "from": "1974-06-03",
+          "to": "1975-03-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 17"
+        },
+        {
+          "from": "1975-07-02",
+          "to": "1975-07-29",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 17"
+        },
+        {
+          "from": "1976-12-20",
+          "to": "1977-01-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 17"
+        },
+        {
+          "from": "1977-01-03",
+          "to": "1977-01-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 17"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 9"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1977-06-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 17"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 10"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 11"
+        },
+        {
+          "from": "1984-09-13",
+          "to": "1986-10-20",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 21"
+        },
+        {
+          "from": "1986-10-20",
+          "to": "1988-11-21",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 22"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1992-07-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 12"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1988-12-22",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 22"
+        },
+        {
+          "from": "1988-12-22",
+          "to": "1990-03-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 23"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 13"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 25"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-02-27",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1992-12-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1992-12-13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1993-05-19",
+          "to": "1993-05-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1993-09-14",
+          "to": "1995-02-27",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        },
+        {
+          "from": "1994-02-08",
+          "to": "1994-06-01",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 25"
+        }
+      ]
+    },
+    {
+      "id": "bennett",
+      "name": "Naftali Bennett",
+      "kind": "person",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.39,
+      "y": 0.79,
+      "placement": "Led Jewish Home in 2012, later served as prime minister, and entered the 26th Knesset in November 2026 on the joint B’Yachad slate. At the slate launch he described himself as right-wing. On December 5 he said he would stay in the Knesset on his own after colleagues left.",
+      "placementSource": "https://www.timesofisrael.com/liveblog_entry/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/",
+      "placementPeriods": [
+        {
+          "from": "2012-11-06",
+          "to": "2012-11-06",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4302041,00.html",
+          "label": "Won the Jewish Home party leadership election",
+          "camp": "R"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 19",
+          "camp": "R"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2015-10-09",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2015-12-06",
+          "to": "2018-12-30",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2018-12-30",
+          "to": "2019-04-30",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "New Right parliamentary faction, Knesset 20",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2019-10-10",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Yamina parliamentary faction, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2019-10-10",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "New Right parliamentary faction, Knesset 22",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2021-04-06",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Yamina parliamentary faction, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-08-15",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Yamina parliamentary faction, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2022-09-06",
+          "to": "2022-11-15",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Yamina parliamentary faction, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2026-04-26",
+          "to": "2026-04-26",
+          "src": "https://www.timesofisrael.com/naftali-bennett-and-yair-lapid-announce-united-run-under-bennett-in-2026-elections/",
+          "label": "At the joint slate launch Bennett described himself as a “right-wing, liberal Zionist”",
+          "camp": "R"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-11-10",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Entered the 26th Knesset on the joint B’Yachad slate led by Bennett, whose party ran alongside centrist Yesh Atid",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 19"
+        },
+        {
+          "from": "2013-03-18",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2013-03-18",
+          "to": "2013-04-14",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2013-04-14",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2013-04-28",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2015-02-01",
+          "to": "2015-03-31",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2015-10-09",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 20"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2015-05-14",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 33"
+        },
+        {
+          "from": "2015-05-14",
+          "to": "2015-12-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2015-05-14",
+          "to": "2015-05-19",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2015-05-19",
+          "to": "2015-12-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2015-12-06",
+          "to": "2019-04-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 20"
+        },
+        {
+          "from": "2015-12-07",
+          "to": "2019-04-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-06-04",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 22"
+        },
+        {
+          "from": "2019-11-12",
+          "to": "2020-03-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-05-17",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 34"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 23"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2022-11-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 24"
+        },
+        {
+          "from": "2021-06-13",
+          "to": "2022-07-01",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Prime minister in government 36"
+        },
+        {
+          "from": "2021-06-13",
+          "to": "2022-11-08",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 36"
+        },
+        {
+          "from": "2021-06-13",
+          "to": "2021-07-19",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 36"
+        },
+        {
+          "from": "2022-05-15",
+          "to": "2022-05-18",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Cabinet minister in government 36"
+        },
+        {
+          "from": "2022-07-01",
+          "to": "2022-11-08",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Alternate prime minister in government 36"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 26"
+        }
+      ],
+      "coreService": {
+        "text": "Entered the 26th Knesset as an MK on November 10, 2026. He served as prime minister from June 13, 2021 to July 1, 2022.",
+        "url": "https://oknesset.org/members/864.html"
+      }
     }
   ],
   "links": [
@@ -6819,12 +8071,21 @@
       "s": "riklin",
       "t": "Ch14",
       "type": "role",
-      "word": "Hosted Riklin & Co. on Channel 14.",
-      "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F",
+      "word": "Hosted Riklin & Co. on Channel 14. Shimon Riklin and Erel Segal co-presented the Channel 14 current-affairs show Riklin and Segal from May to October 2024.",
+      "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
       "evidence": [
         {
           "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%99%D7%A7%D7%9C%D7%99%D7%9F",
           "excerpt": "כיום מגיש את התוכנית 'ריקלין ושות' בערוץ עכשיו 14"
+        },
+        {
+          "url": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "excerpt": "התכנית \"ריקלין וסג\"ל\", שעלתה לשידור בערוץ 14 בחודש מאי האחרון ושודרה בימי ראשון עד רביעי בשעה 18:00, יורדת מהמסך.",
+          "date": "2024-10-30"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+          "excerpt": "ב-19 במאי 2024, בעקבות שינויים בלוח השידורים של עכשיו 14, התמזגו התוכניות \"הדו\"ח של אראל\" ו\"ריקלין ושות\" לתוכנית \"ריקלין וסג\"ל\"."
         }
       ],
       "sourceReview": {
@@ -6835,13 +8096,21 @@
         },
         "verdict": "supported"
       },
-      "evidenceSources": [],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C"
+      ],
       "periods": [
         {
           "from": "2024-05-19",
           "to": "2024-05-19",
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "Riklin & Co. and Erel Segal’s show merged as Riklin and Segal."
+        },
+        {
+          "from": "2024-05-19",
+          "to": "2024-10",
+          "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "label": "Co-presented the merged Channel 14 program. The separation was reported October 30."
         }
       ],
       "strokeClass": "role"
@@ -7432,12 +8701,21 @@
       "s": "esegal",
       "t": "Ch14",
       "type": "role",
-      "word": "Worked as a commentator and presenter on Channel 14.",
-      "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+      "word": "Worked as a commentator and presenter on Channel 14. Shimon Riklin and Erel Segal co-presented the Channel 14 current-affairs show Riklin and Segal from May to October 2024.",
+      "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
       "evidence": [
         {
           "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "excerpt": "פרשן ומנחה בערוץ \"עכשיו 14\""
+        },
+        {
+          "url": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "excerpt": "התכנית \"ריקלין וסג\"ל\", שעלתה לשידור בערוץ 14 בחודש מאי האחרון ושודרה בימי ראשון עד רביעי בשעה 18:00, יורדת מהמסך.",
+          "date": "2024-10-30"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+          "excerpt": "ב-19 במאי 2024, בעקבות שינויים בלוח השידורים של עכשיו 14, התמזגו התוכניות \"הדו\"ח של אראל\" ו\"ריקלין ושות\" לתוכנית \"ריקלין וסג\"ל\"."
         }
       ],
       "sourceReview": {
@@ -7448,13 +8726,21 @@
         },
         "verdict": "supported"
       },
-      "evidenceSources": [],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C"
+      ],
       "periods": [
         {
           "from": "2024-05-19",
           "to": "2024-05-19",
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "His Channel 14 program merged with Riklin’s on this date."
+        },
+        {
+          "from": "2024-05-19",
+          "to": "2024-10",
+          "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "label": "Co-presented the merged Channel 14 program. The separation was reported October 30."
         }
       ],
       "strokeClass": "role"
@@ -7494,12 +8780,26 @@
       "s": "asegal",
       "t": "Ch12",
       "type": "role",
-      "word": "Was the political commentator for Channel 12 News.",
+      "word": "Was the political commentator for Channel 12 News. Amit Segal and Ben Caspit co-presented Channel 12’s Meet the Press, beginning in September 2022. The broadcaster credits them together on the November 28, 2026 edition.",
       "src": "https://en.wikipedia.org/wiki/Amit_Segal",
       "evidence": [
         {
           "url": "https://en.wikipedia.org/wiki/Amit_Segal",
           "excerpt": "He serves as the political commentator of Israel's Channel 12 news"
+        },
+        {
+          "url": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "excerpt": "פגוש את העיתונות עם בן ועמית - 28.11.2026",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.maariv.co.il/culture/tv/Article-935009",
+          "excerpt": "בן כספית ועמית סגל ינחו את \"פגוש את העיתונות\": אך בעיה אחת נחשפה",
+          "date": "2022-07-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "excerpt": "ובמקומה מנחים את התוכנית החל מספטמבר 2022 בן כספית ועמית סגל"
         }
       ],
       "sourceReview": {
@@ -7510,13 +8810,29 @@
         },
         "verdict": "supported"
       },
-      "evidenceSources": [],
+      "evidenceSources": [
+        "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+        "https://www.maariv.co.il/culture/tv/Article-935009",
+        "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29"
+      ],
       "periods": [
         {
           "from": "2022-09",
           "to": "2022-09",
           "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%99%D7%AA_%D7%A1%D7%92%D7%9C",
           "label": "Began co-presenting Meet the Press for Channel 12."
+        },
+        {
+          "from": "2022-09",
+          "to": "2022-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "label": "Began co-presenting Meet the Press on Channel 12."
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-11-28",
+          "src": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "label": "Channel 12 credits Ben and Amit on this edition."
         },
         {
           "from": "2026-12-10",
@@ -7877,7 +9193,7 @@
       "s": "yachimovich",
       "t": "KanBet",
       "type": "role",
-      "word": "Co-hosted a Kan Reshet Bet radio show from March 2020 to February 2022.",
+      "word": "Co-hosted a Kan Reshet Bet radio show from March 2020 to February 2022. Shelly Yachimovich and Yigal Guetta co-hosted Shelly and Guetta on Kan Reshet Bet. The show began in March 2020. Yachimovich announced her departure in February 2022.",
       "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
       "evidence": [
         {
@@ -7887,6 +9203,15 @@
         {
           "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
           "excerpt": "בפברואר 2022 הודיעה על פרישתה מהתאגיד"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/israel/Article-897010",
+          "excerpt": "בקרוב אפרוש מהתוכנית 'שלי וגואטה', ובכלל מתאגיד השידור הציבורי. כיף לי בתוכנית, אוהבת רדיו, הרוסה על יגאל גואטה, שותף וחבר.",
+          "date": "2022-02-09"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "excerpt": "במרץ 2020 החל להגיש תוכנית רדיו בימים ראשון–רביעי בכאן רשת ב' עם חברת הכנסת לשעבר שלי יחימוביץ'."
         }
       ],
       "sourceReview": {
@@ -7897,13 +9222,22 @@
         },
         "verdict": "supported"
       },
-      "evidenceSources": [],
+      "evidenceSources": [
+        "https://www.maariv.co.il/news/israel/Article-897010",
+        "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94"
+      ],
       "periods": [
         {
           "from": "2020-03",
           "to": "2022-02",
           "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
           "label": "Co-hosted the Kan Reshet Bet radio program."
+        },
+        {
+          "from": "2020-03",
+          "to": "2022-02",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "label": "Both hosted the Kan Bet radio show. Yachimovich announced her departure on February 9, 2022."
         }
       ],
       "strokeClass": "role"
@@ -9302,7 +10636,7 @@
       "s": "magal",
       "t": "Radio103",
       "type": "role",
-      "word": "Co-hosted a 103FM current-affairs show with Ben Caspit, documented in 2025 and December 2026.",
+      "word": "Co-hosted a 103FM current-affairs show with Ben Caspit, documented in 2025 and December 2026. Yinon Magal and Ben Caspit co-hosted the 103FM current-affairs program bearing their names, first paired in September 2019 and credited again in December 2026.",
       "src": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
       "evidence": [
         {
@@ -9312,18 +10646,58 @@
         {
           "url": "https://www.ice.co.il/research/news/article/1076966",
           "excerpt": "ינון מגל ובן כספית שבירידה קלה"
+        },
+        {
+          "url": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "excerpt": "התוכנית המלאה 09.12.26",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "excerpt": "בכל יום, פותחים ינון מגל ובן כספית את המיקרופון למשך שעתיים",
+          "date": "2020-05-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "excerpt": "מאז ספטמבר 2019 ועד היום מגיש מגל את התוכנית ינון מגל ובן כספית לצדו של כספית ב-\"103fm\"."
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx",
+          "excerpt": "הצטרפו לינון מגל ובן כספית מדי בוקר ב־103fm שלא מפסיקים להתווכח ולדון בכל הנושאים הבוערים שעל סדר היום: אקטואליה, כלכלה, בטחון, ספורט וחברה."
         }
       ],
       "date": "Program and episodes checked 2026-12-09; independent corroboration 2025-07-30",
       "evidenceSources": [
-        "https://www.ice.co.il/research/news/article/1076966"
+        "https://www.ice.co.il/research/news/article/1076966",
+        "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+        "https://www.globes.co.il/news/article.aspx?did=1001330431",
+        "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+        "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx"
       ],
       "periods": [
+        {
+          "from": "2019-09",
+          "to": "2019-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "label": "Documented start of the radio pairing."
+        },
+        {
+          "from": "2020-05-28",
+          "to": "2020-05-28",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "label": "Both presenters discussed co-hosting the show in a published interview."
+        },
         {
           "from": "2025-07-30",
           "to": "2025-07-30",
           "src": "https://www.ice.co.il/research/news/article/1076966",
           "label": "The cited TGI radio report identified the co-hosts of this show."
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "src": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "label": "103FM credits the pair on the full episode."
         },
         {
           "from": "2026-12-10",
@@ -11213,6 +12587,1382 @@
           "label": "Presenter of the Reshet 13 run from the season 10 premiere to the season 11 finale. The series had breaks between broadcasts."
         }
       ]
+    },
+    {
+      "s": "hsegal",
+      "t": "arnonsegal",
+      "type": "personal",
+      "relationshipLabel": "Parent and child",
+      "word": "Hagai Segal is Arnon Segal’s father.",
+      "src": "https://www.israelhayom.co.il/health/article/14380783",
+      "strokeClass": "family",
+      "periods": [
+        {
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%A0%D7%95%D7%9F_%D7%A1%D7%92%D7%9C",
+          "label": "Arnon’s biography identifies his father and dates his birth.",
+          "from": "1980-06-17",
+          "to": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "s": "adelson",
+      "t": "miriam_adelson",
+      "type": "personal",
+      "relationshipLabel": "Marriage",
+      "word": "Sheldon and Miriam Adelson married in 1991. Sheldon died on January 11, 2021.",
+      "src": "https://www.timesofisrael.com/las-vegas-mogul-sheldon-adelson-major-trump-and-netanyahu-backer-dies-at-87/",
+      "strokeClass": "family",
+      "periods": [
+        {
+          "src": "https://en.wikipedia.org/wiki/Sheldon_Adelson",
+          "label": "Marriage from 1991 until Sheldon’s death.",
+          "from": "1991",
+          "to": "2021-01-11"
+        }
+      ]
+    },
+    {
+      "s": "bassam_jaber",
+      "t": "aida_jaber",
+      "type": "personal",
+      "relationshipLabel": "Marriage",
+      "word": "Bassam Jaber identified Aida Jaber as his wife and described joining her at Panorama.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "strokeClass": "family",
+      "periods": [
+        {
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "label": "Bassam’s dated interview identifies their marriage. Its start date was unspecified.",
+          "from": "2022-07-23",
+          "to": "2022-07-23"
+        }
+      ]
+    },
+    {
+      "s": "bassam_jaber",
+      "t": "farida_jaber",
+      "type": "personal",
+      "relationshipLabel": "Parent and child",
+      "word": "Bassam Jaber identified Farida Jaber-Bransi as his daughter and the editor-in-chief of Panorama Media Group.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "strokeClass": "family",
+      "periods": [
+        {
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "label": "Bassam’s interview identifies their family relationship on this date.",
+          "from": "2022-07-23",
+          "to": "2022-07-23"
+        }
+      ]
+    },
+    {
+      "s": "farida_jaber",
+      "t": "panorama_group",
+      "type": "role",
+      "relationshipLabel": "Group editor-in-chief",
+      "timeDomain": "outlet",
+      "strokeClass": "authority",
+      "word": "Bassam Jaber identified Farida Jaber-Bransi as the group’s editor-in-chief in July 2022.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+      "periods": [
+        {
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "label": "Dated description of the group editorial role.",
+          "from": "2022-07-23",
+          "to": "2022-07-23"
+        }
+      ]
+    },
+    {
+      "s": "shelah",
+      "t": "ylapid",
+      "type": "personal",
+      "strokeClass": "personal",
+      "word": "On September 2, 2020, Yair Lapid said he and Ofer Shelah had been friends for 30 years. December reporting documented a rupture and weeks without contact.",
+      "src": "https://www.walla.co.il/news/politics/3384301",
+      "evidence": [
+        {
+          "url": "https://www.walla.co.il/news/politics/3384301",
+          "date": "2020-09-02",
+          "excerpt": "אנחנו חברים 30 שנה"
+        },
+        {
+          "url": "https://www.ynet.co.il/article/SJrTDyMaP",
+          "date": "2020-12-24",
+          "excerpt": "בין השניים שורר נתק מזה שבועות ארוכים"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.ynet.co.il/article/SJrTDyMaP"
+      ],
+      "periods": [
+        {
+          "from": "2020-09-02",
+          "to": "2020-09-02",
+          "src": "https://www.walla.co.il/news/politics/3384301",
+          "label": "Lapid described a 30-year friendship in a Panet interview, quoted by Walla."
+        }
+      ],
+      "relationshipLabel": "Historical friendship"
+    },
+    {
+      "s": "yaakov_eichler",
+      "t": "eichler",
+      "type": "personal",
+      "strokeClass": "family",
+      "word": "Broadcaster Yaakov Eichler and MK Yisrael Eichler are brothers. Yaakov said he avoided interviewing his brother when working for the Knesset Channel.",
+      "src": "https://www.israelhayom.co.il/article/508681",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.co.il/article/508681",
+          "date": "2017-10-12",
+          "excerpt": "אחיו המוכר יותר לציבור בישראל הוא ישראל אייכלר, חבר הכנסת מטעם יהדות התורה."
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2017-10-12",
+          "to": "2026-12-10",
+          "src": "https://www.israelhayom.co.il/article/508681",
+          "label": "Siblings. First dated confirmation used here is Yaakov’s October 2017 interview."
+        }
+      ],
+      "relationshipLabel": "Brothers"
+    },
+    {
+      "s": "dov_eichler",
+      "t": "eichler",
+      "type": "personal",
+      "strokeClass": "family",
+      "word": "Kan Moreshet presenter Dov Eichler identified MK Yisrael Eichler as his father in a February 2025 interview.",
+      "src": "https://www.inn.co.il/news/661803",
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/news/661803",
+          "date": "2025-02-20",
+          "excerpt": "אבא// הרב ישראל אייכלר, חבר הכנסת ויושב ראש סיעת יהדות התורה מטעם מפלגת אגודת ישראל"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2025-02-20",
+          "to": "2026-12-10",
+          "src": "https://www.inn.co.il/news/661803",
+          "label": "Father and son. First dated confirmation used here is Dov’s February 2025 interview."
+        }
+      ],
+      "relationshipLabel": "Father and son"
+    },
+    {
+      "s": "lihi_lapid",
+      "t": "ylapid",
+      "type": "personal",
+      "strokeClass": "family",
+      "word": "Columnist Lihi Lapid and Yair Lapid are married. Profiles and Lihi’s own published statement document their marriage.",
+      "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+          "date": "2019-05-11",
+          "excerpt": "I’m proud to be Yair’s wife, but I’m more than just his wife"
+        },
+        {
+          "url": "https://www.timesofisrael.com/yair-lapids-sends-a-diverse-quality-slate-to-knesset/",
+          "date": "2013-01-23",
+          "excerpt": "is married to novelist Lihi Lapid"
+        },
+        {
+          "url": "https://www.ice.co.il/social/news/article/1078378",
+          "date": "2025-08-07",
+          "excerpt": "יאיר לפיד ואשתו ליהיא"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.timesofisrael.com/yair-lapids-sends-a-diverse-quality-slate-to-knesset/",
+        "https://www.ice.co.il/social/news/article/1078378"
+      ],
+      "periods": [
+        {
+          "from": "2013-01-23",
+          "to": "2025-08-07",
+          "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+          "label": "Marriage documented across the 2013, 2019 and 2025 records. Endpoints are observations."
+        }
+      ],
+      "relationshipLabel": "Spouses"
+    },
+    {
+      "s": "yaakov_eichler",
+      "t": "KanBet",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Yaakov Eichler presented current affairs on Kan Reshet Bet. In 2017 he hosted Kan Eichler. He signed off from the station’s nightly program on May 29, 2024.",
+      "src": "https://www.israelhayom.co.il/article/508681",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.co.il/article/508681",
+          "date": "2017-10-12",
+          "excerpt": "התוכנית היומית שלו ברשת ב' מדי ערב ב־19:00"
+        },
+        {
+          "url": "https://www.kikar.co.il/peoples/sea7bp",
+          "date": "2024-05-30",
+          "excerpt": "אייכלר הגיש במשך שש שנים את התוכנית היומית \"כאן הלילה\""
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan/podcasts/p-8820/",
+          "date": "2026-12-10",
+          "excerpt": "כאן אייכלר - פודקאסט בהגשת יעקב אייכלר"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.kikar.co.il/peoples/sea7bp",
+        "https://www.kan.org.il/content/kan/podcasts/p-8820/"
+      ],
+      "periods": [
+        {
+          "from": "2017-10-12",
+          "to": "2024-05-29",
+          "src": "https://www.kikar.co.il/peoples/sea7bp",
+          "label": "Documented as a Reshet Bet presenter by October 2017. Final broadcast May 29, 2024."
+        }
+      ]
+    },
+    {
+      "s": "dov_eichler",
+      "t": "KanMoreshet",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Dov Eichler hosted the morning current-affairs program Ba BeDov. In February 2025 he was named presenter of Kan Moreshet’s flagship evening news and interviews program.",
+      "src": "https://www.inn.co.il/news/661803",
+      "evidence": [
+        {
+          "url": "https://www.inn.co.il/news/661803",
+          "date": "2025-02-20",
+          "excerpt": "מגיש משדר הערב המרכזי בכאן מורשת"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/1050736",
+          "date": "2025-02-10",
+          "excerpt": "את המשדר יגיש עיתונאי התחנה, דב אייכלר"
+        },
+        {
+          "url": "https://www.kikar.co.il/journalism/397783",
+          "date": "2021-07-29",
+          "excerpt": "לדב אייכלר עם תכניתו \"בא בדב\""
+        }
+      ],
+      "evidenceSources": [
+        "https://www.ice.co.il/media/news/article/1050736",
+        "https://www.kikar.co.il/journalism/397783"
+      ],
+      "periods": [
+        {
+          "from": "2021-07-29",
+          "to": "2021-07-29",
+          "src": "https://www.kikar.co.il/journalism/397783",
+          "label": "Hosted the station’s 10 a.m. weekday program Ba BeDov."
+        },
+        {
+          "from": "2025-02-20",
+          "to": "2025-02-20",
+          "src": "https://www.inn.co.il/news/661803",
+          "label": "Presenter of the flagship evening current-affairs program."
+        }
+      ]
+    },
+    {
+      "s": "lihi_lapid",
+      "t": "Mynet",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Lihi Lapid wrote a signed family-life column for mynet’s Modi’in edition in September 2018.",
+      "src": "https://modiin.mynet.co.il/blogs/article/m_316871",
+      "evidence": [
+        {
+          "url": "https://modiin.mynet.co.il/blogs/article/m_316871",
+          "date": "2018-09-28",
+          "excerpt": "ליהיא לפיד: אמא של החבר שלה"
+        }
+      ],
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2018-09-28",
+          "to": "2018-09-28",
+          "src": "https://modiin.mynet.co.il/blogs/article/m_316871",
+          "label": "Signed column in mynet Modi’in."
+        }
+      ]
+    },
+    {
+      "s": "lihi_lapid",
+      "t": "yedioth_group",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Lihi Lapid wrote a weekly column in Yedioth’s local newspaper network. Ynet identified her column in 2003. In May 2019 she described the end of her column after roughly 15 years.",
+      "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+          "date": "2019-05-11",
+          "excerpt": "longtime job as a columnist for Yedioth Ahronoth’s network of local newspapers"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-2732058,00.html",
+          "date": "2003-08-20",
+          "excerpt": "אותה תיעדה היטב בטורה ב\"ידיעות תקשורת\""
+        }
+      ],
+      "evidenceSources": [
+        "https://www.ynet.co.il/articles/0,7340,L-2732058,00.html"
+      ],
+      "periods": [
+        {
+          "from": "2003-08-20",
+          "to": "2019",
+          "src": "https://www.timesofisrael.com/yair-lapids-wife-says-she-was-fired-from-newspaper-due-to-husbands-career/",
+          "label": "Column documented by August 2003. In May 2019 she reported her column had ended after an election-period hiatus."
+        }
+      ],
+      "timeDomain": "outlet"
+    },
+    {
+      "s": "Kan",
+      "t": "KanMoreshet",
+      "type": "publisher",
+      "strokeClass": "authority",
+      "word": "The Israeli Public Broadcasting Corporation operates Kan Moreshet radio. It began broadcasting under Kan on May 15, 2017.",
+      "src": "https://www.kan.org.il/content/kan/kan-moreshet/",
+      "evidence": [
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-moreshet/",
+          "date": "2026-12-10",
+          "excerpt": "כאן מורשת"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%9E%D7%95%D7%A8%D7%A9%D7%AA",
+          "date": "2026-12-10",
+          "excerpt": "שידוריה החלו ב-15 במאי 2017"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/1050736",
+          "date": "2025-02-10",
+          "excerpt": "תחנת הרדיו של התאגיד מתחדשת"
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%9E%D7%95%D7%A8%D7%A9%D7%AA",
+        "https://www.ice.co.il/media/news/article/1050736"
+      ],
+      "periods": [
+        {
+          "from": "2017-05-15",
+          "to": "2026-12-10",
+          "src": "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_%D7%9E%D7%95%D7%A8%D7%A9%D7%AA",
+          "label": "Kan Moreshet radio from its launch date through the snapshot, with Kan’s station page documenting operation."
+        }
+      ]
+    },
+    {
+      "s": "riklin",
+      "t": "esegal",
+      "type": "colleague",
+      "strokeClass": "collaboration",
+      "timeDomain": "outlet",
+      "relationshipLabel": "Co-hosts",
+      "word": "Shimon Riklin and Erel Segal co-presented the Channel 14 current-affairs show Riklin and Segal from May to October 2024.",
+      "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+      "evidence": [
+        {
+          "url": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "excerpt": "התכנית \"ריקלין וסג\"ל\", שעלתה לשידור בערוץ 14 בחודש מאי האחרון ושודרה בימי ראשון עד רביעי בשעה 18:00, יורדת מהמסך.",
+          "date": "2024-10-30"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
+          "excerpt": "ב-19 במאי 2024, בעקבות שינויים בלוח השידורים של עכשיו 14, התמזגו התוכניות \"הדו\"ח של אראל\" ו\"ריקלין ושות\" לתוכנית \"ריקלין וסג\"ל\"."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C"
+      ],
+      "periods": [
+        {
+          "from": "2024-05-19",
+          "to": "2024-10",
+          "src": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "label": "Co-presented the merged Channel 14 program. The separation was reported October 30."
+        }
+      ]
+    },
+    {
+      "s": "yachimovich",
+      "t": "yigal_guetta",
+      "type": "colleague",
+      "strokeClass": "collaboration",
+      "timeDomain": "outlet",
+      "relationshipLabel": "Co-hosts",
+      "word": "Shelly Yachimovich and Yigal Guetta co-hosted Shelly and Guetta on Kan Reshet Bet. The show began in March 2020. Yachimovich announced her departure in February 2022.",
+      "src": "https://www.maariv.co.il/news/israel/Article-897010",
+      "evidence": [
+        {
+          "url": "https://www.maariv.co.il/news/israel/Article-897010",
+          "excerpt": "בקרוב אפרוש מהתוכנית 'שלי וגואטה', ובכלל מתאגיד השידור הציבורי. כיף לי בתוכנית, אוהבת רדיו, הרוסה על יגאל גואטה, שותף וחבר.",
+          "date": "2022-02-09"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "excerpt": "במרץ 2020 החל להגיש תוכנית רדיו בימים ראשון–רביעי בכאן רשת ב' עם חברת הכנסת לשעבר שלי יחימוביץ'."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94"
+      ],
+      "periods": [
+        {
+          "from": "2020-03",
+          "to": "2022-02",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "label": "Both hosted the Kan Bet radio show. Yachimovich announced her departure on February 9, 2022."
+        }
+      ]
+    },
+    {
+      "s": "magal",
+      "t": "ben_caspit",
+      "type": "colleague",
+      "strokeClass": "collaboration",
+      "timeDomain": "outlet",
+      "relationshipLabel": "Co-hosts",
+      "word": "Yinon Magal and Ben Caspit co-hosted the 103FM current-affairs program bearing their names, first paired in September 2019 and credited again in December 2026.",
+      "src": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+      "evidence": [
+        {
+          "url": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "excerpt": "התוכנית המלאה 09.12.26",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "excerpt": "בכל יום, פותחים ינון מגל ובן כספית את המיקרופון למשך שעתיים",
+          "date": "2020-05-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "excerpt": "מאז ספטמבר 2019 ועד היום מגיש מגל את התוכנית ינון מגל ובן כספית לצדו של כספית ב-\"103fm\"."
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx",
+          "excerpt": "הצטרפו לינון מגל ובן כספית מדי בוקר ב־103fm שלא מפסיקים להתווכח ולדון בכל הנושאים הבוערים שעל סדר היום: אקטואליה, כלכלה, בטחון, ספורט וחברה."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001330431",
+        "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+        "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx"
+      ],
+      "periods": [
+        {
+          "from": "2019-09",
+          "to": "2019-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "label": "Documented start of the radio pairing."
+        },
+        {
+          "from": "2020-05-28",
+          "to": "2020-05-28",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "label": "Both presenters discussed co-hosting the show in a published interview."
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "src": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "label": "103FM credits the pair on the full episode."
+        }
+      ]
+    },
+    {
+      "s": "ben_caspit",
+      "t": "aryeh_eldad",
+      "type": "colleague",
+      "strokeClass": "collaboration",
+      "timeDomain": "outlet",
+      "relationshipLabel": "Co-hosts",
+      "word": "Ben Caspit and Aryeh Eldad co-presented 103FM’s evening current-affairs program. In February 2018 Eldad described nearly five years of preparing and broadcasting the show together.",
+      "src": "https://www.maariv.co.il/news/politics/Article-620458",
+      "evidence": [
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "ככה זה נמשך כמעט חמש שנים. ארבע או חמש פעמים בשבוע. שעה כל פעם. בין חמש אחרי הצהריים לשש.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "כשאנחנו מגיעים לחדר שלנו ברדיו 103FM בגבעתיים כדי להכין את התוכנית.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true",
+          "excerpt": "בשנת 2013 עבר להגיש את התוכנית עם חברי הכנסת לשעבר אריה אלדד ורוני בר-און."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true"
+      ],
+      "periods": [
+        {
+          "from": "2013",
+          "to": "2018-02-03",
+          "src": "https://www.maariv.co.il/news/politics/Article-620458",
+          "label": "Eldad described nearly five years of joint production and broadcasting. His article establishes the pairing through this date."
+        }
+      ]
+    },
+    {
+      "s": "asegal",
+      "t": "ben_caspit",
+      "type": "colleague",
+      "strokeClass": "collaboration",
+      "timeDomain": "outlet",
+      "relationshipLabel": "Co-hosts",
+      "word": "Amit Segal and Ben Caspit co-presented Channel 12’s Meet the Press, beginning in September 2022. The broadcaster credits them together on the November 28, 2026 edition.",
+      "src": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+      "evidence": [
+        {
+          "url": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "excerpt": "פגוש את העיתונות עם בן ועמית - 28.11.2026",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.maariv.co.il/culture/tv/Article-935009",
+          "excerpt": "בן כספית ועמית סגל ינחו את \"פגוש את העיתונות\": אך בעיה אחת נחשפה",
+          "date": "2022-07-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "excerpt": "ובמקומה מנחים את התוכנית החל מספטמבר 2022 בן כספית ועמית סגל"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.maariv.co.il/culture/tv/Article-935009",
+        "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29"
+      ],
+      "periods": [
+        {
+          "from": "2022-09",
+          "to": "2022-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "label": "Began co-presenting Meet the Press on Channel 12."
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-11-28",
+          "src": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "label": "Channel 12 credits Ben and Amit on this edition."
+        }
+      ]
+    },
+    {
+      "s": "yigal_guetta",
+      "t": "KanBet",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Shelly Yachimovich and Yigal Guetta co-hosted Shelly and Guetta on Kan Reshet Bet. The show began in March 2020. Yachimovich announced her departure in February 2022.",
+      "periods": [
+        {
+          "from": "2020-03",
+          "to": "2022-02",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "label": "Both hosted the Kan Bet radio show. Yachimovich announced her departure on February 9, 2022."
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.maariv.co.il/news/israel/Article-897010",
+          "excerpt": "בקרוב אפרוש מהתוכנית 'שלי וגואטה', ובכלל מתאגיד השידור הציבורי. כיף לי בתוכנית, אוהבת רדיו, הרוסה על יגאל גואטה, שותף וחבר.",
+          "date": "2022-02-09"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94",
+          "excerpt": "במרץ 2020 החל להגיש תוכנית רדיו בימים ראשון–רביעי בכאן רשת ב' עם חברת הכנסת לשעבר שלי יחימוביץ'."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%99%D7%92%D7%90%D7%9C_%D7%92%D7%95%D7%90%D7%98%D7%94"
+      ],
+      "src": "https://www.maariv.co.il/news/israel/Article-897010"
+    },
+    {
+      "s": "ben_caspit",
+      "t": "Radio103",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Yinon Magal and Ben Caspit co-hosted the 103FM current-affairs program bearing their names, first paired in September 2019 and credited again in December 2026. Ben Caspit and Aryeh Eldad co-presented 103FM’s evening current-affairs program. In February 2018 Eldad described nearly five years of preparing and broadcasting the show together.",
+      "periods": [
+        {
+          "from": "2013",
+          "to": "2018-02-03",
+          "src": "https://www.maariv.co.il/news/politics/Article-620458",
+          "label": "Eldad described nearly five years of joint production and broadcasting. His article establishes the pairing through this date."
+        },
+        {
+          "from": "2019-09",
+          "to": "2019-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "label": "Documented start of the radio pairing."
+        },
+        {
+          "from": "2020-05-28",
+          "to": "2020-05-28",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "label": "Both presenters discussed co-hosting the show in a published interview."
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "src": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "label": "103FM credits the pair on the full episode."
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "excerpt": "התוכנית המלאה 09.12.26",
+          "date": "2026-12-09"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "excerpt": "בכל יום, פותחים ינון מגל ובן כספית את המיקרופון למשך שעתיים",
+          "date": "2020-05-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+          "excerpt": "מאז ספטמבר 2019 ועד היום מגיש מגל את התוכנית ינון מגל ובן כספית לצדו של כספית ב-\"103fm\"."
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx",
+          "excerpt": "הצטרפו לינון מגל ובן כספית מדי בוקר ב־103fm שלא מפסיקים להתווכח ולדון בכל הנושאים הבוערים שעל סדר היום: אקטואליה, כלכלה, בטחון, ספורט וחברה."
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "ככה זה נמשך כמעט חמש שנים. ארבע או חמש פעמים בשבוע. שעה כל פעם. בין חמש אחרי הצהריים לשש.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "כשאנחנו מגיעים לחדר שלנו ברדיו 103FM בגבעתיים כדי להכין את התוכנית.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true",
+          "excerpt": "בשנת 2013 עבר להגיש את התוכנית עם חברי הכנסת לשעבר אריה אלדד ורוני בר-און."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.globes.co.il/news/article.aspx?did=1001330431",
+        "https://he.wikipedia.org/wiki/%D7%99%D7%A0%D7%95%D7%9F_%D7%9E%D7%92%D7%9C",
+        "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx",
+        "https://www.maariv.co.il/news/politics/Article-620458",
+        "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true"
+      ],
+      "src": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF"
+    },
+    {
+      "s": "aryeh_eldad",
+      "t": "Radio103",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Ben Caspit and Aryeh Eldad co-presented 103FM’s evening current-affairs program. In February 2018 Eldad described nearly five years of preparing and broadcasting the show together.",
+      "periods": [
+        {
+          "from": "2013",
+          "to": "2018-02-03",
+          "src": "https://www.maariv.co.il/news/politics/Article-620458",
+          "label": "Eldad described nearly five years of joint production and broadcasting. His article establishes the pairing through this date."
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "ככה זה נמשך כמעט חמש שנים. ארבע או חמש פעמים בשבוע. שעה כל פעם. בין חמש אחרי הצהריים לשש.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "excerpt": "כשאנחנו מגיעים לחדר שלנו ברדיו 103FM בגבעתיים כדי להכין את התוכנית.",
+          "date": "2018-02-03"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true",
+          "excerpt": "בשנת 2013 עבר להגיש את התוכנית עם חברי הכנסת לשעבר אריה אלדד ורוני בר-און."
+        }
+      ],
+      "evidenceSources": [
+        "https://he.wikipedia.org/wiki/%D7%91%D7%9F_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA?oldformat=true"
+      ],
+      "src": "https://www.maariv.co.il/news/politics/Article-620458"
+    },
+    {
+      "s": "ben_caspit",
+      "t": "Ch12",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Amit Segal and Ben Caspit co-presented Channel 12’s Meet the Press, beginning in September 2022. The broadcaster credits them together on the November 28, 2026 edition.",
+      "periods": [
+        {
+          "from": "2022-09",
+          "to": "2022-09",
+          "src": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "label": "Began co-presenting Meet the Press on Channel 12."
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-11-28",
+          "src": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "label": "Channel 12 credits Ben and Amit on this edition."
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "excerpt": "פגוש את העיתונות עם בן ועמית - 28.11.2026",
+          "date": "2026-11-28"
+        },
+        {
+          "url": "https://www.maariv.co.il/culture/tv/Article-935009",
+          "excerpt": "בן כספית ועמית סגל ינחו את \"פגוש את העיתונות\": אך בעיה אחת נחשפה",
+          "date": "2022-07-28"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29",
+          "excerpt": "ובמקומה מנחים את התוכנית החל מספטמבר 2022 בן כספית ועמית סגל"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.maariv.co.il/culture/tv/Article-935009",
+        "https://he.wikipedia.org/wiki/%D7%A4%D7%92%D7%95%D7%A9_%D7%90%D7%AA_%D7%94%D7%A2%D7%99%D7%AA%D7%95%D7%A0%D7%95%D7%AA_%28%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA%29"
+      ],
+      "src": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD"
+    },
+    {
+      "s": "aryeh_eldad",
+      "t": "p_nu",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Represented National Union and parliamentary factions in which it participated during the 16th through 18th Knessets.",
+      "src": "https://oknesset.org/members/752.html",
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2003-02-17",
+          "to": "2006-02-01",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–Yisrael Beiteinu–Moledet–Tkuma"
+        },
+        {
+          "from": "2006-02-01",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–Moledet–Tkuma"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2008-12-03",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union–National Religious Party"
+        },
+        {
+          "from": "2008-12-23",
+          "to": "2009-02-24",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "Moledet–National Union"
+        },
+        {
+          "from": "2009-02-24",
+          "to": "2012-11-19",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "National Union"
+        }
+      ]
+    },
+    {
+      "s": "aryeh_eldad",
+      "t": "p_by",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Served in the parliamentary faction formed under The Jewish Home name from December 3 to 23, 2008.",
+      "src": "https://oknesset.org/members/752.html",
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2008-12-03",
+          "to": "2008-12-23",
+          "src": "https://oknesset.org/members/752.html",
+          "label": "The Jewish Home parliamentary faction"
+        }
+      ]
+    },
+    {
+      "s": "yigal_guetta",
+      "t": "p_shas",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Represented Shas in the 20th Knesset.",
+      "src": "https://oknesset.org/members/954.html",
+      "evidenceSources": [],
+      "periods": [
+        {
+          "from": "2016-01-24",
+          "to": "2017-09-19",
+          "src": "https://oknesset.org/members/954.html",
+          "label": "Shas parliamentary faction, Knesset 20"
+        }
+      ]
+    },
+    {
+      "s": "kital",
+      "t": "p_labor",
+      "type": "staff",
+      "word": "Managed Labor’s 2009 national campaign and led its communications strategy team for the 2013 election.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-3809419,00.html",
+      "periods": [
+        {
+          "from": "2008-11",
+          "to": "2009-02",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-3809419,00.html",
+          "label": "Managed Labor’s 2009 national election campaign"
+        },
+        {
+          "from": "2012-10-10",
+          "to": "2012-10-10",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+          "label": "Appointed campaign strategy adviser for Labor and Shelly Yachimovich"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-3809419,00.html",
+          "excerpt": "קיטל שימש כמנהל קמפיין מפלגת העבודה בבחירות 2009."
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+          "excerpt": "יוביל את צוות האסטרטגיה התקשורתית של מפלגת העבודה ושל העומדת בראשה שלי יחימוביץ'"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "kital",
+      "t": "yachimovich",
+      "type": "staff",
+      "word": "Led the communications strategy team for Shelly Yachimovich and Labor during the 2013 election campaign.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+      "periods": [
+        {
+          "from": "2012-10-10",
+          "to": "2012-10-10",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+          "label": "Appointed campaign strategy adviser for Labor and Shelly Yachimovich"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000789038",
+          "excerpt": "יוביל את צוות האסטרטגיה התקשורתית של מפלגת העבודה ושל העומדת בראשה שלי יחימוביץ'."
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "kital",
+      "t": "KanBet",
+      "type": "role",
+      "word": "Co-hosted a two-hour Thursday current-affairs program with Doron Tsabari on Kan Bet.",
+      "src": "https://www.globes.co.il/news/article.aspx?did=1001214920",
+      "periods": [
+        {
+          "from": "2017-12-10",
+          "to": "2017-12-10",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001214920",
+          "label": "Reported as co-host of a weekly Kan Bet current-affairs show"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001214920",
+          "excerpt": "צברי גם הגיש מדי יום חמישי תוכנית אקטואלית בת שעתיים ברשת ב' יחד עם שלום קיטל."
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan-news/politic/229664/",
+          "excerpt": "בראיון לשלום קיטל ורועי שרון בכאן רשת ב'"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "role"
+    },
+    {
+      "s": "ariel_edry",
+      "t": "bennett",
+      "type": "staff",
+      "word": "Worked on Naftali Bennett’s 2012 campaign for leadership of Jewish Home. As economy minister, Bennett employed Edry as an adviser on religious-sector affairs. Srugim reported his forthcoming departure on December 4, 2013.",
+      "src": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+      "periods": [
+        {
+          "from": "2012-11",
+          "to": "2012-11",
+          "src": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "label": "Worked on Bennett’s field campaign for leadership of Jewish Home"
+        },
+        {
+          "from": "2013-12-04",
+          "to": "2013-12-04",
+          "src": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "label": "Identified as an adviser to Economy Minister Naftali Bennett on religious-sector affairs"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "excerpt": "התחיל את דרכו בתור פעיל במטה השטח של בנט בפריימריז לראשות הבית היהודי"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-4302041,00.html",
+          "excerpt": "בנט זכה בבחירות לראשות מפלגת הימין"
+        },
+        {
+          "url": "https://www.srugim.co.il/61938-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%91%D7%9C%D7%A9%D7%9B%D7%AA-%D7%91%D7%A0%D7%98-%D7%94%D7%99%D7%95%D7%A2%D7%A5-%D7%A0%D7%A9%D7%9C%D7%97-%D7%94%D7%91%D7%99%D7%AA%D7%94",
+          "excerpt": "ששימש כעוזרו וכיועצו של השר נפתלי בנט לענייני המגזר הדתי"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "ariel_edry",
+      "t": "Ch14",
+      "type": "role",
+      "word": "Channel 14 named chief producer Ariel Edry acting CEO in February 2023. Calcalist and Globes later identified him as CEO.",
+      "src": "https://www.ice.co.il/positions/news/article/932085",
+      "periods": [
+        {
+          "from": "2023-02-05",
+          "to": "2023-02-05",
+          "src": "https://www.ice.co.il/positions/news/article/932085",
+          "label": "Channel 14 announced its chief producer and operations deputy would serve as acting CEO"
+        },
+        {
+          "from": "2024-11-12",
+          "to": "2024-11-12",
+          "src": "https://www.calcalist.co.il/local_news/article/bymrf11zm1l",
+          "label": "Calcalist identifies Edry as Channel 14 CEO"
+        },
+        {
+          "from": "2026-09-24",
+          "to": "2026-09-24",
+          "src": "https://www.globes.co.il/news/article.aspx?did=1001557477",
+          "label": "Second Authority addressed Channel 14 CEO Ariel Edry in its licence notification"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ice.co.il/positions/news/article/932085",
+          "excerpt": "המפיק הראשי אריאל אדרי ימלא את מקומו."
+        },
+        {
+          "url": "https://www.calcalist.co.il/local_news/article/bymrf11zm1l",
+          "excerpt": "מנכ\"ל הערוץ אריאל אדרי"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001557477",
+          "excerpt": "למנכ\"ל ערוץ 14, אריאל אדרי"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "authority"
+    },
+    {
+      "s": "haber",
+      "t": "rabin",
+      "type": "staff",
+      "word": "Advised Rabin as defense minister from 1985 to 1990 and headed Rabin’s prime ministerial office from 1992 until the 1995 assassination.",
+      "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+      "periods": [
+        {
+          "from": "1985",
+          "to": "1990",
+          "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "label": "Special media adviser to Defense Minister Yitzhak Rabin"
+        },
+        {
+          "from": "1992",
+          "to": "1995-11-04",
+          "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "label": "Headed Prime Minister Yitzhak Rabin’s office"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "excerpt": "ב-1985 הוא מונה ליועץ התקשורת של רבין"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "excerpt": "וחזר להיות ראש הלשכה שלו אחרי ניצחון העבודה בבחירות 1992."
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "haber",
+      "t": "Yedioth",
+      "type": "role",
+      "word": "Worked as Yedioth Ahronoth’s military correspondent, later returned to the newspaper and retired in September 2019.",
+      "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+      "periods": [
+        {
+          "from": "1960",
+          "to": "1985",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%AA%D7%9F_%D7%94%D7%91%D7%A8",
+          "label": "Military correspondent for Yedioth Ahronoth"
+        },
+        {
+          "from": "1990",
+          "to": "1992",
+          "src": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%AA%D7%9F_%D7%94%D7%91%D7%A8",
+          "label": "Returned to Yedioth between two periods working for Rabin"
+        },
+        {
+          "from": "1995",
+          "to": "2019-09",
+          "src": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "label": "Returned to the newspaper after leaving the Prime Minister’s Office and retired in September 2019"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "excerpt": "מאז שחרורו שימש במשך 25 שנים ככתב צבאי ב\"ידיעות אחרונות\"."
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "excerpt": "לאחר שסיים את תפקידו בלשכת ראש הממשלה הוא חזר ל\"ידיעות אחרונות\"."
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%AA%D7%9F_%D7%94%D7%91%D7%A8",
+          "excerpt": "בשנת 1990, וחזר ל\"ידיעות אחרונות\"."
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "role"
+    },
+    {
+      "s": "mark_regev",
+      "t": "olmert",
+      "type": "staff",
+      "word": "Served as the prime minister’s international spokesperson under Ehud Olmert before Netanyahu took office in March 2009.",
+      "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+      "periods": [
+        {
+          "from": "2007",
+          "to": "2009-03-31",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "International spokesperson for the Prime Minister’s Office under Ehud Olmert"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "excerpt": "became the prime minister’s spokesperson to the foreign media in Ehud Olmert era"
+        },
+        {
+          "url": "https://www.jpost.com/author/mark-regev",
+          "excerpt": "the Prime Minister’s Advisor and International Spokesperson from 2007-2016"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "mark_regev",
+      "t": "netanyahu",
+      "type": "staff",
+      "word": "Served as Netanyahu’s international spokesperson, returned to the position in August 2020 and appeared as his adviser in November 2023.",
+      "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+      "periods": [
+        {
+          "from": "2009-03-31",
+          "to": "2016",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "International spokesperson under Benjamin Netanyahu before leaving for London"
+        },
+        {
+          "from": "2020-08-12",
+          "to": "2020-08-12",
+          "src": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "label": "Returned to Netanyahu’s office as international spokesperson"
+        },
+        {
+          "from": "2023-11-16",
+          "to": "2023-11-16",
+          "src": "https://www.foxnews.com/media/tempers-flare-msnbc-mehdi-hasan-argues-israeli-official-your-government-killed-children",
+          "label": "Appeared on MSNBC as an adviser to Benjamin Netanyahu"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/after-four-years-in-the-uk-mark-regev-returns-to-netanyahus-office/",
+          "excerpt": "returned to his previous job as Prime Minister Benjamin Netanyahu’s spokesperson for international media."
+        },
+        {
+          "url": "https://www.foxnews.com/media/tempers-flare-msnbc-mehdi-hasan-argues-israeli-official-your-government-killed-children",
+          "excerpt": "Mark Regev, an advisor to Prime Minister Benjamin Netanyahu"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "mark_regev",
+      "t": "JPost",
+      "type": "role",
+      "word": "Contributed signed opinion columns to The Jerusalem Post, including its October 6, 2023 edition.",
+      "src": "https://www.jpost.com/opinion/article-761886",
+      "periods": [
+        {
+          "from": "2023-10-06",
+          "to": "2023-10-06",
+          "src": "https://www.jpost.com/opinion/article-761886",
+          "label": "Published a signed opinion column in The Jerusalem Post"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/opinion/article-761886",
+          "excerpt": "Addressing the Nazi skeleton in Ireland's closet - opinion"
+        },
+        {
+          "url": "https://www.jpost.com/author/mark-regev",
+          "excerpt": "Mark Regev"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "contribution"
+    },
+    {
+      "s": "olmert",
+      "t": "p_kad",
+      "type": "party",
+      "word": "Represented Kadima in the Knesset.",
+      "src": "https://oknesset.org/members/3.html",
+      "periods": [
+        {
+          "from": "2006-01-17",
+          "to": "2006-04-17",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Kadima parliamentary faction in Knesset 16"
+        },
+        {
+          "from": "2006-04-17",
+          "to": "2009-02-24",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Kadima parliamentary faction in Knesset 17"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/3.html",
+          "excerpt": "קדימה"
+        },
+        {
+          "url": "https://oknesset.org/members/3.html",
+          "excerpt": "קדימה-עם אהוד אולמרט לראשות הממשלה"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "olmert",
+      "t": "p_likud",
+      "type": "party",
+      "word": "Represented Likud, including its joint parliamentary faction in the Knesset.",
+      "src": "https://oknesset.org/members/3.html",
+      "periods": [
+        {
+          "from": "1974-01-21",
+          "to": "1977-06-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 8"
+        },
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 9"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 10"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 11"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 12"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 13"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1998-11-18",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud–Gesher–Tzomet parliamentary faction in Knesset 14"
+        },
+        {
+          "from": "2003-02-17",
+          "to": "2005-11-23",
+          "src": "https://oknesset.org/members/3.html",
+          "label": "Likud parliamentary faction in Knesset 16"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/3.html",
+          "excerpt": "הליכוד"
+        },
+        {
+          "url": "https://oknesset.org/members/3.html",
+          "excerpt": "ליכוד - גשר - צומת"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "rabin",
+      "t": "p_labor",
+      "type": "party",
+      "word": "Represented Labor in the Knesset.",
+      "src": "https://oknesset.org/members/168.html",
+      "periods": [
+        {
+          "from": "1991-10-07",
+          "to": "1992-07-13",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Labor parliamentary faction in Knesset 12"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-04",
+          "src": "https://oknesset.org/members/168.html",
+          "label": "Labor parliamentary faction in Knesset 13"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/168.html",
+          "excerpt": "מפלגת העבודה הישראלית"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "bennett",
+      "t": "p_by",
+      "type": "party",
+      "word": "Won the Jewish Home leadership election in 2012 and represented its parliamentary faction across the 19th and 20th Knessets.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-4302041,00.html",
+      "periods": [
+        {
+          "from": "2012-11-06",
+          "to": "2012-11-06",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4302041,00.html",
+          "label": "Won election as Jewish Home leader"
+        },
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 19"
+        },
+        {
+          "from": "2015-03-31",
+          "to": "2015-10-09",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 20"
+        },
+        {
+          "from": "2015-12-06",
+          "to": "2018-12-30",
+          "src": "https://oknesset.org/members/864.html",
+          "label": "Jewish Home parliamentary faction, Knesset 20"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-4302041,00.html",
+          "excerpt": "בנט זכה בבחירות לראשות מפלגת הימין"
+        },
+        {
+          "url": "https://oknesset.org/members/864.html",
+          "excerpt": "הבית היהודי בראשות נפתלי בנט"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political"
+    },
+    {
+      "s": "bennett",
+      "t": "ylapid",
+      "type": "alliance",
+      "word": "Naftali Bennett and Yair Lapid launched the B’Yachad ticket on April 26, 2026 and ran together in the October 27 election. The slate won 12 seats. Their respective groups subsequently split.",
+      "src": "https://www.timesofisrael.com/naftali-bennett-and-yair-lapid-announce-united-run-under-bennett-in-2026-elections/",
+      "periods": [
+        {
+          "from": "2026-04-26",
+          "to": "2026-10-27",
+          "src": "https://www.timesofisrael.com/naftali-bennett-and-yair-lapid-announce-united-run-under-bennett-in-2026-elections/",
+          "label": "Joint electoral slate for the 2026 election"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.timesofisrael.com/naftali-bennett-and-yair-lapid-announce-united-run-under-bennett-in-2026-elections/",
+          "excerpt": "Naftali Bennett and Yair Lapid are uniting their two parties into a combined ticket called “Together – Led by Bennett,”"
+        },
+        {
+          "url": "https://www.timesofisrael.com/with-all-votes-counted-netanyahus-bloc-at-53-seats-eisenkots-48-arab-parties-19/",
+          "excerpt": "The final results give Likud 27 seats, Yashar 21, B’Yachad 12"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/",
+          "excerpt": "B’Yachad was previously a joint slate including Bennett’s party as well as Yair Lapid’s Yesh Atid"
+        }
+      ],
+      "evidenceSources": [],
+      "strokeClass": "political",
+      "relationshipLabel": "Joint electoral slate"
     }
   ],
   "camps": [
