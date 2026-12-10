@@ -2,6 +2,12 @@
 
 Open `index.html` or `interactive.html` for the self-contained interactive map. The two entry points embed identical data, portraits and logos. `data/map.json` is the reviewed snapshot. `data/netdata.json` preserves the original input. [Sources, coverage and remaining gaps](audit.html) documents the audit.
 
+## Historical windows
+
+The outlet and political controls initially look back eight and four years respectively from the dataset’s `asOf` date. Select **All history** for either category to include undated records in that category. Each relationship’s `periods` array contains sourced activity intervals or dated observations. Each item has `from`, `to`, `src` and `label`. Dates preserve day, month or year precision. A year-only or month-only end must establish overlap at its earliest possible date. A single-day filing records what the filing establishes on that day. Gaps between observations stay open.
+
+Actor records use `servicePeriods` for political office and `placementPeriods` for the documented affiliation. Selected political windows determine core eligibility and camp placement. A media role can remain visible under **Show unassigned** when political evidence falls outside the chosen period. An almost-white dotted outer band marks placements based solely on association with a political figure. The layout skips empty rings and camps. The URL reflects the filter settings.
+
 The full-screen canvas supports drag, pinch, wheel zoom and keyboard access through the node finder. The default view hides the unassigned camp and every incident tie. **Show unassigned** reveals the complete dataset. Political placements describe documented relationships. A named personal intermediary can establish an indirect connection when both steps have evidence. It does not imply agreement or party membership. The positive outlet relationships cover work, publishing, ownership and funding. Jobs, ownership and political service may be historical.
 
 Each outlet is pulled toward its visible connections. Circle radius scales linearly within the outlet’s audience comparison group. The tooltip links to its measurement. A standalone logo marks missing comparable audience data. Camp members stay in their rings during dragging. Reset layout restores the initial arrangement.
