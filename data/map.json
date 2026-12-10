@@ -5890,7 +5890,8 @@
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "karhi",
@@ -5936,7 +5937,8 @@
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "kara",
@@ -5976,7 +5978,8 @@
           "label": "Likud parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "erdan",
@@ -6040,7 +6043,8 @@
           "label": "Likud parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bismuth",
@@ -6070,7 +6074,8 @@
           "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
           "label": "Editor-in-chief of Israel Hayom."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bismuth",
@@ -6092,7 +6097,8 @@
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bardugo",
@@ -6128,7 +6134,8 @@
           "src": "https://www.timesofisrael.com/placed-on-likuds-slate-pro-netanyahu-pundit-jacob-bardugo-amps-up-political-clout-to-11/",
           "label": "Identified as a Channel 14 political commentator when placed on Likud’s electoral slate."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bardugo",
@@ -6164,7 +6171,8 @@
           "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
           "label": "Returned to the station as a political commentator and resigned in February 2022."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bardugo",
@@ -6180,7 +6188,8 @@
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "distel",
@@ -6210,7 +6219,8 @@
           "src": "https://www.israelhayom.com/2020/02/05/the-right-is-about-to-miss-the-opportunity-of-a-lifetime/",
           "label": "Published an Israel Hayom opinion column on this date."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "distel",
@@ -6244,7 +6254,8 @@
           "label": "Likud parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "hefetz",
@@ -6274,7 +6285,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
           "label": "Edited the 7 Days supplement before leaving Yedioth in June 2009."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "hefetz",
@@ -6304,7 +6316,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
           "label": "Maariv editor-in-chief."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "hefetz",
@@ -6326,7 +6339,8 @@
           "label": "Spokesperson and communications adviser to Benjamin and Sara Netanyahu"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "heinrich",
@@ -6349,7 +6363,8 @@
         "verdict": "qualify"
       },
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "contribution"
     },
     {
       "s": "heinrich",
@@ -6365,7 +6380,8 @@
           "label": "Identified as Netanyahu’s spokesperson in a CNN interview"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "baratz",
@@ -6395,7 +6411,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
           "label": "Helped establish Mida in 2012."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "baratz",
@@ -6411,7 +6428,8 @@
           "label": "Public diplomacy in the prime minister’s office"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "filber",
@@ -6433,7 +6451,8 @@
           "label": "Communications Ministry director-general appointed by Netanyahu; ceased active work after July 2017 arrest"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "magal",
@@ -6469,7 +6488,8 @@
           "src": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
           "label": "Reported anchoring The Patriots in election coverage."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "magal",
@@ -6485,7 +6505,8 @@
           "label": "The Jewish Home parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "chetboun",
@@ -6515,7 +6536,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F",
           "label": "The biographical account dates his start as a Patriots panelist to 2023."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "chetboun",
@@ -6531,7 +6553,8 @@
           "label": "The Jewish Home parliamentary faction, Knesset 19"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "orbach",
@@ -6561,7 +6584,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%A8%D7%99_%D7%90%D7%95%D7%A8%D7%91%D7%9A",
           "label": "The Last Word was recognized as radio show of the year while Orbach co-presented it."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "orbach",
@@ -6583,7 +6607,8 @@
           "label": "The Jewish Home parliamentary faction, Knesset 19"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "glick",
@@ -6613,7 +6638,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%95%D7%9C%D7%99%D7%9F_%D7%92%D7%9C%D7%99%D7%A7",
           "label": "Reported on the Iraq war for Maariv."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "glick",
@@ -6635,7 +6661,8 @@
           "label": "International affairs adviser to the prime minister"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "riklin",
@@ -6665,7 +6692,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "Riklin & Co. and Erel Segal’s show merged as Riklin and Segal."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "riklin",
@@ -6681,7 +6709,8 @@
           "label": "Contested the Jewish Home primary for the 20th Knesset"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "sgal",
@@ -6715,7 +6744,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
           "label": "Hosted Five with Sharon Gal until his move from Channel 13."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "sgal",
@@ -6731,7 +6761,8 @@
           "label": "Yisrael Beiteinu parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ketzaleh",
@@ -6761,7 +6792,8 @@
           "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
           "label": "Purchased a ship to establish the Arutz Sheva radio station."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "ketzaleh",
@@ -6783,7 +6815,8 @@
           "label": "National Union parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "eichler",
@@ -6847,7 +6880,8 @@
           "label": "United Torah Judaism parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "p_shas",
@@ -6877,7 +6911,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D",
           "label": "Party paper founded under Rabbi Ovadia Yosef; formal Shas relationship ended in 2017."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_agudat",
@@ -6913,7 +6948,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The party-paper relationship is recorded in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_degel",
@@ -6943,7 +6979,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Israeli paper and Degel HaTorah are identified together in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "mozes",
@@ -6973,7 +7010,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Arnon Mozes is in the ownership chain of Yedioth Ahronoth in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "elovitch",
@@ -7009,7 +7047,8 @@
           "src": "https://www.jpost.com/israel-news/netanyahu-trial-day-four-former-walla-chief-to-throw-out-more-surprises-664879",
           "label": "Contemporary Walla management messages document Shaul’s control through Bezeq."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yeshua",
@@ -7043,7 +7082,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94",
           "label": "Walla chief executive; he announced his departure in June 2019."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "azur",
@@ -7079,7 +7119,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Walla is shown under Azur in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "adelson",
@@ -7109,7 +7150,8 @@
           "src": "https://en.wikipedia.org/wiki/Israel_Hayom",
           "label": "Financed Israel Hayom’s launch; date is its first issue."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "regev",
@@ -7139,7 +7181,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
           "label": "Founding editor of Israel Hayom. Sources place the 2017 handoff around the end of April."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "amrousi",
@@ -7169,7 +7212,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
           "label": "Worked as a journalist at Israel Hayom. She wrote columns during this employment; the particular column dates are unspecified."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "hsegal",
@@ -7199,7 +7243,8 @@
           "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
           "label": "Editor of Makor Rishon."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "hsegal",
@@ -7229,7 +7274,8 @@
           "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
           "label": "The Arutz Sheva biography identifies Segal as news director among the staff involved in the station’s broadcasts in this period; exact directorship dates are unspecified."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "esegal",
@@ -7259,7 +7305,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "His Channel 14 program merged with Riklin’s on this date."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "drahi",
@@ -7289,7 +7336,8 @@
           "src": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
           "label": "Contemporary reporting identified Drahi as owner of i24NEWS."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "asegal",
@@ -7325,7 +7373,8 @@
           "src": "https://amitsegal.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
           "label": "Observation on 10 Dec 2026: Segal describes his ongoing political coverage for the newsroom now known as News 12."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "ylapid",
@@ -7355,7 +7404,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%90%D7%99%D7%A8_%D7%9C%D7%A4%D7%99%D7%93",
           "label": "Left his weekly Yedioth column for politics."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "ylapid",
@@ -7425,7 +7475,8 @@
           "label": "Yesh Atid, in the B’Yachad faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shelah",
@@ -7455,7 +7506,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%A4%D7%A8_%D7%A9%D7%9C%D7%97",
           "label": "Moved from Maariv to Yedioth Ahronoth in 2000 and returned to Maariv in 2007."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "shelah",
@@ -7507,7 +7559,8 @@
           "label": "Yesh Atid parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bensasson",
@@ -7523,7 +7576,8 @@
           "label": "Kadima parliamentary faction, Knesset 17"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shai",
@@ -7553,7 +7607,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%97%D7%9E%D7%9F_%D7%A9%D7%99",
           "label": "Army Radio commander before his subsequent appointment as IDF spokesman."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shai",
@@ -7569,7 +7624,8 @@
           "label": "Kadima parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "haimovich",
@@ -7603,7 +7659,8 @@
           "label": "Blue and White parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "tlapid",
@@ -7631,7 +7688,8 @@
           "label": "Shinui parliamentary faction, Knesset 16"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "even",
@@ -7661,7 +7719,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
           "label": "Presented the main Kan 11 news bulletin."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yachimovich",
@@ -7695,7 +7754,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
           "label": "Co-hosted the Kan Reshet Bet radio program."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yachimovich",
@@ -7759,7 +7819,8 @@
           "label": "Labor parliamentary faction, Knesset 21"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "michaeli",
@@ -7789,7 +7850,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%91_%D7%9E%D7%99%D7%9B%D7%90%D7%9C%D7%99",
           "label": "Published a Haaretz column on women and military service."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "michaeli",
@@ -7865,7 +7927,8 @@
           "label": "Labor parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bensimon",
@@ -7895,7 +7958,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%93%D7%A0%D7%99%D7%90%D7%9C_%D7%91%D7%9F_%D7%A1%D7%99%D7%9E%D7%95%D7%9F",
           "label": "Joined Haaretz after Davar closed in 1996 and left upon joining Labor."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bensimon",
@@ -7917,7 +7981,8 @@
           "label": "Labor parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "rosenthal",
@@ -7945,7 +8010,8 @@
           "label": "Labor parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bahloul",
@@ -7967,7 +8033,8 @@
           "label": "Labor, in the Zionist Union faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "horowitz",
@@ -8003,7 +8070,8 @@
           "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
           "label": "Haaretz correspondent in Washington."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "horowitz",
@@ -8061,7 +8129,8 @@
           "label": "Meretz parliamentary faction, Knesset 24"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "sarid",
@@ -8091,7 +8160,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%99_%D7%A9%D7%A8%D7%99%D7%93",
           "label": "Began writing a Haaretz opinion column after leaving the Knesset in 2006."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "sarid",
@@ -8149,7 +8219,8 @@
           "label": "Meretz parliamentary faction, Knesset 16"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "svetlova",
@@ -8185,7 +8256,8 @@
           "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
           "label": "Joined Israel Plus, subsequently renamed Channel 9."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "svetlova",
@@ -8201,7 +8273,8 @@
           "label": "Zionist Union parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "blavatnik",
@@ -8255,7 +8328,8 @@
           "src": "https://www.ice.co.il/media/news/article/1130118",
           "label": "Regulator approved transfer of control to the Merit Foundation."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "mirilashvili",
@@ -8283,7 +8357,8 @@
           "from": "2013-08",
           "to": "2013-08",
           "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
-          "label": "Awarded the licence for the heritage service later branded Channel 14."
+          "label": "Awarded the licence for the heritage service later branded Channel 14.",
+          "strokeClass": "terms"
         },
         {
           "from": "2021-09",
@@ -8291,7 +8366,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Shown as the owner of the Channel 20 predecessor in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "ngo_s",
@@ -8307,7 +8383,8 @@
           "label": "Yesha Council spokesperson"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ngo_j",
@@ -8323,7 +8400,8 @@
           "label": "Documented membership in the historical Jewish Underground that year"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "el_haprat",
@@ -8353,7 +8431,8 @@
           "src": "https://mida.org.il/about-mida/",
           "label": "Observation on 10 Dec 2026: Mida’s own About page identifies the nonprofit as the initiative behind the site."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "histadrut",
@@ -8392,13 +8471,15 @@
           "from": "1925-06-01",
           "to": "1996-05",
           "src": "https://en.wikipedia.org/wiki/Davar",
-          "label": "The original print edition was the Histadrut newspaper."
+          "label": "The original print edition was the Histadrut newspaper.",
+          "strokeClass": "terms"
         },
         {
           "from": "2016",
           "to": "2016",
           "src": "https://en.wikipedia.org/wiki/Davar",
-          "label": "The Histadrut launched the digital publication."
+          "label": "The Histadrut launched the digital publication.",
+          "strokeClass": "contribution"
         },
         {
           "from": "2026-12-10",
@@ -8413,7 +8494,8 @@
           "label": "Histadrut listed as shareholder from May 22, 2017; all 872 issued shares of Davar’s digital publishing company on April 7, 2021."
         }
       ],
-      "archiveNote": "Keep independently sourced original 1925–1996 and 2016 digital launch history. This is modern-corporation evidence only."
+      "archiveNote": "Keep independently sourced original 1925–1996 and 2016 digital launch history. This is modern-corporation evidence only.",
+      "strokeClass": "authority"
     },
     {
       "s": "adelson",
@@ -8435,7 +8517,8 @@
           "label": "Trump-supporting 2020 political contributions"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "blavatnik",
@@ -8451,7 +8534,8 @@
           "label": "US inaugural committee contribution"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "tlapid",
@@ -8483,7 +8567,8 @@
           "from": "1955",
           "to": "1955",
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
-          "label": "Began writing for Maariv."
+          "label": "Began writing for Maariv.",
+          "strokeClass": "contribution"
         },
         {
           "from": "1974",
@@ -8491,7 +8576,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
           "label": "Appointed Maariv editorial secretary."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "rosenthal",
@@ -8519,9 +8605,11 @@
           "from": "1986",
           "to": "1999",
           "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C",
-          "label": "Reporting and editing roles at Yedioth Ahronoth."
+          "label": "Reporting and editing roles at Yedioth Ahronoth.",
+          "strokeClass": "role"
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "plesner",
@@ -8537,7 +8625,8 @@
           "label": "President of the Israel Democracy Institute"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "plesner",
@@ -8559,7 +8648,8 @@
           "label": "Kadima parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "baratz",
@@ -8568,7 +8658,8 @@
       "word": "Served as chief executive of El Haprat.",
       "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
       "periods": [],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "plesner",
@@ -8610,7 +8701,8 @@
           "src": "https://www.jpost.com/opinion/article-902641",
           "label": "Dated opinion byline; does not establish staff employment."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "glick",
@@ -8632,7 +8724,8 @@
           "src": "https://www.jpost.com/author/caroline-b-glick",
           "label": "Accepted the deputy managing editor position."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "shelah",
@@ -8654,7 +8747,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=201459",
           "label": "Named among Ynet columnists at its launch."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yedioth_group",
@@ -8676,7 +8770,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=201459",
           "label": "Yedioth launched its digital title Ynet."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "yedioth_group",
@@ -8704,7 +8799,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The paper is listed in the Yedioth publishing group in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "schocken_family",
@@ -8728,7 +8824,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Family holdings are identified in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "wertheim_family",
@@ -8746,7 +8843,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Dudi and Drorit Wertheim appear in the Keshet ownership chain in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "globes_owners",
@@ -8764,7 +8862,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Bar-On family and Anat Agmon appear in the Globes ownership chain in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "shai",
@@ -8792,7 +8891,8 @@
           "label": "Labor parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shai",
@@ -8808,7 +8908,8 @@
           "label": "Zionist Union parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ylapid",
@@ -8836,7 +8937,8 @@
           "label": "Blue and White parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "eichler",
@@ -8882,7 +8984,8 @@
           "label": "Agudat Yisrael parliamentary faction, Knesset 24"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "glick",
@@ -8911,7 +9014,8 @@
           "src": "https://www.jpost.com/author/caroline-b-glick",
           "label": "Returned to Makor Rishon as lead columnist."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "magal",
@@ -8940,7 +9044,8 @@
           "src": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
           "label": "Identified as Walla editor when he announced his move into politics."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "magal",
@@ -8956,7 +9061,8 @@
       ],
       "date": "Before December 2014 (reported 2014-12-28)",
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "role"
     },
     {
       "s": "bahloul",
@@ -8991,7 +9097,8 @@
           "src": "https://ashams.com/author/2525-زهير-بهلول",
           "label": "Observation on 10 Dec 2026: The station lists him as presenter of Al-Mustashar and Yom Jadid."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "p_shas",
@@ -9037,7 +9144,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "HaDerech is identified with Shas in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "magal",
@@ -9072,7 +9180,8 @@
           "src": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
           "label": "Observation on 10 Dec 2026: The station’s program page identifies the co-hosts."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "esegal",
@@ -9107,7 +9216,8 @@
           "src": "https://103fm.maariv.co.il/program/אראל-סגל.aspx",
           "label": "Observation on 10 Dec 2026: The station’s program page identifies the co-hosts."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "p_maki",
@@ -9142,7 +9252,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Communist party and Al-Ittihad are linked in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_touma_sliman",
@@ -9165,7 +9276,8 @@
           "src": "https://maki.org.il/en/?p=120",
           "label": "The party announced her appointment as editor-in-chief."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_touma_sliman",
@@ -9188,7 +9300,8 @@
           "src": "https://maki.org.il/en/?p=120",
           "label": "Maki political bureau membership stated by the party"
         }
-      ]
+      ],
+      "strokeClass": "political"
     },
     {
       "s": "azur",
@@ -9234,7 +9347,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "azur",
@@ -9269,7 +9383,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "azur",
@@ -9304,7 +9419,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "103FM is listed in Azur’s regional radio holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_maki",
@@ -9339,7 +9455,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The party and its paper are identified together in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "suhail_karram",
@@ -9369,7 +9486,8 @@
           "src": "https://cdn.the7eye.org.il/uploads/2018/07/radio-ashams-fm2021-515904449.pdf",
           "label": "Registered CEO of Ashams FM Ltd, from appointment to the observed filing."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "saar",
@@ -9439,7 +9557,8 @@
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "arnonsegal",
@@ -9455,7 +9574,8 @@
           "label": "Announced candidacy for the party primary and appeared on the joint election list"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "arnonsegal",
@@ -9471,7 +9591,8 @@
           "label": "Conservative portion of the nine and a half years of weekly contributions he reported in April 2021; actual start was approximately late 2011."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "role"
     },
     {
       "s": "even",
@@ -9487,7 +9608,8 @@
           "label": "Married in May 2013; also identified as spouses in the biographical account"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "asegal",
@@ -9503,7 +9625,8 @@
           "label": "Documented siblings; starts at Amit’s birth"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "asegal",
@@ -9519,7 +9642,8 @@
           "label": "Father and son; starts at Amit’s birth"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "ylapid",
@@ -9535,7 +9659,8 @@
           "label": "Father and son during their overlapping lifetimes"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "regev",
@@ -9551,7 +9676,8 @@
           "label": "Court report documents Netanyahu’s description of Regev as a personal friend"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "adelson",
@@ -9567,7 +9693,8 @@
           "label": "Court report documents Netanyahu’s description of Sheldon as a personal friend"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "miriam_adelson",
@@ -9589,7 +9716,8 @@
           "label": "Observation on 10 Dec 2026: Israel Hayom’s publisher profile identifies Miriam as publisher."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "miriam_adelson",
@@ -9617,7 +9745,8 @@
           "label": "Supported the 2024 Trump campaign"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "nonprofit972",
@@ -9635,7 +9764,8 @@
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "The association says it has operated +972 Magazine since 2011. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "nonprofit972",
@@ -9654,7 +9784,8 @@
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "Co-publishers say they founded Local Call in 2014 and have published it jointly since. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "justvision",
@@ -9673,7 +9804,8 @@
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "Co-publishers say they founded Local Call in 2014 and have published it jointly since. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "idi",
@@ -9695,7 +9827,8 @@
           "src": "https://www.the7eye.org.il/about",
           "label": "IDI sponsored and financed the digital publication at launch."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "management_media",
@@ -9711,7 +9844,8 @@
           "src": "https://www.the7eye.org.il/about",
           "label": "The college’s School of Media shared the cost of the website."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "seventh_assoc",
@@ -9731,9 +9865,11 @@
           "from": "2026-12-10",
           "to": "2026-12-10",
           "src": "https://www.the7eye.org.il/about",
-          "label": "Observation on 10 Dec 2026: The outlet continues to identify the association as the rights holder."
+          "label": "Observation on 10 Dec 2026: The outlet continues to identify the association as the rights holder.",
+          "strokeClass": "terms"
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9751,7 +9887,8 @@
           "src": "https://www.the7eye.org.il/about",
           "label": "The outlet dates Shakuf’s operating licence to January 2021 and identifies it as the licensee at the 10 Dec 2026 check."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9769,7 +9906,8 @@
           "src": "https://shakuf.co.il/terms",
           "label": "Observation on 10 Dec 2026: The site’s legal notice identifies it as the Shakuf union’s official site."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9793,7 +9931,8 @@
           "src": "https://www.ha-makom.co.il/about/",
           "label": "Observation on 10 Dec 2026: The outlet describes its shared management and financing model with the union’s other sites."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "zmanei",
@@ -9809,7 +9948,8 @@
           "src": "https://www.timesofisrael.com/about/",
           "label": "Observation on 10 Dec 2026: The Times of Israel identifies Zmanei Yisrael as its corporate registration name."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "zmanei",
@@ -9833,7 +9973,8 @@
           "src": "https://www.zman.co.il/about/",
           "label": "Observation on 10 Dec 2026: Zman Yisrael describes itself as the Hebrew site of The Times of Israel."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -9857,7 +9998,8 @@
           "src": "https://www.timesofisrael.com/about/",
           "label": "Observation on 10 Dec 2026: The outlet identifies Horovitz as its founding editor responsible for editorial content."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -9873,7 +10015,8 @@
           "src": "https://www.timesofisrael.com/writers/david-horovitz/",
           "label": "Edited The Jerusalem Post from 2004 to 2011, as his Times of Israel biography records."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "s_klarman",
@@ -9898,7 +10041,8 @@
           "excerpt": "SAK INVESTMENTS I L.L/C … 500,000 :מניות מסוג בכורה א"
         }
       ],
-      "archiveNote": "No new personal ownership edge. The filing names SAK Investments I, a separate company, as preference shareholder. It does not identify Klarman as that vehicle’s beneficial owner. Preserve his independently verified founding-capital role."
+      "archiveNote": "No new personal ownership edge. The filing names SAK Investments I, a separate company, as preference shareholder. It does not identify Klarman as that vehicle’s beneficial owner. Preserve his independently verified founding-capital role.",
+      "strokeClass": "terms"
     },
     {
       "s": "yedioth_group",
@@ -9947,7 +10091,8 @@
           "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
           "label": "Observation on 10 Dec 2026: Current terms identify Yedioth Ahronoth Ltd. as the site operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yedioth_group",
@@ -9990,7 +10135,8 @@
           "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
           "label": "Observation on 10 Dec 2026: The site’s legal terms identify Yedioth Ahronoth Ltd. as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yedioth_group",
@@ -10025,7 +10171,8 @@
           "from": "2008",
           "to": "2008",
           "src": "https://www.mynet.co.il/article/behzg4vh4",
-          "label": "Yedioth founded mynet as its local papers’ digital arm."
+          "label": "Yedioth founded mynet as its local papers’ digital arm.",
+          "strokeClass": "contribution"
         },
         {
           "from": "2025-11-09",
@@ -10033,7 +10180,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=1001525874",
           "label": "Yedioth announced that its operation would close by year-end."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "local_media_holdings",
@@ -10070,7 +10218,8 @@
           "src": "https://www.mynet.co.il/article/r1luag1oizg",
           "label": "Observation on 10 Dec 2026: The terms still name Local Media Holdings as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "haaretz_group",
@@ -10113,7 +10262,8 @@
           "src": "https://www.themarker.com/misc/terms-of-use",
           "label": "Observation on 10 Dec 2026: The site’s legal terms still identify that owner and operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "haaretz_group",
@@ -10143,7 +10293,8 @@
           "src": "https://www.themarker.com/misc/terms-of-use",
           "label": "Observation on 10 Dec 2026: The site’s legal terms still identify that owner and operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bassam_jaber",
@@ -10172,7 +10323,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
           "label": "Ownership observed in contemporary reporting"
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "panorama_group",
@@ -10207,7 +10359,8 @@
           "src": "https://panet.com/about",
           "label": "Observation on 10 Dec 2026: Panet’s own About page identifies Panorama as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "panorama_group",
@@ -10239,7 +10392,8 @@
           "from": "2022-07-23",
           "to": "2022-07-23",
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
-          "label": "Globes included the outlet in Panorama’s group."
+          "label": "Globes included the outlet in Panorama’s group.",
+          "strokeClass": "terms"
         },
         {
           "from": "2026-12-04",
@@ -10253,7 +10407,8 @@
           "src": "https://panet.com/about",
           "label": "Observation on 10 Dec 2026: Panorama’s group profile states that it publishes the weekly."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bassam_jaber",
@@ -10305,7 +10460,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
           "label": "Jaber described himself as sole owner after buying the remaining shares."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "eichler",
@@ -10322,7 +10478,8 @@
         }
       ],
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "role"
     },
     {
       "s": "eichler",
@@ -10353,7 +10510,8 @@
           "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95_%D7%A7%D7%95%D7%9C_%D7%97%D7%99",
           "label": "Named among journalists and broadcasters in the launch team. This dates the station role; dates of Knesset Yisrael remain unknown."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "orbach",
@@ -10377,7 +10535,8 @@
           "src": "https://www.the7eye.org.il/18073",
           "label": "Co-presented the broadcast with Menachem Michelson and resigned on air in early July."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "mirilashvili",
@@ -10401,7 +10560,8 @@
           "src": "https://www.globes.co.il/news/article.aspx?did=1001343032",
           "label": "Identified as owner of the group operating Kol Chai at the time of the franchise tender."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "paley",
@@ -10453,10 +10613,12 @@
           "from": "1999-09-09",
           "to": "2021-04-12",
           "src": "https://cdn.the7eye.org.il/uploads/2018/07/family2021-512541004.pdf",
-          "label": "Registered shareholder of Mishpacha Newspaper Ltd; held 490 of 1,000 shares in the April 2021 extract."
+          "label": "Registered shareholder of Mishpacha Newspaper Ltd; held 490 of 1,000 shares in the April 2021 extract.",
+          "strokeClass": "terms"
         }
       ],
-      "archiveNote": "Mishpacha Magazine (2005) Ltd held 500, Shalva Shulamit Paley 10. Company-level data support a stake and do not support describing Eli Paley as sole registered owner."
+      "archiveNote": "Mishpacha Magazine (2005) Ltd held 500, Shalva Shulamit Paley 10. Company-level data support a stake and do not support describing Eli Paley as sole registered owner.",
+      "strokeClass": "authority"
     },
     {
       "s": "amal_karram",
@@ -10478,7 +10640,8 @@
           "label": "Registered shareholder from the listed appointment through the extract; all 100,000 shares on the extract date."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "radio_ashams_ltd",
@@ -10500,7 +10663,8 @@
           "label": "Registered shareholder from the listed appointment through the extract; 54% observed on March 20, 2021."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_jaber",
@@ -10528,7 +10692,8 @@
       ],
       "evidenceSources": [
         "https://www.globes.co.il/news/article.aspx?did=1001418665"
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "akiva_aton",
@@ -10556,7 +10721,8 @@
       ],
       "evidenceSources": [
         "https://www.kikar.co.il/haredim-news/240760"
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -10584,7 +10750,8 @@
       ],
       "evidenceSources": [
         "https://www.timesofisrael.com/about/"
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "israel_hayom_newspaper_ltd",
@@ -10612,7 +10779,8 @@
       ],
       "evidenceSources": [
         "https://www.the7eye.org.il/263175"
-      ]
+      ],
+      "strokeClass": "terms"
     }
   ],
   "camps": [

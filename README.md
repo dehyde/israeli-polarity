@@ -10,7 +10,9 @@ Actor records use `servicePeriods` for political office and `placementPeriods` f
 
 The full-screen canvas supports drag, pinch, wheel zoom and keyboard access through the node finder. The default view hides the unassigned camp and every incident tie. **Show unassigned** reveals the complete dataset. Political placements describe documented relationships. A named personal intermediary can establish an indirect connection when both steps have evidence. It does not imply agreement or party membership. The positive outlet relationships cover work, publishing, ownership and funding. Jobs, ownership and political service may be historical.
 
-Each outlet is pulled toward its visible connections. Circle radius scales linearly within the outlet’s audience comparison group. The tooltip links to its measurement. A standalone logo marks missing comparable audience data. Camp members stay in their rings during dragging. Reset layout restores the initial arrangement.
+Line color identifies the relationship type. The edge’s reviewed `strokeClass` sets its width, opacity, pattern and layout attraction. A dated period can override the edge class when its source supports a narrower role. The map uses the broadest documented scope among qualifying periods. Documented capital or institutional ties with unspecified rights have a separate dash-dot stroke. Political and personal relationships are labeled separately. Stroke weight describes the documented remit, not a measured editorial effect or a confidence score.
+
+Each outlet is pulled toward its visible connections, with greater attraction for broader documented roles. Circle radius scales linearly within the outlet’s audience comparison group. The tooltip links to its measurement. A standalone logo marks missing comparable audience data. Camp members stay in their rings during dragging. Reset layout restores the initial arrangement.
 
 ## Original CSV map
 

@@ -74,6 +74,16 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
 .time-evidence{font-size:.84rem;color:#475b6f}
 #empty-map {position:absolute;top:55%;left:50%;transform:translate(-50%,-50%);text-align:center;width:min(90%,340px)}
 @media(max-width:650px){.time-controls{order:2;display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}.toolbar .time-controls select{width:100%}.time-controls label{flex-direction:column;align-items:flex-start;gap:1px}.time-controls select{padding:0 8px}.toolbar .unassigned-switch{order:3}.toolbar .controls{gap:4px}}
+.line-sample{width:42px;height:12px;display:inline-block;vertical-align:middle;flex:none;margin-right:6px}
+#compact-key{display:inline-flex;gap:9px;font-size:.74rem;font-weight:500;vertical-align:middle;margin-left:6px}
+#compact-key>span{display:inline-flex;align-items:center}
+#compact-key .line-sample{width:28px;margin-right:3px}
+.stroke-guide{margin:12px 0;padding-bottom:12px;border-bottom:1px solid #d5dfea}
+.stroke-guide p,#line-key{font-size:.88rem}
+#line-key{padding:0;list-style:none;display:grid;gap:5px}
+#line-key li{display:flex;align-items:baseline}
+#line-key .line-sample{align-self:flex-start;margin-top:5px}
+@media(max-width:440px){#compact-key{gap:5px;font-size:.68rem;margin-left:2px}#compact-key .line-sample{width:17px}.information{padding-inline:7px}}
 </style>
 </head>
 <body>
@@ -101,10 +111,11 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
     <p id="empty-map" hidden>These settings have no matching records. Widen a time window or show unassigned actors.</p>
     <canvas id="map" aria-label="Network overview" aria-describedby="hint">Use the Find a node menu to explore ties.</canvas>
   </section>
-  <details class="information"><summary>About the map and legend</summary><p>Outlet lines show direct work, editorial or advisory roles, publishing, ownership and funding. NGO and group circles appear beside their political camp when they have visible members. Select a person or group to see the evidence for their placement. Use Show unassigned to include people and organizations whose sources do not establish a political camp. The filter also controls their lines, detail records and entries in the finder. A personal relationship places someone in an outer ring only when a cited record identifies the intermediary and another establishes that person’s political affiliation. Only occupied rings are drawn. Ring numbers keep their meaning when an intermediate band is empty. Political and group ties connect people to their organizations. Follow those links to trace indirect connections. Outlets float toward the people and organizations they are directly tied to. Each displayed outlet tie carries equal weight. Circle radius is proportional to audience within each medium. TV uses main newscast ratings, print and radio use survey exposure, and web uses estimated monthly visits. Compare radii only within the same medium and survey population or edition frequency. Each comparison group has its own scale. A logo alone means audience data is unavailable. Estimates are marked.</p>
+  <details class="information"><summary>Map key <span id="compact-key"></span></summary>
+  <section class="stroke-guide"><h2>Reading the lines</h2><p>Color identifies the relationship. Stroke weight shows the documented scope of the role within the selected dates. Select a person or outlet to see the wording and sources.</p><ul id="line-key"></ul></section><p>Outlet lines show direct work, editorial or advisory roles, publishing, ownership and funding. NGO and group circles appear beside their political camp when they have visible members. Select a person or group to see the evidence for their placement. Use Show unassigned to include people and organizations whose sources do not establish a political camp. The filter also controls their lines, detail records and entries in the finder. A personal relationship places someone in an outer ring only when a cited record identifies the intermediary and another establishes that person’s political affiliation. Only occupied rings are drawn. Ring numbers keep their meaning when an intermediate band is empty. Political and group ties connect people to their organizations. Follow those links to trace indirect connections. Outlets float toward the people and organizations they are directly tied to. Broader documented roles pull an outlet more strongly toward their holders. Placement also depends on the other visible ties and the space available. Circle radius is proportional to audience within each medium. TV uses main newscast ratings, print and radio use survey exposure, and web uses estimated monthly visits. Compare radii only within the same medium and survey population or edition frequency. Each comparison group has its own scale. A logo alone means audience data is unavailable. Estimates are marked.</p>
   <div class="legends">
     <section aria-labelledby="types-label">
-      <h2 id="types-label">Line types</h2>
+      <h2 id="types-label">Relationship colors</h2>
       <ul id="types"></ul>
     </section>
     <section aria-labelledby="ring-label">
@@ -6027,7 +6038,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "karhi",
@@ -6073,7 +6085,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "kara",
@@ -6113,7 +6126,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "erdan",
@@ -6177,7 +6191,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bismuth",
@@ -6207,7 +6222,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
           "label": "Editor-in-chief of Israel Hayom."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bismuth",
@@ -6229,7 +6245,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bardugo",
@@ -6265,7 +6282,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/placed-on-likuds-slate-pro-netanyahu-pundit-jacob-bardugo-amps-up-political-clout-to-11/",
           "label": "Identified as a Channel 14 political commentator when placed on Likud’s electoral slate."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bardugo",
@@ -6301,7 +6319,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Yaakov_Bardugo",
           "label": "Returned to the station as a political commentator and resigned in February 2022."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bardugo",
@@ -6317,7 +6336,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "distel",
@@ -6347,7 +6367,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.israelhayom.com/2020/02/05/the-right-is-about-to-miss-the-opportunity-of-a-lifetime/",
           "label": "Published an Israel Hayom opinion column on this date."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "distel",
@@ -6381,7 +6402,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "hefetz",
@@ -6411,7 +6433,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
           "label": "Edited the 7 Days supplement before leaving Yedioth in June 2009."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "hefetz",
@@ -6441,7 +6464,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
           "label": "Maariv editor-in-chief."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "hefetz",
@@ -6463,7 +6487,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Spokesperson and communications adviser to Benjamin and Sara Netanyahu"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "heinrich",
@@ -6486,7 +6511,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         "verdict": "qualify"
       },
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "contribution"
     },
     {
       "s": "heinrich",
@@ -6502,7 +6528,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Identified as Netanyahu’s spokesperson in a CNN interview"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "baratz",
@@ -6532,7 +6559,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
           "label": "Helped establish Mida in 2012."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "baratz",
@@ -6548,7 +6576,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Public diplomacy in the prime minister’s office"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "filber",
@@ -6570,7 +6599,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Communications Ministry director-general appointed by Netanyahu; ceased active work after July 2017 arrest"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "magal",
@@ -6606,7 +6636,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
           "label": "Reported anchoring The Patriots in election coverage."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "magal",
@@ -6622,7 +6653,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "The Jewish Home parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "chetboun",
@@ -6652,7 +6684,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A0%D7%99_%D7%A9%D7%98%D7%91%D7%95%D7%9F",
           "label": "The biographical account dates his start as a Patriots panelist to 2023."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "chetboun",
@@ -6668,7 +6701,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "The Jewish Home parliamentary faction, Knesset 19"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "orbach",
@@ -6698,7 +6732,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%A8%D7%99_%D7%90%D7%95%D7%A8%D7%91%D7%9A",
           "label": "The Last Word was recognized as radio show of the year while Orbach co-presented it."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "orbach",
@@ -6720,7 +6755,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "The Jewish Home parliamentary faction, Knesset 19"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "glick",
@@ -6750,7 +6786,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%95%D7%9C%D7%99%D7%9F_%D7%92%D7%9C%D7%99%D7%A7",
           "label": "Reported on the Iraq war for Maariv."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "glick",
@@ -6772,7 +6809,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "International affairs adviser to the prime minister"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "riklin",
@@ -6802,7 +6840,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "Riklin & Co. and Erel Segal’s show merged as Riklin and Segal."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "riklin",
@@ -6818,7 +6857,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Contested the Jewish Home primary for the 20th Knesset"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "sgal",
@@ -6852,7 +6892,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%95%D7%9F_%D7%92%D7%9C",
           "label": "Hosted Five with Sharon Gal until his move from Channel 13."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "sgal",
@@ -6868,7 +6909,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Yisrael Beiteinu parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ketzaleh",
@@ -6898,7 +6940,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
           "label": "Purchased a ship to establish the Arutz Sheva radio station."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "ketzaleh",
@@ -6920,7 +6963,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "National Union parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "eichler",
@@ -6984,7 +7028,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "United Torah Judaism parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "p_shas",
@@ -7014,7 +7059,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%9D_%D7%9C%D7%99%D7%95%D7%9D",
           "label": "Party paper founded under Rabbi Ovadia Yosef; formal Shas relationship ended in 2017."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_agudat",
@@ -7050,7 +7096,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The party-paper relationship is recorded in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_degel",
@@ -7080,7 +7127,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Israeli paper and Degel HaTorah are identified together in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "mozes",
@@ -7110,7 +7158,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Arnon Mozes is in the ownership chain of Yedioth Ahronoth in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "elovitch",
@@ -7146,7 +7195,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.jpost.com/israel-news/netanyahu-trial-day-four-former-walla-chief-to-throw-out-more-surprises-664879",
           "label": "Contemporary Walla management messages document Shaul’s control through Bezeq."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yeshua",
@@ -7180,7 +7230,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%9C%D7%9F_%D7%99%D7%A9%D7%95%D7%A2%D7%94",
           "label": "Walla chief executive; he announced his departure in June 2019."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "azur",
@@ -7216,7 +7267,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Walla is shown under Azur in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "adelson",
@@ -7246,7 +7298,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Israel_Hayom",
           "label": "Financed Israel Hayom’s launch; date is its first issue."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "regev",
@@ -7276,7 +7329,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%9E%D7%95%D7%A1_%D7%A8%D7%92%D7%91",
           "label": "Founding editor of Israel Hayom. Sources place the 2017 handoff around the end of April."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "amrousi",
@@ -7306,7 +7360,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
           "label": "Worked as a journalist at Israel Hayom. She wrote columns during this employment; the particular column dates are unspecified."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "hsegal",
@@ -7336,7 +7391,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
           "label": "Editor of Makor Rishon."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "hsegal",
@@ -7366,7 +7422,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Hagai_Segal",
           "label": "The Arutz Sheva biography identifies Segal as news director among the staff involved in the station’s broadcasts in this period; exact directorship dates are unspecified."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "esegal",
@@ -7396,7 +7453,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%90%D7%9C_%D7%A1%D7%92%22%D7%9C",
           "label": "His Channel 14 program merged with Riklin’s on this date."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "drahi",
@@ -7426,7 +7484,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
           "label": "Contemporary reporting identified Drahi as owner of i24NEWS."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "asegal",
@@ -7462,7 +7521,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://amitsegal.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
           "label": "Observation on 10 Dec 2026: Segal describes his ongoing political coverage for the newsroom now known as News 12."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "ylapid",
@@ -7492,7 +7552,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%90%D7%99%D7%A8_%D7%9C%D7%A4%D7%99%D7%93",
           "label": "Left his weekly Yedioth column for politics."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "ylapid",
@@ -7562,7 +7623,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Yesh Atid, in the B’Yachad faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shelah",
@@ -7592,7 +7654,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A2%D7%A4%D7%A8_%D7%A9%D7%9C%D7%97",
           "label": "Moved from Maariv to Yedioth Ahronoth in 2000 and returned to Maariv in 2007."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "shelah",
@@ -7644,7 +7707,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Yesh Atid parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bensasson",
@@ -7660,7 +7724,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Kadima parliamentary faction, Knesset 17"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shai",
@@ -7690,7 +7755,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A0%D7%97%D7%9E%D7%9F_%D7%A9%D7%99",
           "label": "Army Radio commander before his subsequent appointment as IDF spokesman."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shai",
@@ -7706,7 +7772,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Kadima parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "haimovich",
@@ -7740,7 +7807,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Blue and White parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "tlapid",
@@ -7768,7 +7836,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Shinui parliamentary faction, Knesset 16"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "even",
@@ -7798,7 +7867,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
           "label": "Presented the main Kan 11 news bulletin."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yachimovich",
@@ -7832,7 +7902,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
           "label": "Co-hosted the Kan Reshet Bet radio program."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yachimovich",
@@ -7896,7 +7967,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor parliamentary faction, Knesset 21"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "michaeli",
@@ -7926,7 +7998,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%91_%D7%9E%D7%99%D7%9B%D7%90%D7%9C%D7%99",
           "label": "Published a Haaretz column on women and military service."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "michaeli",
@@ -8002,7 +8075,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor parliamentary faction, Knesset 25"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bensimon",
@@ -8032,7 +8106,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%93%D7%A0%D7%99%D7%90%D7%9C_%D7%91%D7%9F_%D7%A1%D7%99%D7%9E%D7%95%D7%9F",
           "label": "Joined Haaretz after Davar closed in 1996 and left upon joining Labor."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "bensimon",
@@ -8054,7 +8129,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "rosenthal",
@@ -8082,7 +8158,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "bahloul",
@@ -8104,7 +8181,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor, in the Zionist Union faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "horowitz",
@@ -8140,7 +8218,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
           "label": "Haaretz correspondent in Washington."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "horowitz",
@@ -8198,7 +8277,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Meretz parliamentary faction, Knesset 24"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "sarid",
@@ -8228,7 +8308,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%99_%D7%A9%D7%A8%D7%99%D7%93",
           "label": "Began writing a Haaretz opinion column after leaving the Knesset in 2006."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "sarid",
@@ -8286,7 +8367,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Meretz parliamentary faction, Knesset 16"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "svetlova",
@@ -8322,7 +8404,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
           "label": "Joined Israel Plus, subsequently renamed Channel 9."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "svetlova",
@@ -8338,7 +8421,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Zionist Union parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "blavatnik",
@@ -8392,7 +8476,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.ice.co.il/media/news/article/1130118",
           "label": "Regulator approved transfer of control to the Merit Foundation."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "mirilashvili",
@@ -8420,7 +8505,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "2013-08",
           "to": "2013-08",
           "src": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
-          "label": "Awarded the licence for the heritage service later branded Channel 14."
+          "label": "Awarded the licence for the heritage service later branded Channel 14.",
+          "strokeClass": "terms"
         },
         {
           "from": "2021-09",
@@ -8428,7 +8514,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Shown as the owner of the Channel 20 predecessor in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "ngo_s",
@@ -8444,7 +8531,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Yesha Council spokesperson"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ngo_j",
@@ -8460,7 +8548,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Documented membership in the historical Jewish Underground that year"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "el_haprat",
@@ -8490,7 +8579,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://mida.org.il/about-mida/",
           "label": "Observation on 10 Dec 2026: Mida’s own About page identifies the nonprofit as the initiative behind the site."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "histadrut",
@@ -8529,13 +8619,15 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "1925-06-01",
           "to": "1996-05",
           "src": "https://en.wikipedia.org/wiki/Davar",
-          "label": "The original print edition was the Histadrut newspaper."
+          "label": "The original print edition was the Histadrut newspaper.",
+          "strokeClass": "terms"
         },
         {
           "from": "2016",
           "to": "2016",
           "src": "https://en.wikipedia.org/wiki/Davar",
-          "label": "The Histadrut launched the digital publication."
+          "label": "The Histadrut launched the digital publication.",
+          "strokeClass": "contribution"
         },
         {
           "from": "2026-12-10",
@@ -8550,7 +8642,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Histadrut listed as shareholder from May 22, 2017; all 872 issued shares of Davar’s digital publishing company on April 7, 2021."
         }
       ],
-      "archiveNote": "Keep independently sourced original 1925–1996 and 2016 digital launch history. This is modern-corporation evidence only."
+      "archiveNote": "Keep independently sourced original 1925–1996 and 2016 digital launch history. This is modern-corporation evidence only.",
+      "strokeClass": "authority"
     },
     {
       "s": "adelson",
@@ -8572,7 +8665,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Trump-supporting 2020 political contributions"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "blavatnik",
@@ -8588,7 +8682,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "US inaugural committee contribution"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "tlapid",
@@ -8620,7 +8715,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "1955",
           "to": "1955",
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
-          "label": "Began writing for Maariv."
+          "label": "Began writing for Maariv.",
+          "strokeClass": "contribution"
         },
         {
           "from": "1974",
@@ -8628,7 +8724,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
           "label": "Appointed Maariv editorial secretary."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "rosenthal",
@@ -8656,9 +8753,11 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "1986",
           "to": "1999",
           "src": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%99_%D7%A8%D7%95%D7%96%D7%A0%D7%98%D7%9C",
-          "label": "Reporting and editing roles at Yedioth Ahronoth."
+          "label": "Reporting and editing roles at Yedioth Ahronoth.",
+          "strokeClass": "role"
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "plesner",
@@ -8674,7 +8773,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "President of the Israel Democracy Institute"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "plesner",
@@ -8696,7 +8796,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Kadima parliamentary faction, Knesset 18"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "baratz",
@@ -8705,7 +8806,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       "word": "Served as chief executive of El Haprat.",
       "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
       "periods": [],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "plesner",
@@ -8747,7 +8849,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.jpost.com/opinion/article-902641",
           "label": "Dated opinion byline; does not establish staff employment."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "glick",
@@ -8769,7 +8872,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.jpost.com/author/caroline-b-glick",
           "label": "Accepted the deputy managing editor position."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "shelah",
@@ -8791,7 +8895,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=201459",
           "label": "Named among Ynet columnists at its launch."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "yedioth_group",
@@ -8813,7 +8918,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=201459",
           "label": "Yedioth launched its digital title Ynet."
         }
-      ]
+      ],
+      "strokeClass": "contribution"
     },
     {
       "s": "yedioth_group",
@@ -8841,7 +8947,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The paper is listed in the Yedioth publishing group in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "schocken_family",
@@ -8865,7 +8972,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Family holdings are identified in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "wertheim_family",
@@ -8883,7 +8991,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "Dudi and Drorit Wertheim appear in the Keshet ownership chain in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "globes_owners",
@@ -8901,7 +9010,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Bar-On family and Anat Agmon appear in the Globes ownership chain in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "shai",
@@ -8929,7 +9039,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Labor parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "shai",
@@ -8945,7 +9056,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Zionist Union parliamentary faction, Knesset 20"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "ylapid",
@@ -8973,7 +9085,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Blue and White parliamentary faction, Knesset 23"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "eichler",
@@ -9019,7 +9132,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Agudat Yisrael parliamentary faction, Knesset 24"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "glick",
@@ -9048,7 +9162,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.jpost.com/author/caroline-b-glick",
           "label": "Returned to Makor Rishon as lead columnist."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "magal",
@@ -9077,7 +9192,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
           "label": "Identified as Walla editor when he announced his move into politics."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "magal",
@@ -9093,7 +9209,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       ],
       "date": "Before December 2014 (reported 2014-12-28)",
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "role"
     },
     {
       "s": "bahloul",
@@ -9128,7 +9245,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://ashams.com/author/2525-زهير-بهلول",
           "label": "Observation on 10 Dec 2026: The station lists him as presenter of Al-Mustashar and Yom Jadid."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "p_shas",
@@ -9174,7 +9292,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "HaDerech is identified with Shas in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "magal",
@@ -9209,7 +9328,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
           "label": "Observation on 10 Dec 2026: The station’s program page identifies the co-hosts."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "esegal",
@@ -9244,7 +9364,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://103fm.maariv.co.il/program/אראל-סגל.aspx",
           "label": "Observation on 10 Dec 2026: The station’s program page identifies the co-hosts."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "p_maki",
@@ -9279,7 +9400,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The Communist party and Al-Ittihad are linked in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_touma_sliman",
@@ -9302,7 +9424,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://maki.org.il/en/?p=120",
           "label": "The party announced her appointment as editor-in-chief."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_touma_sliman",
@@ -9325,7 +9448,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://maki.org.il/en/?p=120",
           "label": "Maki political bureau membership stated by the party"
         }
-      ]
+      ],
+      "strokeClass": "political"
     },
     {
       "s": "azur",
@@ -9371,7 +9495,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "azur",
@@ -9406,7 +9531,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The outlet is shown in Azur’s holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "azur",
@@ -9441,7 +9567,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "103FM is listed in Azur’s regional radio holdings in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "p_maki",
@@ -9476,7 +9603,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
           "label": "The party and its paper are identified together in the September 2021 ownership chart."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "suhail_karram",
@@ -9506,7 +9634,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://cdn.the7eye.org.il/uploads/2018/07/radio-ashams-fm2021-515904449.pdf",
           "label": "Registered CEO of Ashams FM Ltd, from appointment to the observed filing."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "saar",
@@ -9576,7 +9705,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Likud parliamentary faction, Knesset 26"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "arnonsegal",
@@ -9592,7 +9722,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Announced candidacy for the party primary and appeared on the joint election list"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "political"
     },
     {
       "s": "arnonsegal",
@@ -9608,7 +9739,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Conservative portion of the nine and a half years of weekly contributions he reported in April 2021; actual start was approximately late 2011."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "role"
     },
     {
       "s": "even",
@@ -9624,7 +9756,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Married in May 2013; also identified as spouses in the biographical account"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "asegal",
@@ -9640,7 +9773,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Documented siblings; starts at Amit’s birth"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "asegal",
@@ -9656,7 +9790,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Father and son; starts at Amit’s birth"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "ylapid",
@@ -9672,7 +9807,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Father and son during their overlapping lifetimes"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "regev",
@@ -9688,7 +9824,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Court report documents Netanyahu’s description of Regev as a personal friend"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "adelson",
@@ -9704,7 +9841,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Court report documents Netanyahu’s description of Sheldon as a personal friend"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "personal"
     },
     {
       "s": "miriam_adelson",
@@ -9726,7 +9864,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Observation on 10 Dec 2026: Israel Hayom’s publisher profile identifies Miriam as publisher."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "miriam_adelson",
@@ -9754,7 +9893,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Supported the 2024 Trump campaign"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "terms"
     },
     {
       "s": "nonprofit972",
@@ -9772,7 +9912,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "The association says it has operated +972 Magazine since 2011. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "nonprofit972",
@@ -9791,7 +9932,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "Co-publishers say they founded Local Call in 2014 and have published it jointly since. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "justvision",
@@ -9810,7 +9952,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.972citizenjournalism.org/en/",
           "label": "Co-publishers say they founded Local Call in 2014 and have published it jointly since. Last observed 10 Dec 2026."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "idi",
@@ -9832,7 +9975,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.the7eye.org.il/about",
           "label": "IDI sponsored and financed the digital publication at launch."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "management_media",
@@ -9848,7 +9992,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.the7eye.org.il/about",
           "label": "The college’s School of Media shared the cost of the website."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "seventh_assoc",
@@ -9868,9 +10013,11 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "2026-12-10",
           "to": "2026-12-10",
           "src": "https://www.the7eye.org.il/about",
-          "label": "Observation on 10 Dec 2026: The outlet continues to identify the association as the rights holder."
+          "label": "Observation on 10 Dec 2026: The outlet continues to identify the association as the rights holder.",
+          "strokeClass": "terms"
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9888,7 +10035,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.the7eye.org.il/about",
           "label": "The outlet dates Shakuf’s operating licence to January 2021 and identifies it as the licensee at the 10 Dec 2026 check."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9906,7 +10054,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://shakuf.co.il/terms",
           "label": "Observation on 10 Dec 2026: The site’s legal notice identifies it as the Shakuf union’s official site."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "shakuf_assoc",
@@ -9930,7 +10079,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.ha-makom.co.il/about/",
           "label": "Observation on 10 Dec 2026: The outlet describes its shared management and financing model with the union’s other sites."
         }
-      ]
+      ],
+      "strokeClass": "leadership"
     },
     {
       "s": "zmanei",
@@ -9946,7 +10096,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/about/",
           "label": "Observation on 10 Dec 2026: The Times of Israel identifies Zmanei Yisrael as its corporate registration name."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "zmanei",
@@ -9970,7 +10121,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.zman.co.il/about/",
           "label": "Observation on 10 Dec 2026: Zman Yisrael describes itself as the Hebrew site of The Times of Israel."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -9994,7 +10146,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/about/",
           "label": "Observation on 10 Dec 2026: The outlet identifies Horovitz as its founding editor responsible for editorial content."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -10010,7 +10163,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.timesofisrael.com/writers/david-horovitz/",
           "label": "Edited The Jerusalem Post from 2004 to 2011, as his Times of Israel biography records."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "s_klarman",
@@ -10035,7 +10189,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "excerpt": "SAK INVESTMENTS I L.L/C … 500,000 :מניות מסוג בכורה א"
         }
       ],
-      "archiveNote": "No new personal ownership edge. The filing names SAK Investments I, a separate company, as preference shareholder. It does not identify Klarman as that vehicle’s beneficial owner. Preserve his independently verified founding-capital role."
+      "archiveNote": "No new personal ownership edge. The filing names SAK Investments I, a separate company, as preference shareholder. It does not identify Klarman as that vehicle’s beneficial owner. Preserve his independently verified founding-capital role.",
+      "strokeClass": "terms"
     },
     {
       "s": "yedioth_group",
@@ -10084,7 +10239,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
           "label": "Observation on 10 Dec 2026: Current terms identify Yedioth Ahronoth Ltd. as the site operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yedioth_group",
@@ -10127,7 +10283,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
           "label": "Observation on 10 Dec 2026: The site’s legal terms identify Yedioth Ahronoth Ltd. as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "yedioth_group",
@@ -10162,7 +10319,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "2008",
           "to": "2008",
           "src": "https://www.mynet.co.il/article/behzg4vh4",
-          "label": "Yedioth founded mynet as its local papers’ digital arm."
+          "label": "Yedioth founded mynet as its local papers’ digital arm.",
+          "strokeClass": "contribution"
         },
         {
           "from": "2025-11-09",
@@ -10170,7 +10328,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=1001525874",
           "label": "Yedioth announced that its operation would close by year-end."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "local_media_holdings",
@@ -10207,7 +10366,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.mynet.co.il/article/r1luag1oizg",
           "label": "Observation on 10 Dec 2026: The terms still name Local Media Holdings as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "haaretz_group",
@@ -10250,7 +10410,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.themarker.com/misc/terms-of-use",
           "label": "Observation on 10 Dec 2026: The site’s legal terms still identify that owner and operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "haaretz_group",
@@ -10280,7 +10441,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.themarker.com/misc/terms-of-use",
           "label": "Observation on 10 Dec 2026: The site’s legal terms still identify that owner and operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bassam_jaber",
@@ -10309,7 +10471,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
           "label": "Ownership observed in contemporary reporting"
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "panorama_group",
@@ -10344,7 +10507,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://panet.com/about",
           "label": "Observation on 10 Dec 2026: Panet’s own About page identifies Panorama as operator."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "panorama_group",
@@ -10376,7 +10540,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "2022-07-23",
           "to": "2022-07-23",
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
-          "label": "Globes included the outlet in Panorama’s group."
+          "label": "Globes included the outlet in Panorama’s group.",
+          "strokeClass": "terms"
         },
         {
           "from": "2026-12-04",
@@ -10390,7 +10555,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://panet.com/about",
           "label": "Observation on 10 Dec 2026: Panorama’s group profile states that it publishes the weekly."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "bassam_jaber",
@@ -10442,7 +10608,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=1001418665",
           "label": "Jaber described himself as sole owner after buying the remaining shares."
         }
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "eichler",
@@ -10459,7 +10626,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
         }
       ],
       "evidenceSources": [],
-      "periods": []
+      "periods": [],
+      "strokeClass": "role"
     },
     {
       "s": "eichler",
@@ -10490,7 +10658,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95_%D7%A7%D7%95%D7%9C_%D7%97%D7%99",
           "label": "Named among journalists and broadcasters in the launch team. This dates the station role; dates of Knesset Yisrael remain unknown."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "orbach",
@@ -10514,7 +10683,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.the7eye.org.il/18073",
           "label": "Co-presented the broadcast with Menachem Michelson and resigned on air in early July."
         }
-      ]
+      ],
+      "strokeClass": "role"
     },
     {
       "s": "mirilashvili",
@@ -10538,7 +10708,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "src": "https://www.globes.co.il/news/article.aspx?did=1001343032",
           "label": "Identified as owner of the group operating Kol Chai at the time of the franchise tender."
         }
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "paley",
@@ -10590,10 +10761,12 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "from": "1999-09-09",
           "to": "2021-04-12",
           "src": "https://cdn.the7eye.org.il/uploads/2018/07/family2021-512541004.pdf",
-          "label": "Registered shareholder of Mishpacha Newspaper Ltd; held 490 of 1,000 shares in the April 2021 extract."
+          "label": "Registered shareholder of Mishpacha Newspaper Ltd; held 490 of 1,000 shares in the April 2021 extract.",
+          "strokeClass": "terms"
         }
       ],
-      "archiveNote": "Mishpacha Magazine (2005) Ltd held 500, Shalva Shulamit Paley 10. Company-level data support a stake and do not support describing Eli Paley as sole registered owner."
+      "archiveNote": "Mishpacha Magazine (2005) Ltd held 500, Shalva Shulamit Paley 10. Company-level data support a stake and do not support describing Eli Paley as sole registered owner.",
+      "strokeClass": "authority"
     },
     {
       "s": "amal_karram",
@@ -10615,7 +10788,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Registered shareholder from the listed appointment through the extract; all 100,000 shares on the extract date."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "radio_ashams_ltd",
@@ -10637,7 +10811,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
           "label": "Registered shareholder from the listed appointment through the extract; 54% observed on March 20, 2021."
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [],
+      "strokeClass": "authority"
     },
     {
       "s": "aida_jaber",
@@ -10665,7 +10840,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       ],
       "evidenceSources": [
         "https://www.globes.co.il/news/article.aspx?did=1001418665"
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "akiva_aton",
@@ -10693,7 +10869,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       ],
       "evidenceSources": [
         "https://www.kikar.co.il/haredim-news/240760"
-      ]
+      ],
+      "strokeClass": "authority"
     },
     {
       "s": "d_horovitz",
@@ -10721,7 +10898,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       ],
       "evidenceSources": [
         "https://www.timesofisrael.com/about/"
-      ]
+      ],
+      "strokeClass": "terms"
     },
     {
       "s": "israel_hayom_newspaper_ltd",
@@ -10749,7 +10927,8 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       ],
       "evidenceSources": [
         "https://www.the7eye.org.il/263175"
-      ]
+      ],
+      "strokeClass": "terms"
     }
   ],
   "camps": [
@@ -10842,6 +11021,53 @@ function matches(periods, years) {
 function isEligible(periods,years) {
   return years==='all' || matches(periods,years).length>0;
 }
+// Stroke classes describe the remit supported by the cited relationship.
+// Width is in CSS pixels. Pull is a layout coefficient, never a factual score.
+const strokeClasses={
+  authority:{label:'Outlet-wide authority',description:'Controlling ownership, executive management, publishing operations or leadership of the whole newsroom.',width:4.1,alpha:.86,dash:[],pull:3,layer:5},
+  leadership:{label:'Scoped leadership',description:'Responsibility for a desk, supplement or defined part of an operation, including deputy editorial roles.',width:2.9,alpha:.80,dash:[],pull:2,layer:4},
+  role:{label:'Direct participation',description:'A staff role, regular column, reporting assignment or named presenting role.',width:1.85,alpha:.71,dash:[],pull:1.25,layer:3},
+  contribution:{label:'Documented contribution',description:'A byline, occasional appearance or launch contribution with no broader remit established.',width:1.25,alpha:.66,dash:[4,3.4],pull:.75,layer:2},
+  personal:{label:'Personal association',description:'A documented family or friendship tie between people.',width:1.05,alpha:.59,dash:[.35,3.4],pull:0,layer:1},
+  terms:{label:'Stake, funding or institutional tie',description:'The evidence identifies a financial or institutional connection but leaves decision rights unspecified.',width:2.05,alpha:.74,dash:[6,3,.45,3],pull:1.15,layer:3},
+  political:{label:'Political or organizational role',description:'Party office, membership, candidacy or advisory work. The endpoints identify where that role was held.',width:1.45,alpha:.60,dash:[6,3],pull:0,layer:1},
+  unspecified:{label:'Scope unclassified',description:'See the source record for the nature of this tie.',width:1.45,alpha:.65,dash:[2,3],pull:1,layer:1}
+};
+function sampleStroke(target,key,color) {
+  const style=strokeClasses[key];
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox','0 0 48 12');svg.setAttribute('aria-hidden','true');
+  svg.setAttribute('class','line-sample');
+  const line=document.createElementNS(ns,'line');
+  for (const [attr,value] of Object.entries({x1:3,x2:45,y1:6,y2:6,stroke:color,'stroke-width':style.width,'vector-effect':'non-scaling-stroke',
+      'stroke-dasharray':style.dash.join(' ') || 'none','stroke-opacity':style.alpha,'stroke-linecap':'round'})) {
+    line.setAttribute(attr,value);
+  }
+  svg.append(line);target.append(svg);
+}
+function activeStroke(edge,years) {
+  const baseline=strokeClasses[edge.strokeClass]?edge.strokeClass:'unspecified';
+  if (years==='all') return baseline;
+  const periods=matches(edge.periods,years);
+  if (!periods.length) return baseline;
+  // When several dated roles qualify, show the broadest documented one.
+  return periods.map(p=>strokeClasses[p.strokeClass]?p.strokeClass:baseline)
+    .reduce((best,key)=>strokeClasses[key].layer>strokeClasses[best].layer?key:best);
+}
+for (const [key,style] of Object.entries(strokeClasses)) {
+  if (key==='unspecified' && historyData.links.every(e=>strokeClasses[e.strokeClass])) continue;
+  const item=document.createElement('li');
+  sampleStroke(item,key,'#33475b');
+  const body=document.createElement('div'), label=document.createElement('strong');
+  label.textContent=style.label;body.append(label,document.createTextNode(' · '+style.description));
+  item.append(body);byId('line-key').append(item);
+}
+for (const key of ['authority','role','personal']) {
+  const item=document.createElement('span');sampleStroke(item,key,'#33475b');
+  item.append({authority:'Authority',role:'Participation',personal:'Association'}[key]);byId('compact-key').append(item);
+}
+
 function readControls() {
   const params=new URL(location.href).searchParams;
   for (const [key,select] of Object.entries(controls)) {
@@ -10947,6 +11173,10 @@ const types = {
   donation:{label:'Political contribution',color:'#ab6125'},
   group:{label:'Historical group membership', color:'#6c3483', dash:[5,4]},
 };
+for (const edge of links) {
+  edge.activeStroke=activeStroke(edge,outletRelationship(edge)?outletYears:politicalYears);
+}
+const strokeOrder=[...links].sort((a,b)=>strokeClasses[a.activeStroke].layer-strokeClasses[b.activeStroke].layer);
 const canvas = byId('map');
 const ctx = canvas.getContext('2d');
 const tooltip = byId('tooltip');
@@ -11072,8 +11302,7 @@ for (const type of Object.values(types)) {
   const swatch = append(item, 'span');
   swatch.className = 'swatch';
   swatch.style.setProperty('--ink', type.color);
-  if (type.dash) swatch.style.borderTopStyle = type.dash[0] === 1 ? 'dotted' : 'dashed';
-  if (type === types.party) swatch.style.opacity = '.66';
+
   append(item, 'span', type.label);
 }
 for (const node of [...nodes].sort((a,b) => a.name.localeCompare(b.name))) {
@@ -11258,7 +11487,7 @@ function arrangeRings() {
         for (const l of n.ties) {
           const other=l.a===n?l.b:l.a;
           const dx=other.x-x, dy=other.y-y;
-          total+=(isOutlet(other)?1:.10)*(dx*dx+dy*dy);
+          total+=(isOutlet(other)?strokeClasses[l.activeStroke].pull:.10)*(dx*dx+dy*dy);
         }
         return total;
       };
@@ -11418,8 +11647,12 @@ function draw() {
   if (geometry!==routeGeometry) { routeGeometry=geometry; boundaryGraph=null; }
   const active = selected || hover;
   const connected = active ? new Set(active.ties.flatMap(({a,b}) => [a,b]).concat(active)) : null;
-  for (const link of links) {
+  // Draw faint context underneath. Paint the selected node’s incident lines last.
+  const ordered=active ? [...strokeOrder.filter(l=>l.a!==active && l.b!==active),
+    ...strokeOrder.filter(l=>l.a===active || l.b===active)] : strokeOrder;
+  for (const link of ordered) {
     const {a,b,type} = link;
+    const stroke=strokeClasses[link.activeStroke];
     const style = types[type];
     const incident = active && (a === active || b === active);
     const path=edgePath(link);
@@ -11430,9 +11663,9 @@ function draw() {
     }
     ctx.lineJoin='round';
     ctx.strokeStyle=style.color;
-    ctx.lineWidth=incident?1.8:type==='party'?.65:1;
-    ctx.globalAlpha=active?(incident?.95:.11):type==='party'?.25:compact?.44:.55;
-    ctx.setLineDash(style.dash || []);
+    ctx.lineWidth=stroke.width*(compact?.86:1)*(incident?1.15:1);
+    ctx.globalAlpha=stroke.alpha*(active && !incident?.18:1);
+    ctx.setLineDash(stroke.dash);
     ctx.lineCap='round';
     ctx.stroke();
   }
@@ -11508,11 +11741,13 @@ function draw() {
   ctx.globalAlpha=1;
 }
 function tieCenter(outlet) {
-  const actors=outlet.ties.map(link=>link.a===outlet ? link.b : link.a);
-  if (!actors.length) return null;
-  // Every displayed direct tie contributes one equal vote for its actor.
-  return {x:actors.reduce((sum,n)=>sum+n.x,0)/actors.length,
-          y:actors.reduce((sum,n)=>sum+n.y,0)/actors.length};
+  let x=0,y=0,total=0;
+  for (const link of outlet.ties) {
+    const actor=link.a===outlet?link.b:link.a;
+    const weight=strokeClasses[link.activeStroke].pull;
+    x+=actor.x*weight;y+=actor.y*weight;total+=weight;
+  }
+  return total?{x:x/total,y:y/total}:null;
 }
 function advanceOutlets(dragged) {
   const movable = node=>!node.pinned && node!==dragged;
@@ -11716,11 +11951,9 @@ function showDetails(node, pin=false, trigger=null) {
     const other=a===node?b:a;
     const item=append(list,'li');
     const title=append(item,'strong');
-    const dot=append(title,'span');
-    dot.className='dot';
-    dot.style.setProperty('--ink',types[type].color);
+    sampleStroke(title,link.activeStroke,types[type].color);
     title.append(other.name);
-    append(item,'p',types[type].label).className='link-meta';
+    append(item,'p',types[type].label+' · '+strokeClasses[link.activeStroke].label).className='link-meta';
     if (word) append(item,'p',word);
     const evidence=matches(link.periods,outletRelationship(link)?outletYears:politicalYears);
     if (evidence.length) showPeriods(item,evidence);
