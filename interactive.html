@@ -161,7 +161,7 @@ footer { border-top: 1px solid #d5dfea; margin-top: 16px; padding-top: 12px; }
       <h2 id="types-label">Camp colors</h2>
       <ul id="types"></ul>
       <p>On a family, friendship or alliance link, each end carries that actor’s camp color. A family connection can explain placement without establishing a person’s political views or influence over an outlet.</p>
-      <p>A rim matches the color and weight of a visible ownership line. It can represent a minority or indirect equity interest. Multiple owners have equal arcs for identification. The arcs do not measure stakes or imply overlapping tenures. An outlet with unknown reach has a logo only.</p>
+      <p>Outlet bubbles have a neutral gray background. A rim matches the color and weight of a visible ownership line. It can represent a minority or indirect equity interest. Multiple owners have equal arcs for identification. The arcs do not measure stakes or imply overlapping tenures. An outlet with unknown reach has a logo only.</p>
     </section>
     <section aria-labelledby="ring-label">
       <h2 id="ring-label">Ring criteria</h2>
@@ -20203,14 +20203,18 @@ function draw() {
     const {x,y} = screen(node.x,node.y);
     const outlet = isOutlet(node);
     const r = node.radius * scale;
-    const ink = outlet ? '#a8b4bc' : colors[node.camp];
+    const ink = outlet ? '#a6a6a6' : colors[node.camp];
     ctx.globalAlpha=connected && !connected.has(node) ? .48 : 1;
     let labelRadius=r;
     if (outlet) {
       const mark=outletMark(node,scale);
       if (mark.radius>0) {
         const ownerArcs=owners.get(node);
-        circle(x,y,mark.radius,'#e3eef9',ownerArcs?null:ink,compact?1:1.4);
+        const faded=ctx.globalAlpha<1;
+        ctx.save();
+        ctx.globalAlpha=1;
+        circle(x,y,mark.radius,faded?'#f3f3f3':'#e6e6e6',ownerArcs?null:(faded?'#cdcdcd':ink),compact?1:1.4);
+        ctx.restore();
         if (ownerArcs) {
           ctx.save();ctx.lineCap='butt';
           for (const {link,arcStart,arcEnd} of ownerArcs) {
