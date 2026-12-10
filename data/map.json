@@ -4873,6 +4873,27 @@
           "src": "https://oknesset.org/members/948.html",
           "label": "Hadash or Hadash–Ta’al faction parliamentary faction, Knesset 25",
           "camp": "L"
+        },
+        {
+          "from": "2021-10-10",
+          "to": "2021-10-10",
+          "src": "https://maki.org.il/?p=66728",
+          "label": "Named in Maki’s elected central committee following the 28th congress.",
+          "camp": "L"
+        },
+        {
+          "from": "2021-11-07",
+          "to": "2021-11-07",
+          "src": "https://maki.org.il/?p=67096",
+          "label": "Named in the newly elected political bureau.",
+          "camp": "L"
+        },
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "src": "https://maki.org.il/?p=88190",
+          "label": "Named in the results of the central committee election at Maki’s 29th congress.",
+          "camp": "L"
         }
       ]
     },
@@ -8136,6 +8157,13 @@
           "src": "https://maki.org.il/en/?p=449",
           "label": "CPI published the elected political bureau roster",
           "camp": "L"
+        },
+        {
+          "from": "2021-10-10",
+          "to": "2021-10-10",
+          "src": "https://maki.org.il/?p=66728",
+          "label": "Named in Maki’s elected central committee following the 28th congress.",
+          "camp": "L"
         }
       ],
       "servicePeriods": [],
@@ -9143,6 +9171,107 @@
       "placementPeriods": [],
       "placement": "Listed in the publisher’s funding disclosures. The disclosure establishes no Israeli party affiliation.",
       "placementSource": "https://www.972mag.com/how-we-are-funded/"
+    },
+    {
+      "id": "asaf_talgam",
+      "name": "Asaf Talgam",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.31,
+      "y": 0.83,
+      "ring": 2,
+      "placement": "Elected to Maki’s central committee at its 29th congress.",
+      "placementSource": "https://maki.org.il/?p=88190",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "src": "https://maki.org.il/?p=88190",
+          "label": "Named in the results of the central committee election at Maki’s 29th congress.",
+          "camp": "L"
+        }
+      ],
+      "placementContext": "p_maki"
+    },
+    {
+      "id": "p_democrats",
+      "name": "The Democrats",
+      "kind": "party",
+      "camp": "L",
+      "x": 0.31,
+      "y": 0.83,
+      "ring": null,
+      "placement": "Electoral alliance formed by Labor and Meretz in 2024. Its institutional directory lists its current governing bodies.",
+      "placementSource": "https://www.timesofisrael.com/labor-and-meretz-merge-into-united-liberal-democratic-zionist-party-the-democrats/",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2024-06-30",
+          "to": "2026-12-10",
+          "src": "https://www.timesofisrael.com/labor-and-meretz-merge-into-united-liberal-democratic-zionist-party-the-democrats/",
+          "label": "Formation of the left-wing Labor–Meretz alliance, described by IDI and documented in its institutional directory.",
+          "camp": "L"
+        }
+      ]
+    },
+    {
+      "id": "gilead_sher",
+      "name": "Gilead Sher",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.31,
+      "y": 0.83,
+      "ring": 2,
+      "placement": "Listed on the Democrats’ constitution committee. The directory gives no appointment date.",
+      "placementSource": "https://democrats.org.il/institutions/",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2022-01-09",
+          "to": "2022-01-09",
+          "src": "https://havoda.org.il/wp-content/uploads/2022/08/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%95%D7%A7%D7%94-10.01.2022.pdf#page=5",
+          "label": "Listed as a member of Labor’s constitution committee in the hearing minutes, page 5.",
+          "camp": "L"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://democrats.org.il/institutions/",
+          "label": "Party lists the members of its constitution committee on the date checked.",
+          "camp": "L"
+        }
+      ],
+      "placementContext": "p_democrats"
+    },
+    {
+      "id": "yitzhak_bam",
+      "name": "Yitzhak Bam",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.83,
+      "ring": 2,
+      "placement": "Sat on named panels of Likud’s internal tribunal in October 2017 and July 2026.",
+      "placementSource": "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2017-10-02",
+          "to": "2017-10-02",
+          "src": "https://web.archive.org/web/20190916232728id_/https://www.likud.org.il/images/beitdin/psakdin1382-17.pdf#page=3",
+          "label": "Signed a published decision as one of three members of Likud’s internal tribunal panel.",
+          "camp": "R"
+        },
+        {
+          "from": "2026-07-15",
+          "to": "2026-07-15",
+          "src": "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7",
+          "label": "Listed as a party tribunal member on page 7 of the final ruling on petitions 1998/26, 1999/26 and 2000/26.",
+          "camp": "R"
+        }
+      ],
+      "placementContext": "p_likud"
     }
   ],
   "links": [
@@ -17124,10 +17253,10 @@
       "s": "aida_touma_sliman",
       "t": "p_maki",
       "type": "partyoffice",
-      "word": "Maki identified Touma-Sliman as a political bureau member and international department head in 2011, and named her in its elected 2012 bureau.",
+      "word": "Maki identified Touma-Sliman as a political bureau member and international department head in 2011, and named her in its elected 2012 bureau. Maki also lists Touma-Sliman on its central committee in 2021 and 2026 and on its political bureau in November 2021.",
       "src": "https://maki.org.il/en/?p=120",
       "strokeClass": "political",
-      "relationshipLabel": "Party political bureau",
+      "relationshipLabel": "Internal party office",
       "periods": [
         {
           "from": "2011-04-16",
@@ -17140,6 +17269,24 @@
           "to": "2012-04-22",
           "src": "https://maki.org.il/en/?p=449",
           "label": "Named on the newly elected political bureau roster"
+        },
+        {
+          "from": "2021-10-10",
+          "to": "2021-10-10",
+          "src": "https://maki.org.il/?p=66728",
+          "label": "Named in Maki’s elected central committee following the 28th congress."
+        },
+        {
+          "from": "2021-11-07",
+          "to": "2021-11-07",
+          "src": "https://maki.org.il/?p=67096",
+          "label": "Named in the newly elected political bureau."
+        },
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "src": "https://maki.org.il/?p=88190",
+          "label": "Named in the results of the central committee election at Maki’s 29th congress."
         }
       ],
       "evidence": [
@@ -17153,7 +17300,10 @@
         }
       ],
       "evidenceSources": [
-        "https://maki.org.il/en/?p=449"
+        "https://maki.org.il/en/?p=449",
+        "https://maki.org.il/?p=66728",
+        "https://maki.org.il/?p=67096",
+        "https://maki.org.il/?p=88190"
       ]
     },
     {
@@ -17184,16 +17334,22 @@
       "s": "efraim_davidi",
       "t": "p_maki",
       "type": "partyoffice",
-      "word": "The Communist Party of Israel listed Efraim Davidi among the members elected to its political bureau in April 2012.",
+      "word": "The Communist Party of Israel listed Efraim Davidi among the members elected to its political bureau in April 2012. Maki also lists Davidi on its central committee in October 2021.",
       "src": "https://maki.org.il/en/?p=449",
       "strokeClass": "political",
-      "relationshipLabel": "Elected political bureau member",
+      "relationshipLabel": "Internal party office",
       "periods": [
         {
           "from": "2012-04-22",
           "to": "2012-04-22",
           "src": "https://maki.org.il/en/?p=449",
           "label": "CPI published the elected political bureau roster"
+        },
+        {
+          "from": "2021-10-10",
+          "to": "2021-10-10",
+          "src": "https://maki.org.il/?p=66728",
+          "label": "Named in Maki’s elected central committee following the 28th congress."
         }
       ],
       "evidence": [
@@ -17202,7 +17358,9 @@
           "excerpt": "Mansour Dahamshe; Efraim Davidi; MK Dov Khenin"
         }
       ],
-      "evidenceSources": []
+      "evidenceSources": [
+        "https://maki.org.il/?p=66728"
+      ]
     },
     {
       "s": "efraim_davidi",
@@ -17223,7 +17381,8 @@
           "from": "2026-12-10",
           "to": "2026-12-10",
           "src": "https://zoha.org.il/about-us/",
-          "label": "Listed by the publisher as an editorial board member on review"
+          "label": "Listed by the publisher as an editorial board member on review",
+          "strokeClass": "leadership"
         }
       ],
       "evidence": [
@@ -18471,6 +18630,169 @@
       "strokeClass": "terms",
       "relationshipLabel": "Funding",
       "equityOwnership": false
+    },
+    {
+      "s": "asaf_talgam",
+      "t": "p_maki",
+      "type": "partyoffice",
+      "relationshipLabel": "Elected central committee member",
+      "word": "Maki named Asaf Talgam among the central committee members elected at its 29th congress.",
+      "src": "https://maki.org.il/?p=88190",
+      "periods": [
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "src": "https://maki.org.il/?p=88190",
+          "label": "Named in the results of the central committee election at Maki’s 29th congress."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "asaf_talgam",
+      "t": "ZoHaDerekh",
+      "type": "role",
+      "relationshipLabel": "Editor-in-chief",
+      "word": "Zo HaDerekh’s masthead identifies Asaf Talgam as Efraim Davidi’s successor as editor-in-chief in 2024.",
+      "src": "https://zoha.org.il/about-us/",
+      "periods": [
+        {
+          "from": "2024",
+          "to": "2024",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "Appointment as editor-in-chief reported by Zo HaDerekh."
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://zoha.org.il/about-us/",
+          "label": "The masthead explicitly lists Asaf Talgam as editor-in-chief on the date checked."
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://zoha.org.il/about-us/"
+      ]
+    },
+    {
+      "s": "gilead_sher",
+      "t": "p_democrats",
+      "type": "partyoffice",
+      "relationshipLabel": "Constitution committee member",
+      "word": "The Democrats list Gilead Sher among the members of the party’s constitution committee.",
+      "src": "https://democrats.org.il/institutions/",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "src": "https://democrats.org.il/institutions/",
+          "label": "Party lists the members of its constitution committee on the date checked."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://en.idi.org.il/israeli-elections-and-parties/parties/the-democrats/",
+        "https://www.bakerinstitute.org/expert/gilead-sher"
+      ]
+    },
+    {
+      "s": "gilead_sher",
+      "t": "TimesIL",
+      "type": "role",
+      "relationshipLabel": "Community blog contributor",
+      "word": "Two signed opinion pieces appeared on The Times of Israel’s community blogging platform.",
+      "src": "https://blogs.timesofisrael.com/i-grew-up-in-a-divided-jerusalem-id-like-to-live-in-a-shared-one/",
+      "periods": [
+        {
+          "from": "2021-05-13",
+          "to": "2021-05-13",
+          "src": "https://blogs.timesofisrael.com/i-grew-up-in-a-divided-jerusalem-id-like-to-live-in-a-shared-one/",
+          "label": "Signed community blog about Jerusalem."
+        },
+        {
+          "from": "2023-07-10",
+          "to": "2023-07-10",
+          "src": "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/",
+          "label": "Signed community blog about judicial reform."
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/"
+      ]
+    },
+    {
+      "s": "yitzhak_bam",
+      "t": "p_likud",
+      "type": "partyoffice",
+      "relationshipLabel": "Internal tribunal panel member",
+      "word": "Attorney Yitzhak Bam signed Likud tribunal decision 1382-17 alongside Michael Kleiner and Rafi Boker in 2017. A July 2026 ruling separately lists him as a tribunal member.",
+      "src": "https://web.archive.org/web/20190916232728id_/https://www.likud.org.il/images/beitdin/psakdin1382-17.pdf#page=3",
+      "periods": [
+        {
+          "from": "2017-10-02",
+          "to": "2017-10-02",
+          "src": "https://web.archive.org/web/20190916232728id_/https://www.likud.org.il/images/beitdin/psakdin1382-17.pdf#page=3",
+          "label": "Signed a published decision as one of three members of Likud’s internal tribunal panel."
+        },
+        {
+          "from": "2026-07-15",
+          "to": "2026-07-15",
+          "src": "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7",
+          "label": "Listed as a party tribunal member on page 7 of the final ruling on petitions 1998/26, 1999/26 and 2000/26."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7"
+      ]
+    },
+    {
+      "s": "yitzhak_bam",
+      "t": "IH",
+      "type": "role",
+      "relationshipLabel": "Opinion contributor",
+      "word": "Israel Hayom published signed opinion pieces by Yitzhak Bam in April 2018 and January 2019.",
+      "src": "https://www.israelhayom.co.il/opinion/553077",
+      "periods": [
+        {
+          "from": "2018-04-30",
+          "to": "2018-04-30",
+          "src": "https://www.israelhayom.co.il/opinion/553077",
+          "label": "Signed opinion column on the override clause."
+        },
+        {
+          "from": "2019-01-15",
+          "to": "2019-01-15",
+          "src": "https://www.israelhayom.co.il/opinion/625293",
+          "label": "Signed opinion column on the appointments process."
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://www.israelhayom.co.il/opinion/625293"
+      ]
+    },
+    {
+      "s": "gilead_sher",
+      "t": "p_labor",
+      "type": "partyoffice",
+      "relationshipLabel": "Constitution committee member",
+      "word": "The Labor hearing minutes distinguish Gilead Sher, a member of the constitution committee, from invited attendees.",
+      "src": "https://havoda.org.il/wp-content/uploads/2022/08/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%95%D7%A7%D7%94-10.01.2022.pdf#page=5",
+      "periods": [
+        {
+          "from": "2022-01-09",
+          "to": "2022-01-09",
+          "src": "https://havoda.org.il/wp-content/uploads/2022/08/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%95%D7%A7%D7%94-10.01.2022.pdf#page=5",
+          "label": "Listed as a member of Labor’s constitution committee in the hearing minutes, page 5."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://democrats.org.il/?p=20945"
+      ]
     }
   ],
   "camps": [
