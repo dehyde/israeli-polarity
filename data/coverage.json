@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-10",
-  "scope": "The audit covers 60 outlets. Six questions are checked separately for each one. Dates describe the evidence available as of December 10, 2026.",
+  "scope": "The audit covers 84 outlets. Six questions are checked separately for each one. Dates describe the evidence available as of December 10, 2026.",
   "outlets": [
     {
       "id": "Magazine972",
@@ -161,22 +161,28 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "The Arabic masthead includes editors and reporters including Hisham Naffa and Liana Khoury. Emile Habibi — Edited the Arabic-language newspaper Al-Ittihad from 1972 to 1989. Its publisher lists him among its former editors-in-chief. Ahmad Sa’ad — Edited the Arabic-language Al-Ittihad. Zo HaDerekh identifies him as editor when recalling his death on April 20, 2010. The publisher names him among its editors-in-chief. Tawfik Toubi — The Communist Party lists Tawfik Toubi among the former editors-in-chief of Al-Ittihad. His exact editorial service dates have not been verified.",
+          "finding": "The Arabic masthead includes editors and reporters including Hisham Naffa and Liana Khoury. Emile Habibi — Edited the Arabic-language newspaper Al-Ittihad from 1972 to 1989. Its publisher lists him among its former editors-in-chief. Ahmad Sa’ad — Edited the Arabic-language Al-Ittihad. Zo HaDerekh identifies him as editor when recalling his death on April 20, 2010. The publisher names him among its editors-in-chief. Tawfik Toubi — The Communist Party lists Tawfik Toubi among the former editors-in-chief of Al-Ittihad. His exact editorial service dates have not been verified. Jafar Farah is listed on Maki’s central committee and published a signed contribution in Al-Ittihad in August 2026.",
           "date": "2026-12-10",
           "sources": [
             "https://alittihad44.com/about",
             "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C_%D7%97%D7%91%D7%99%D7%91%D7%99",
             "https://maki.org.il/en/?p=120",
-            "https://zoha.org.il/112113/"
+            "https://zoha.org.il/112113/",
+            "https://maki.org.il/?p=88190",
+            "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-08-16-6gzqjd",
+            "https://alittihad44.com/writer/297313"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "The Arabic masthead states that the newspaper became the Communist Party’s Arabic organ in the second half of 1948; Maki’s 2019 account also describes party ownership and management.",
+          "finding": "The Arabic masthead states that the newspaper became the Communist Party’s Arabic organ in the second half of 1948; Maki’s 2019 account also describes party ownership and management. Jafar Farah is listed on Maki’s central committee and published a signed contribution in Al-Ittihad in August 2026.",
           "date": "1948 · 2019",
           "sources": [
             "https://alittihad44.com/about",
-            "https://maki.org.il/en/?p=17560"
+            "https://maki.org.il/en/?p=17560",
+            "https://maki.org.il/?p=88190",
+            "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-08-16-6gzqjd",
+            "https://alittihad44.com/writer/297313"
           ]
         }
       }
@@ -185,7 +191,7 @@
       "id": "AmitSegalTelegram",
       "name": "Amit Segal · Telegram",
       "aliases": [],
-      "medium": "Social publishing",
+      "medium": "Telegram broadcast channel",
       "cells": {
         "ownership": {
           "status": "verified",
@@ -425,6 +431,205 @@
       }
     },
     {
+      "id": "BarElectionWA2023",
+      "name": "Bar Association election WhatsApp groups",
+      "aliases": [
+        "קבוצות הווטסאפ בבחירות ללשכת עורכי הדין"
+      ],
+      "medium": "Election mobilization on WhatsApp · June 2023",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "Reporting identifies the principal campaign leaders. Legal control and individual account administrators were unverified.",
+          "date": "June 2023",
+          "sources": [
+            "https://www.ynet.co.il/news/article/ryz7knud2"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "No separate review of administrator appointment rights.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Ynet identifies MKs Buaron and Vaturi as the main leaders of these WhatsApp mobilization groups.",
+          "date": "June 2023",
+          "sources": [
+            "https://www.ynet.co.il/news/article/ryz7knud2"
+          ]
+        },
+        "funding": {
+          "status": "not-searched",
+          "finding": "No separate review of campaign expenditures.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Ynet quotes Buaron addressing the activists and reproduces a group message.",
+          "date": "June 2023",
+          "sources": [
+            "https://www.ynet.co.il/news/article/ryz7knud2"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The two Likud MKs led a campaign to mobilize activists for the Bar Association election. Buaron’s reference to thousands concerns Likud members in the Bar Association; the source gives no WhatsApp membership count.",
+          "date": "June 2023",
+          "sources": [
+            "https://www.ynet.co.il/news/article/ryz7knud2",
+            "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+          ]
+        }
+      }
+    },
+    {
+      "id": "NetanyahuTelegram",
+      "name": "Benjamin Netanyahu · Telegram",
+      "aliases": [
+        "bnetanyahu",
+        "בנימין נתניהו"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bnetanyahu",
+            "https://t.me/bnetanyahu/1982",
+            "https://t.me/bnetanyahu/7619"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The verified feed identifies itself as the official channel of Benjamin Netanyahu, described as prime minister and Likud chair.",
+          "date": "2020-12-28, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://t.me/bnetanyahu",
+            "https://t.me/bnetanyahu/1982",
+            "https://t.me/bnetanyahu/7619"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2020-12-28, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://t.me/bnetanyahu",
+            "https://t.me/bnetanyahu/1982",
+            "https://t.me/bnetanyahu/7619"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bnetanyahu",
+            "https://t.me/bnetanyahu/1982",
+            "https://t.me/bnetanyahu/7619"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bnetanyahu"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Netanyahu’s Likud affiliation is independently documented. His branded official communications and contributions on other people’s channels are different relationships.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://oknesset.org/members/90.html",
+            "https://t.me/bnetanyahu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "BitachonShotefDiscussion",
+      "name": "Bitachon Shotef · Telegram discussion group",
+      "aliases": [
+        "ביטחון שוטף פורום דיונים",
+        "Bitachon Shotef discussion forum"
+      ],
+      "medium": "Social publishing",
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "The parent news channel identifies the group as its own and links it by handle. The legal entity or beneficial owner behind the public brand was not established.",
+          "date": "June–August 2025; December 2026 group preview",
+          "sources": [
+            "https://t.me/BitachonShotefdyunim",
+            "https://t.me/NeWSnOw247",
+            "https://t.me/NeWSnOw247/110952",
+            "https://t.me/NeWSnOw247/113591",
+            "https://t.me/NeWSnOw247/115051"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The parent’s invitations and the native group preview do not identify an appointing authority or dated moderator appointment.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/NeWSnOw247/110952",
+            "https://t.me/NeWSnOw247/113591",
+            "https://t.me/NeWSnOw247/115051",
+            "https://t.me/BitachonShotefdyunim"
+          ]
+        },
+        "funding": {
+          "status": "no-record",
+          "finding": "The parent description and public group profile identify no sponsor or payment to the group.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/NeWSnOw247",
+            "https://t.me/BitachonShotefdyunim"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The named news operation publicly claims the group. Its group profile describes the forum’s purpose. No personal identity has been assigned to a moderator.",
+          "date": "June–August 2025; December 2026",
+          "sources": [
+            "https://t.me/BitachonShotefdyunim",
+            "https://t.me/NeWSnOw247",
+            "https://t.me/NeWSnOw247/110952",
+            "https://t.me/NeWSnOw247/113591",
+            "https://t.me/NeWSnOw247/115051"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "The group publicly invites members to discuss topics from the channel. The checked material establishes that function, without identifying individual contributors.",
+          "date": "August 2025 invitation; December 2026 profile",
+          "sources": [
+            "https://t.me/NeWSnOw247/115051",
+            "https://t.me/BitachonShotefdyunim"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "The parent description, invitations and group profile do not document a party appointment, campaign financing or a party affiliation.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/BitachonShotefdyunim",
+            "https://t.me/NeWSnOw247",
+            "https://t.me/NeWSnOw247/110952",
+            "https://t.me/NeWSnOw247/113591",
+            "https://t.me/NeWSnOw247/115051"
+          ]
+        }
+      }
+    },
+    {
       "id": "Besheva",
       "name": "B’Sheva",
       "aliases": [
@@ -649,19 +854,23 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Lior Schlein presented Gav HaUma on Reshet 13 from January 2019 to its March 2020 finale.",
+          "finding": "Lior Schlein presented Gav HaUma on Reshet 13 from January 2019 to its March 2020 finale. In July 2025 Haim Har-Zahav was identified as a deputy editor of News 13. He stood in a Labor primary in 2021.",
           "date": "Refer to the cited dated role, separately from any parliamentary service.",
           "sources": [
-            "https://www.globes.co.il/news/article.aspx?did=1001340565"
+            "https://www.globes.co.il/news/article.aspx?did=1001340565",
+            "https://www.the7eye.org.il/556492",
+            "https://www.inn.co.il/news/465678"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Former Kadima MK Yulia Shamalov-Berkovich later headed News 13. Her parliamentary and media roles occurred at different times.",
+          "finding": "Former Kadima MK Yulia Shamalov-Berkovich later headed News 13. Her parliamentary and media roles occurred at different times. In July 2025 Haim Har-Zahav was identified as a deputy editor of News 13. He stood in a Labor primary in 2021.",
           "date": "Kadima 2009–13; News 13 June–September 2024",
           "sources": [
             "https://en.wikipedia.org/wiki/Yulia_Shamalov-Berkovich",
-            "https://www.ynet.co.il/entertainment/article/s1udv9qh0"
+            "https://www.ynet.co.il/entertainment/article/s1udv9qh0",
+            "https://www.the7eye.org.il/556492",
+            "https://www.inn.co.il/news/465678"
           ]
         }
       }
@@ -772,11 +981,14 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Ksenia Svetlova joined Israel Plus as an Arab-affairs commentator in 2002. Anastassia Michaeli — Presented Life’s Pleasures on the Russian-language Israel Plus station, now called Channel 9. Ynet interviewed her about presenting the program in January 2004.",
+          "finding": "Ksenia Svetlova joined Israel Plus as an Arab-affairs commentator in 2002. Anastassia Michaeli — Presented Life’s Pleasures on the Russian-language Israel Plus station, now called Channel 9. Ynet interviewed her about presenting the program in January 2004. The outlet also links its Russian-language Telegram feed. The December 9, 2026 post had an active linked discussion group.",
           "date": "Refer to the cited dated role, separately from any parliamentary service.",
           "sources": [
             "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
-            "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html"
+            "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html",
+            "https://www.9tv.co.il/",
+            "https://t.me/israel_9/146838?embed=1&discussion=1",
+            "https://core.telegram.org/api/discussion"
           ]
         },
         "political": {
@@ -848,6 +1060,134 @@
       }
     },
     {
+      "id": "AmramTelegram",
+      "name": "Daniel Amram Uncensored · Telegram",
+      "aliases": [
+        "Danielamram3",
+        "דניאל עמרם ללא צנזורה"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+            "https://t.me/danielamram3/44195",
+            "https://t.me/Danielamram3"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Independent Hebrew-language news and commentary feed. Geektime documented published advertising rates in 2024.",
+          "date": "2024-01-24, 2024-05-27, 2026-12-09",
+          "sources": [
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+            "https://t.me/danielamram3/44195",
+            "https://t.me/Danielamram3"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2024-01-24, 2024-05-27, 2026-12-09",
+          "sources": [
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+            "https://t.me/danielamram3/44195",
+            "https://t.me/Danielamram3"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+            "https://t.me/danielamram3/44195",
+            "https://t.me/Danielamram3"
+          ]
+        },
+        "funding": {
+          "status": "verified",
+          "finding": "Geektime reported advertising prices offered by the channel in May 2024. No named party purchase was documented.",
+          "date": "2024-05-27",
+          "sources": [
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "No formal party role or party management established in this review.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+            "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HermonWA",
+      "name": "Daniela Hermon’s WhatsApp network",
+      "aliases": [
+        "קבוצות הווטסאפ של דניאלה חרמון"
+      ],
+      "medium": "Grassroots WhatsApp groups",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "Hermon identifies the groups as her own creations. Formal ownership was unverified.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "No separate review of moderator appointment rights.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Daniela Hermon says she started the groups. Calcalist reports she operated nearly 100 groups as of its interview.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "funding": {
+          "status": "verified",
+          "finding": "Hermon told Calcalist that she had never charged MKs, ministers or anyone else. Her statement is the only funding evidence reviewed.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Calcalist quotes a message Hermon published in the group “אתה הראש איתך ננצח”.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Hermon identifies herself as a Likud activist. Her network included thousands of Likud and right-wing activists according to Calcalist.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        }
+      }
+    },
+    {
       "id": "Davar",
       "name": "Davar",
       "aliases": [],
@@ -898,6 +1238,62 @@
           "sources": [
             "https://www.davar1.co.il/about/"
           ]
+        }
+      }
+    },
+    {
+      "id": "DavarPrint",
+      "name": "Davar · historical print newspaper",
+      "medium": "Historical print daily",
+      "aliases": [
+        "דבר",
+        "Davar print"
+      ],
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "Histadrut newspaper, first published in 1925. The original print operation closed in 1996.",
+          "date": "1925–1996",
+          "sources": [
+            "https://www.davar1.co.il/about/"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The publisher’s editorial history identifies Haim Shorer on the joint editorial team and then as editor.",
+          "date": "1949–1966",
+          "sources": [
+            "https://www.davar1.co.il/about/"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "The publisher lists the early editorial team and the newspaper’s editors, including Shorer.",
+          "date": "1949–1966",
+          "sources": [
+            "https://www.davar1.co.il/about/"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Editor Haim Shorer previously served as a joint Mapai secretary with Golda Meir.",
+          "date": "1930–1931; 1949–1966",
+          "sources": [
+            "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content",
+            "https://www.davar1.co.il/about/"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "Appointment powers at the historical print operation have not been reviewed.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "funding": {
+          "status": "not-searched",
+          "finding": "Funding of the historical print operation has not been reviewed.",
+          "date": "December 10, 2026",
+          "sources": []
         }
       }
     },
@@ -1006,20 +1402,24 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Uri Orbach co-hosted The Last Word; the documented 2005 program predates his parliamentary career.",
+          "finding": "Uri Orbach co-hosted The Last Word; the documented 2005 program predates his parliamentary career. Hosted an Army Radio talk show on security affairs in August 2011.",
           "date": "Refer to the cited dated role, separately from any parliamentary service.",
           "sources": [
-            "https://en.wikipedia.org/wiki/Uri_Orbach"
+            "https://en.wikipedia.org/wiki/Uri_Orbach",
+            "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Direct governmental action: on December 22, 2025 the cabinet approved Defence Minister Israel Katz’s proposal to close the station. The station history records an interim court order in February 2026 and the High Court’s August 20, 2026 decision setting the closure decision aside. Its linked judgment download returned HTTP 503 during this check.",
+          "finding": "Direct governmental action: on December 22, 2025 the cabinet approved Defence Minister Israel Katz’s proposal to close the station. The station history records an interim court order in February 2026 and the High Court’s August 20, 2026 decision setting the closure decision aside. Its linked judgment download returned HTTP 503 during this check. Hosted an Army Radio talk show on security affairs in August 2011.",
           "date": "December 22, 2025; February and August 2026 court proceedings",
           "sources": [
             "https://www.calcalist.co.il/local_news/article/skskcylmbe",
             "https://he.wikipedia.org/wiki/%D7%92%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C",
-            "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/8/20/2025-12-61683-49-2&fileName=6de1f77747e04de8872637c155dd3031&type=4"
+            "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/8/20/2025-12-61683-49-2&fileName=6de1f77747e04de8872637c155dd3031&type=4",
+            "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         }
       }
@@ -1238,21 +1638,25 @@
         },
         "contributors": {
           "status": "unresolved",
-          "finding": "The station’s Arabic website and regulator entry confirm the service. A named recurring contributor with attributable dates was not established in those pages.",
+          "finding": "The station’s Arabic website and regulator entry confirm the service. A named recurring contributor with attributable dates was not established in those pages. Jafar Farah was credited with helping establish the channel in 2012.",
           "date": "Official public landing page and regulator record reviewed 2026-12-10",
           "sources": [
             "https://www.hala-tv.com/",
-            "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0"
+            "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+            "https://www.kul-alarab.com/Article/470969",
+            "https://www.ha-makom.co.il/article/einar-jafer-farah"
           ]
         },
         "political": {
           "status": "no-record",
-          "finding": "No named direct party appointment, donor or shareholder was identified in the cited records.",
+          "finding": "No named direct party appointment, donor or shareholder was identified in the cited records. Jafar Farah was credited with helping establish the channel in 2012.",
           "date": "Searched listed sources on 2026-12-10. No claim about unreviewed filings, payments or private decisions.",
           "sources": [
             "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
             "https://www.rashut2.org.il/media/1858/%D7%9C%D7%90%D7%98%D7%99%D7%95%D7%99.png",
-            "https://www.globes.co.il/news/article.aspx?did=1001418665"
+            "https://www.globes.co.il/news/article.aspx?did=1001418665",
+            "https://www.kul-alarab.com/Article/470969",
+            "https://www.ha-makom.co.il/article/einar-jafer-farah"
           ]
         }
       }
@@ -1314,6 +1718,131 @@
           "date": "1950 · 2021-09",
           "sources": [
             "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HaMokedWhatsApp",
+      "name": "HaMoked · Haredi WhatsApp news groups",
+      "aliases": [
+        "המוקד",
+        "HaMoked Haredi news"
+      ],
+      "medium": "Social publishing",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "Ynet identified the manager. A legal shareholder, party ownership or legal owner of the whole network was not identified.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The manager interview supplies no identified appointing board or party appointment.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "Rudnik acknowledged requests for paid political publicity. The public interview does not identify a specific completed party-to-HaMoked payment or sum.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Rudnik described founding the network to support Rabbi Chaim Kanievsky’s household and later managing its editorial decisions.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Rudnik described political representatives proposing framing for messages and his discretion to edit their wording. The interview provides no roster of recurring outside contributors.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The manager publicly described approaches by political PR representatives. Specific payer-to-network contracts and political control were not established.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HaPargodWhatsApp",
+      "name": "HaPargod · Haredi WhatsApp news groups",
+      "aliases": [
+        "הפרגוד",
+        "HaPargod",
+        "Hapargod"
+      ],
+      "medium": "Social publishing",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The founder and editorial operator are identified. Legal ownership of a company behind the group network has not been established.",
+          "date": "June–October 2026",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509",
+            "https://www.inn.co.il/news/709007"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The interviews did not identify a board vote or party appointment of the group editor.",
+          "date": "June–October 2026",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509",
+            "https://www.inn.co.il/news/709007"
+          ]
+        },
+        "funding": {
+          "status": "verified",
+          "finding": "Ynet documented paid campaign poll messaging and interviewed Katzburg about the Bennett approach and his sponsorship mark. The payment amount and total revenue were not stated.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Arutz 7 interviewed Yanki Katzburg as founder and editor. He described how he selects items and how the original group expanded.",
+          "date": "2026-10-22",
+          "sources": [
+            "https://www.inn.co.il/news/709007",
+            "https://www.ynet.co.il/news/article/yokra14790509"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Katzburg described receiving approaches from political campaigns and determining what to publish. Regular outside contributors were not identified by roster.",
+          "date": "June–October 2026",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509",
+            "https://www.inn.co.il/news/709007",
+            "https://www.israelhayom.co.il/news/local/article/19453499"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The Bennett campaign placement concerns paid distribution. Katzburg said approaches from Smotrich and Ben Gvir did not progress. No party-owned or party-appointed newsroom is asserted.",
+          "date": "2026-06-05",
+          "sources": [
+            "https://www.ynet.co.il/news/article/yokra14790509",
+            "https://www.inn.co.il/news/709007"
           ]
         }
       }
@@ -1486,7 +2015,7 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Galit Distel-Atbaryan — Wrote opinion articles for Israel Hayom. Wrote a weekend column for Israel Hayom. Wrote a signed election opinion piece for Israel Hayom on March 21, 2021. Caroline Glick — Published signed opinion columns in Israel Hayom in June 2022. Erez Tadmor — Wrote signed opinion columns in Israel Hayom, including pieces published in November 2018, December 2021 and January 2022. Yitzhak Bam contributed two signed opinion pieces, in 2018 and 2019.",
+          "finding": "Galit Distel-Atbaryan — Wrote opinion articles for Israel Hayom. Wrote a weekend column for Israel Hayom. Wrote a signed election opinion piece for Israel Hayom on March 21, 2021. Caroline Glick — Published signed opinion columns in Israel Hayom in June 2022. Erez Tadmor — Wrote signed opinion columns in Israel Hayom, including pieces published in November 2018, December 2021 and January 2022. Yitzhak Bam contributed two signed opinion pieces, in 2018 and 2019. Uzi Baram published a signed opinion in 2012 and a credited contribution to a retrospective in 2023. Israel Hayom published a signed essay by Avirama Golan in 2024. Wrote signed commentary for Israel Hayom.",
           "date": "2020-02-05 · 2009–2021 · 2021-03-21",
           "sources": [
             "https://www.israelhayom.com/writer/galit-distel-atbaryan/",
@@ -1498,12 +2027,19 @@
             "https://www.israelhayom.co.il/news/politics/article/6163501",
             "https://www.israelhayom.co.il/opinions/article/7279553",
             "https://www.israelhayom.co.il/opinion/553077",
-            "https://www.israelhayom.co.il/opinion/625293"
+            "https://www.israelhayom.co.il/opinion/625293",
+            "https://www.israelhayom.co.il/opinion/16843",
+            "https://www.israelhayom.co.il/news/local/article/13621474",
+            "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf",
+            "https://www.israelhayom.co.il/culture/books/article/15546562",
+            "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+            "https://www.israelhayom.co.il/news/defense/article/18290723",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Boaz Bismuth — Edited Israel Hayom as editor-in-chief from 2017 to 2022. Represented Likud in the 25th and 26th Knessets. These are the individual’s documented roles. Tribunal panel member Yitzhak Bam published signed opinion columns in 2018 and 2019.",
+          "finding": "Boaz Bismuth — Edited Israel Hayom as editor-in-chief from 2017 to 2022. Represented Likud in the 25th and 26th Knessets. These are the individual’s documented roles. Tribunal panel member Yitzhak Bam published signed opinion columns in 2018 and 2019. Uzi Baram published a signed opinion in 2012 and a credited contribution to a retrospective in 2023. Israel Hayom published a signed essay by Avirama Golan in 2024. Wrote signed commentary for Israel Hayom.",
           "date": "2022-11-15–2026-12-09",
           "sources": [
             "https://en.wikipedia.org/wiki/Boaz_Bismuth",
@@ -1511,7 +2047,82 @@
             "https://web.archive.org/web/20190916232728id_/https://www.likud.org.il/images/beitdin/psakdin1382-17.pdf#page=3",
             "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7",
             "https://www.israelhayom.co.il/opinion/553077",
-            "https://www.israelhayom.co.il/opinion/625293"
+            "https://www.israelhayom.co.il/opinion/625293",
+            "https://www.israelhayom.co.il/opinion/16843",
+            "https://www.israelhayom.co.il/news/local/article/13621474",
+            "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf",
+            "https://www.israelhayom.co.il/culture/books/article/15546562",
+            "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+            "https://www.israelhayom.co.il/news/defense/article/18290723",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
+          ]
+        }
+      }
+    },
+    {
+      "id": "BenGvirTelegram",
+      "name": "Itamar Ben-Gvir · Telegram",
+      "aliases": [
+        "bengvir",
+        "איתמר בן גביר"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bengvir",
+            "https://t.me/bengvir/1981",
+            "https://t.me/bengvir/7360"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Telegram verifies the named account, which describes itself as the minister’s official feed.",
+          "date": "2022-07-22, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://t.me/bengvir",
+            "https://t.me/bengvir/1981",
+            "https://t.me/bengvir/7360"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2022-07-22, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://t.me/bengvir",
+            "https://t.me/bengvir/1981",
+            "https://t.me/bengvir/7360"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bengvir",
+            "https://t.me/bengvir/1981",
+            "https://t.me/bengvir/7360"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/bengvir"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "IDI identifies him as Otzma Yehudit chair. Knesset records confirm faction and government spells. Neither source establishes ministry ownership of this personal channel.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+            "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
           ]
         }
       }
@@ -1625,19 +2236,23 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Kan Moreshet credited Dov Eichler as a presenter, with separate documentation in July 2021 and February 2025.",
+          "finding": "Kan Moreshet credited Dov Eichler as a presenter, with separate documentation in July 2021 and February 2025. Kan Moreshet credits Yitzhak Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2026-08-20.",
           "date": "Refer to the cited dated role, separately from any parliamentary service.",
           "sources": [
-            "https://www.inn.co.il/news/661803"
+            "https://www.inn.co.il/news/661803",
+            "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/",
+            "https://www.ynet.co.il/news/article/hjhfvv4dgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Indirect at parent level: the High Court ruled in May 2026 on Minister Shlomo Karhi’s removal of the chair of the search committee for council members. The ruling concerned council selection, not this service’s output.",
+          "finding": "Indirect at parent level: the High Court ruled in May 2026 on Minister Shlomo Karhi’s removal of the chair of the search committee for council members. The ruling concerned council selection, not this service’s output. Kan Moreshet credits Yitzhak Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2026-08-20.",
           "date": "May 2026; corporation-wide authority",
           "sources": [
             "https://www.globes.co.il/news/article.aspx?did=1001542816",
-            "https://www.inn.co.il/news/661803"
+            "https://www.inn.co.il/news/661803",
+            "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/",
+            "https://www.ynet.co.il/news/article/hjhfvv4dgx"
           ]
         }
       }
@@ -1769,6 +2384,77 @@
       }
     },
     {
+      "id": "KaplanForceTelegram",
+      "name": "Kaplan Force · Telegram",
+      "aliases": [
+        "TheKaplanForce",
+        "כוח קפלן"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://kaplanforce.com/",
+            "https://t.me/TheKaplanForce/261",
+            "https://t.me/TheKaplanForce/280",
+            "https://t.me/TheKaplanForce"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The protest organization links this feed for one-way movement updates. Telegram identifies its audience as subscribers, even though the organization’s Hebrew link calls it a quiet group.",
+          "date": "2026-07-20, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://kaplanforce.com/",
+            "https://t.me/TheKaplanForce/261",
+            "https://t.me/TheKaplanForce/280",
+            "https://t.me/TheKaplanForce"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2026-07-20, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://kaplanforce.com/",
+            "https://t.me/TheKaplanForce/261",
+            "https://t.me/TheKaplanForce/280",
+            "https://t.me/TheKaplanForce"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://kaplanforce.com/",
+            "https://t.me/TheKaplanForce/261",
+            "https://t.me/TheKaplanForce/280",
+            "https://t.me/TheKaplanForce"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/TheKaplanForce"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "This is the protest organization’s channel. No specific party operator or named private administrator was established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://kaplanforce.com/"
+          ]
+        }
+      }
+    },
+    {
       "id": "KolBarama",
       "name": "Kol Barama",
       "aliases": [
@@ -1813,19 +2499,21 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "The station credits Yaakov Grodka with presenting its main edition.",
+          "finding": "The station credits Yaakov Grodka with presenting its main edition. Kol Barama credits David Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2020-10-22.",
           "date": "Public-facing directory observed 2026-12-10; publication date not stated. A register entry establishes the observed listing.",
           "sources": [
-            "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/"
+            "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+            "https://kol-barama.co.il/show/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8-%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%A8%D7%9F-%D7%94%D7%A8%D7%90%D7%A9%D7%9C/",
+            "https://www.93fm.co.il/radio/643462/"
           ]
         },
         "political": {
-          "status": "no-record",
-          "finding": "No named party ownership, named political appointee or political finance link was identified in the cited records.",
-          "date": "Searched listed sources on 2026-12-10. No claim about unreviewed filings, payments or private decisions.",
+          "status": "verified",
+          "finding": " Kol Barama credits David Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2020-10-22.",
+          "date": "Evidence dated below",
           "sources": [
-            "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
-            "https://kol-barama.co.il/"
+            "https://kol-barama.co.il/show/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8-%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%A8%D7%9F-%D7%94%D7%A8%D7%90%D7%A9%D7%9C/",
+            "https://www.93fm.co.il/radio/643462/"
           ]
         }
       }
@@ -1873,10 +2561,12 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Yisrael Eichler hosted Knesset Yisrael, a daily current-affairs program.",
+          "finding": "Yisrael Eichler hosted Knesset Yisrael, a daily current-affairs program. Calcalist records Avi Rabina’s political reporting through July 2023. The station credits him as a commentator on its December 7, 2026 edition.",
           "date": "Refer to the cited dated role, separately from any parliamentary service.",
           "sources": [
-            "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8"
+            "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+            "https://www.emess.co.il/radio/1977503"
           ]
         },
         "political": {
@@ -1886,6 +2576,115 @@
           "sources": [
             "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
             "https://oknesset.org/members/754.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "LikudTigersWA",
+      "name": "Likud Tigers",
+      "aliases": [
+        "נמרי הליכוד"
+      ],
+      "medium": "Grassroots WhatsApp group",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The profile identifies two co-founders. Legal ownership of this named group was unverified.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "No separate review of moderator appointment rights.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Shai Johnny described operating the groups and the report names former Likud MK Osnat Mark as a historical co-founder.",
+          "date": "September 2025; founding date approximate",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "funding": {
+          "status": "verified",
+          "finding": "Johnny says commercial advertisements support distribution technology across his wider operation and says he receives no personal payment. No title-specific account was disclosed.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "contributors": {
+          "status": "unresolved",
+          "finding": "Johnny described receiving material from parliamentary aides. Individual recurring contributors to this specific group were not identified.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Former Likud MK Osnat Mark helped establish the group. Johnny discussed his preferred Likud politicians and how he ran the network.",
+          "date": "Founding date approximate; September 2025 interview",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+            "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+          ]
+        }
+      }
+    },
+    {
+      "id": "LikudRegionalWA2023",
+      "name": "Likud’s regional WhatsApp groups",
+      "aliases": [
+        "קבוצות הווטסאפ האזוריות של הליכוד"
+      ],
+      "medium": "Party campaign WhatsApp groups · March 2023",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The party opened the network. Separate legal ownership or platform-account control was unverified.",
+          "date": "March 2023",
+          "sources": [
+            "https://www.the7eye.org.il/481258"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "No separate review of appointment powers.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The Seventh Eye attributes the launch of nine regional groups to Likud’s digital operation. It identifies no individual administrator.",
+          "date": "March 2023",
+          "sources": [
+            "https://www.the7eye.org.il/481258"
+          ]
+        },
+        "funding": {
+          "status": "not-searched",
+          "finding": "No separate review of campaign spending on these groups.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "contributors": {
+          "status": "not-searched",
+          "finding": "No separate review of named content contributors.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Likud launched the groups as part of its mobilization during the judicial reform protests. The report distinguishes these groups from the separate Telegram recruitment tool.",
+          "date": "March 2023",
+          "sources": [
+            "https://www.the7eye.org.il/481258"
           ]
         }
       }
@@ -2167,20 +2966,87 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Caroline Glick — Served as Makor Rishon’s chief diplomatic commentator until March 2002 and returned as lead columnist in 2004. Described writing a weekly Makor Rishon column on the Temple Mount for nine and a half years in a 2021 interview.",
+          "finding": "Caroline Glick — Served as Makor Rishon’s chief diplomatic commentator until March 2002 and returned as lead columnist in 2004. Described writing a weekly Makor Rishon column on the Temple Mount for nine and a half years in a 2021 interview. Contributed signed articles to Makor Rishon.",
           "date": "2000–2002-03 · 2004 · 2012–2021-04-19",
           "sources": [
             "https://www.jpost.com/author/caroline-b-glick",
-            "https://www.inn.co.il/news/489865"
+            "https://www.inn.co.il/news/489865",
+            "https://www.makorrishon.co.il/opinions/article/238071",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Caroline Glick — Served as Makor Rishon’s chief diplomatic commentator until March 2002 and returned as lead columnist in 2004. Served as a foreign-policy adviser to Netanyahu. These are the individual’s documented roles.",
+          "finding": "Caroline Glick — Served as Makor Rishon’s chief diplomatic commentator until March 2002 and returned as lead columnist in 2004. Served as a foreign-policy adviser to Netanyahu. These are the individual’s documented roles. Contributed signed articles to Makor Rishon.",
           "date": "1997–2026-12-09",
           "sources": [
             "https://www.jpost.com/author/caroline-b-glick",
-            "https://en.wikipedia.org/wiki/Caroline_Glick"
+            "https://en.wikipedia.org/wiki/Caroline_Glick",
+            "https://www.makorrishon.co.il/opinions/article/238071",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
+          ]
+        }
+      }
+    },
+    {
+      "id": "MelukadimNews",
+      "name": "Melukadim News",
+      "aliases": [
+        "מלוכדים ניוז"
+      ],
+      "medium": "Private WhatsApp news network with a Telegram channel",
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "Rabina describes a private business and identifies Haim Benedict as the partner with whom he launched the original group. Calcalist identifies Rabina as owner. The sources give no formal share split.",
+          "date": "2018 launch; August–September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+            "https://www.calcalist.co.il/local_news/article/rkk0wi11tee"
+          ]
+        },
+        "appointments": {
+          "status": "not-searched",
+          "finding": "No separate review of appointment rights or a governing board.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Rabina describes running the network, choosing material and selling monthly retainers. The same brand operates a public Telegram channel. No separately named Telegram manager was found.",
+          "date": "September 2025; Telegram checked December 2026",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+            "https://t.me/s/melukadimnews"
+          ]
+        },
+        "funding": {
+          "status": "verified",
+          "finding": "Calcalist records ₪214,254 from 27 Likud MKs’ parliamentary public-contact budgets in January–June 2025. Filed expenditure tables itemize payments including purchases by Bismuth, Distel, Sa’ar and Karhi in 2025–2026. A disclosure petition was dismissed without a decision on the merits.",
+          "date": "2025–2026",
+          "sources": [
+            "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+            "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+            "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+            "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchad-_-Decision.pdf"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Rabina described producing and sending news updates and publishing paid items. The 2025 profile separately documents his past reporting for Kol Chai.",
+          "date": "September 2025",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The operator described the service as right-wing and Likud-oriented. Individual MKs bought publicity from their public budgets. Rabina described the service as privately operated.",
+          "date": "August–September 2025; 2026 expenditure records",
+          "sources": [
+            "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+            "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+            "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47"
           ]
         }
       }
@@ -2296,6 +3162,80 @@
           "sources": [
             "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
             "https://oknesset.org/members/754.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FeiglinTelegram",
+      "name": "Moshe Feiglin · Telegram",
+      "aliases": [
+        "m_feiglin",
+        "משה פייגלין Moshe Feiglin"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://zehut.org.il/",
+            "https://t.me/m_feiglin",
+            "https://t.me/m_feiglin/1980",
+            "https://t.me/m_feiglin/4541"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Zehut’s site lists the channel among its and Feiglin’s official accounts. The verified account is named for Feiglin and explicitly recruits for Zehut’s campaign.",
+          "date": "2023-10-07, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://zehut.org.il/",
+            "https://t.me/m_feiglin",
+            "https://t.me/m_feiglin/1980",
+            "https://t.me/m_feiglin/4541"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2023-10-07, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://zehut.org.il/",
+            "https://t.me/m_feiglin",
+            "https://t.me/m_feiglin/1980",
+            "https://t.me/m_feiglin/4541"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://zehut.org.il/",
+            "https://t.me/m_feiglin",
+            "https://t.me/m_feiglin/1980",
+            "https://t.me/m_feiglin/4541"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/m_feiglin"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "IDI identifies Feiglin as Zehut’s founder in 2015. The Times of Israel dates his joint run with Religious Zionism to September 1, 2026. The website identifies him as Zehut leader.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://zehut.org.il/",
+            "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+            "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+            "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
           ]
         }
       }
@@ -2536,6 +3476,66 @@
       }
     },
     {
+      "id": "PoliticallyCorret",
+      "name": "Politically Corret",
+      "medium": "Digital newsroom",
+      "aliases": [
+        "פוליטיקלי קוראת"
+      ],
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "Politically Corret identifies itself as a feminist media organization and describes the work of its editorial collective.",
+          "date": "Publisher profile observed December 10, 2026",
+          "sources": [
+            "https://politicallycorret.co.il/about/"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The publisher profile reviewed here supplies no formal appointment decision.",
+          "date": "December 10, 2026",
+          "sources": [
+            "https://politicallycorret.co.il/about/"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The publisher describes how its women-led editorial organization produces reports and opinion pieces.",
+          "date": "Publisher profile observed December 10, 2026",
+          "sources": [
+            "https://politicallycorret.co.il/about/"
+          ]
+        },
+        "funding": {
+          "status": "not-searched",
+          "finding": "A title-specific review of financial accounts has not been completed.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Avirama Golan published a signed memoir of working as a journalist. The publisher’s archive carries a second version of the same account.",
+          "date": "December 2020 and January 2021",
+          "sources": [
+            "https://politicallycorret.co.il/special-press-aviramagolan/",
+            "https://politicallycorret.co.il/special-press-avirama/",
+            "https://politicallycorret.co.il/author/avirama-golan/"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Contributor Avirama Golan was a Meretz Knesset-list candidate in 2015. Her signed account establishes her contribution to this newsroom.",
+          "date": "2015 and 2020–2021",
+          "sources": [
+            "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+            "https://politicallycorret.co.il/special-press-aviramagolan/",
+            "https://politicallycorret.co.il/special-press-avirama/"
+          ]
+        }
+      }
+    },
+    {
       "id": "Ashams",
       "name": "Radio Ashams",
       "aliases": [
@@ -2724,6 +3724,138 @@
       }
     },
     {
+      "id": "SecurityNewsDiscussionTelegram",
+      "name": "Security news discussion · @israelnews_chat",
+      "aliases": [
+        "israelnews_chat",
+        "חדשות ישראל ללא צנזורה - דיונים"
+      ],
+      "medium": "Telegram discussion group",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnews_chat",
+            "https://t.me/israelnewsi/106"
+          ]
+        },
+        "leadership": {
+          "status": "unresolved",
+          "finding": "The original channel’s dated post solicits discussion in this separate, publicly listed group; the group directs readers back to the channel. Telegram shows members. Legal ownership, individual posting frequency and administrator identities were not determined.",
+          "date": "2024-11-14, 2026-12-10",
+          "sources": [
+            "https://t.me/israelnews_chat",
+            "https://t.me/israelnewsi/106"
+          ]
+        },
+        "contributors": {
+          "status": "unresolved",
+          "finding": "Readers are invited to discuss coverage in the group. Individual members and administrators were not identified.",
+          "date": "2024-11-14, 2026-12-10",
+          "sources": [
+            "https://t.me/israelnews_chat",
+            "https://t.me/israelnewsi/106"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnews_chat",
+            "https://t.me/israelnewsi/106"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnews_chat"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "No verified participation or administration by a politician or party. Neither channel subscribers nor group members are assumed to be the same people.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnews_chat"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SecurityNewsSmallTelegram",
+      "name": "Security news updates · @israelnewsi",
+      "aliases": [
+        "israelnewsi",
+        "📢 חדשות ישראל ללא צנזורה 📢"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnewsi/106",
+            "https://t.me/israelnewsi/8235"
+          ]
+        },
+        "leadership": {
+          "status": "unresolved",
+          "finding": "Small independent Hebrew news feed with a reciprocal link to its discussion group. The original post also separates the link to the news channel from the link to discussion.",
+          "date": "2024-11-14, 2026-11-30, 2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnewsi/106",
+            "https://t.me/israelnewsi/8235"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2024-11-14, 2026-11-30, 2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnewsi/106",
+            "https://t.me/israelnewsi/8235"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnewsi/106",
+            "https://t.me/israelnewsi/8235"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "No named publisher, political operator or party tie verified. This handle has no demonstrated connection to the similarly titled high-reach feed in Kipa’s ranking.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/israelnewsi",
+            "https://t.me/israelnews_chat"
+          ]
+        }
+      }
+    },
+    {
       "id": "Shakuf",
       "name": "Shakuf",
       "aliases": [],
@@ -2780,6 +3912,139 @@
       }
     },
     {
+      "id": "StandingTogetherTelegram",
+      "name": "Standing Together · Telegram",
+      "aliases": [
+        "standingtogether",
+        "עומדים ביחד نقف معًا"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.standing-together.org",
+            "https://t.me/standingtogether/1125",
+            "https://t.me/standingtogether/1145",
+            "https://t.me/standingtogether"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The Hebrew/Arabic movement’s site identifies this account.",
+          "date": "2024-01-29, 2026-11-17, 2026-12-10",
+          "sources": [
+            "https://www.standing-together.org",
+            "https://t.me/standingtogether/1125",
+            "https://t.me/standingtogether/1145",
+            "https://t.me/standingtogether"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2024-01-29, 2026-11-17, 2026-12-10",
+          "sources": [
+            "https://www.standing-together.org",
+            "https://t.me/standingtogether/1125",
+            "https://t.me/standingtogether/1145",
+            "https://t.me/standingtogether"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.standing-together.org",
+            "https://t.me/standingtogether/1125",
+            "https://t.me/standingtogether/1145",
+            "https://t.me/standingtogether"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/standingtogether"
+          ]
+        },
+        "political": {
+          "status": "no-record",
+          "finding": "Civic movement communications. The linked website does not identify a party as the channel’s operator.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.standing-together.org"
+          ]
+        }
+      }
+    },
+    {
+      "id": "DemocratsLocalWhatsApp",
+      "name": "The Democrats · local WhatsApp groups",
+      "aliases": [
+        "הדמוקרטים",
+        "מטות מקומיים"
+      ],
+      "medium": "Social publishing",
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "The political party operates the published directory for its local organizing network. Individual chat administrators are not listed as legal owners.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/local-headquarters/",
+            "https://democrats.org.il/"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The directory names no dated appointment of an administrator to one of the listed chats.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/local-headquarters/"
+          ]
+        },
+        "funding": {
+          "status": "no-record",
+          "finding": "No group-specific budget or payment was identified on the party directory or homepage.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/local-headquarters/",
+            "https://democrats.org.il/"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Party headquarters publishes the branch list. It does not identify who manages each chat.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/local-headquarters/"
+          ]
+        },
+        "contributors": {
+          "status": "unresolved",
+          "finding": "Localities are named; participant rosters, individual posting privileges and authorship were not verified.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/local-headquarters/"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Direct party organizing function. The Democrats’ own homepage points to the branch directory and its WhatsApp groups.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://democrats.org.il/",
+            "https://democrats.org.il/local-headquarters/"
+          ]
+        }
+      }
+    },
+    {
       "id": "HottestPlace",
       "name": "The Hottest Place in Hell",
       "aliases": [],
@@ -2819,18 +4084,22 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "The masthead names investigative reporters Révital Hovel and Sivan Tahel, with a separate list of past contributors.",
+          "finding": "The masthead names investigative reporters Révital Hovel and Sivan Tahel, with a separate list of past contributors. Haim Har-Zahav, a Labor primary candidate in 2021, received editing credit at the outlet.",
           "date": "2026-12-10",
           "sources": [
-            "https://www.ha-makom.co.il/about-us"
+            "https://www.ha-makom.co.il/about-us",
+            "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%94%D7%A8-%D7%96%D7%94%D7%91",
+            "https://www.inn.co.il/news/465678"
           ]
         },
         "political": {
-          "status": "no-record",
-          "finding": "The source examined supplies no attributable party position, political employment or office for the operator or a named actor.",
-          "date": "Search on 2026-12-10",
+          "status": "verified",
+          "finding": " Haim Har-Zahav, a Labor primary candidate in 2021, received editing credit at the outlet.",
+          "date": "Evidence dated below",
           "sources": [
-            "https://www.ha-makom.co.il/about-us"
+            "https://www.ha-makom.co.il/about-us",
+            "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%94%D7%A8-%D7%96%D7%94%D7%91",
+            "https://www.inn.co.il/news/465678"
           ]
         }
       }
@@ -2873,7 +4142,7 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Yohanan Plesner — Contributed multiple opinion articles to The Jerusalem Post. Wrote signed opinion and commentary for The Jerusalem Post. Each date links to an individual piece. Contributed signed opinion columns to The Jerusalem Post, including its October 6, 2023 edition. Dov Lipman — Wrote opinion columns for The Jerusalem Post. His October 16, 2021 column addressed the Knesset’s immigration committee. Einat Wilf — Published signed opinion pieces in The Jerusalem Post in October 2024 and February 2025. Caroline Glick — Became deputy managing editor in March 2002. Her December 27, 2018 and January 4, 2019 opinion columns document later work for the Post.",
+          "finding": "Yohanan Plesner — Contributed multiple opinion articles to The Jerusalem Post. Wrote signed opinion and commentary for The Jerusalem Post. Each date links to an individual piece. Contributed signed opinion columns to The Jerusalem Post, including its October 6, 2023 edition. Dov Lipman — Wrote opinion columns for The Jerusalem Post. His October 16, 2021 column addressed the Knesset’s immigration committee. Einat Wilf — Published signed opinion pieces in The Jerusalem Post in October 2024 and February 2025. Caroline Glick — Became deputy managing editor in March 2002. Her December 27, 2018 and January 4, 2019 opinion columns document later work for the Post. Wrote signed opinion columns for The Jerusalem Post.",
           "date": "2020-08-06 · 2024-01-06 · 2026-07-15 · 2024-01-05 · 2024-04-22 · 2024-10-08 · 2025-06-15 · 2026-10-23 · 2023-10-06",
           "sources": [
             "https://www.jpost.com/author/yohanan-plesner",
@@ -2884,16 +4153,20 @@
             "https://www.jpost.com/opinion/article-840742",
             "https://www.jpost.com/author/caroline-b-glick",
             "https://www.jpost.com/opinion/column-one-do-election-results-matter-in-israel-575663",
-            "https://www.jpost.com/opinion/column-one-the-next-stop-on-my-zionist-journey-576312"
+            "https://www.jpost.com/opinion/column-one-the-next-stop-on-my-zionist-journey-576312",
+            "https://www.jpost.com/opinion/article-750405",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Yohanan Plesner — Contributed multiple opinion articles to The Jerusalem Post. Served as a Kadima MK from 2007 to 2013. These are the individual’s documented roles.",
+          "finding": "Yohanan Plesner — Contributed multiple opinion articles to The Jerusalem Post. Served as a Kadima MK from 2007 to 2013. These are the individual’s documented roles. Wrote signed opinion columns for The Jerusalem Post.",
           "date": "2007-09-28–2013-02-05",
           "sources": [
             "https://www.jpost.com/author/yohanan-plesner",
-            "https://en.wikipedia.org/wiki/Yohanan_Plesner"
+            "https://en.wikipedia.org/wiki/Yohanan_Plesner",
+            "https://www.jpost.com/opinion/article-750405",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         }
       }
@@ -2955,6 +4228,79 @@
       }
     },
     {
+      "id": "ShadowTelegram",
+      "name": "The Shadow · Telegram",
+      "aliases": [
+        "TheBigBadShadow",
+        "הימין הלא מתנצל של הצל"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/588079",
+            "https://t.me/TheBigBadShadow/46976",
+            "https://t.me/TheBigBadShadow/190402",
+            "https://t.me/TheBigBadShadow"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The Seventh Eye identifies this Hebrew-language feed as Eliasi’s own channel.",
+          "date": "2022-11-17, 2026-06-29, 2026-12-09",
+          "sources": [
+            "https://www.the7eye.org.il/588079",
+            "https://t.me/TheBigBadShadow/46976",
+            "https://t.me/TheBigBadShadow/190402",
+            "https://t.me/TheBigBadShadow"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2022-11-17, 2026-06-29, 2026-12-09",
+          "sources": [
+            "https://www.the7eye.org.il/588079",
+            "https://t.me/TheBigBadShadow/46976",
+            "https://t.me/TheBigBadShadow/190402",
+            "https://t.me/TheBigBadShadow"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/588079",
+            "https://t.me/TheBigBadShadow/46976",
+            "https://t.me/TheBigBadShadow/190402",
+            "https://t.me/TheBigBadShadow"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/TheBigBadShadow"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Ynet photographed and reported Eliasi signing an official Likud registration form on August 3, 2016. His 2022 post recalls that registration. Neither source dates an ongoing membership. Forwarding by Yair Netanyahu documents circulation only.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html",
+            "https://t.me/TheBigBadShadow/46976",
+            "https://www.the7eye.org.il/588079"
+          ]
+        }
+      }
+    },
+    {
       "id": "TimesIL",
       "name": "The Times of Israel",
       "aliases": [],
@@ -2994,19 +4340,21 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Yair Lapid — Published signed posts on The Times of Israel’s contributor platform, The Blogs. Published a signed video post on The Times of Israel’s contributor platform, The Blogs, on July 4, 2017. Dov Lipman — Published signed commentary on The Times of Israel’s community blogging platform. Gilead Sher published two signed community blog posts in 2021 and 2023.",
+          "finding": "Yair Lapid — Published signed posts on The Times of Israel’s contributor platform, The Blogs. Published a signed video post on The Times of Israel’s contributor platform, The Blogs, on July 4, 2017. Dov Lipman — Published signed commentary on The Times of Israel’s community blogging platform. Gilead Sher published two signed community blog posts in 2021 and 2023. Published a signed contribution to The Times of Israel’s community blog platform.",
           "date": "2020-04-22 · 2020-09-24 · 2020-10-29 · 2021-05-14 · 2022-10-31 · 2023-03-13 · 2023-10-25 · 2024-08-19 · 2025-06-13 · 2026-10-15 · 2017-07-04",
           "sources": [
             "https://blogs.timesofisrael.com/author/yair-lapid/",
             "https://blogs.timesofisrael.com/watch-without-secular-jews-there-would-be-no-israel-and-no-jews/",
             "https://blogs.timesofisrael.com/the-power-of-kindness-a-wartime-message/",
             "https://blogs.timesofisrael.com/i-grew-up-in-a-divided-jerusalem-id-like-to-live-in-a-shared-one/",
-            "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/"
+            "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/",
+            "https://blogs.timesofisrael.com/a-national-zionist-emergency-government-can-save-israel-now/",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Yair Lapid — Published signed posts on The Times of Israel’s contributor platform, The Blogs. Represented the Yesh Atid faction in the 25th Knesset from November 15, 2022 to November 10, 2026. These are the individual’s documented roles. Community blogger Gilead Sher is named in Labor committee minutes and the Democrats’ committee directory. The blog posts and party observations have separate dates.",
+          "finding": "Yair Lapid — Published signed posts on The Times of Israel’s contributor platform, The Blogs. Represented the Yesh Atid faction in the 25th Knesset from November 15, 2022 to November 10, 2026. These are the individual’s documented roles. Community blogger Gilead Sher is named in Labor committee minutes and the Democrats’ committee directory. The blog posts and party observations have separate dates. Published a signed contribution to The Times of Israel’s community blog platform.",
           "date": "2013-02-05–2026-12-09",
           "sources": [
             "https://blogs.timesofisrael.com/author/yair-lapid/",
@@ -3014,7 +4362,9 @@
             "https://democrats.org.il/institutions/",
             "https://havoda.org.il/wp-content/uploads/2022/08/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%95%D7%A7%D7%94-10.01.2022.pdf#page=5",
             "https://blogs.timesofisrael.com/i-grew-up-in-a-divided-jerusalem-id-like-to-live-in-a-shared-one/",
-            "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/"
+            "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/",
+            "https://blogs.timesofisrael.com/a-national-zionist-emergency-government-can-save-israel-now/",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         }
       }
@@ -3257,6 +4607,74 @@
       }
     },
     {
+      "id": "YairNetanyahuTelegram",
+      "name": "Yair Netanyahu · Telegram",
+      "aliases": [
+        "yairnetan",
+        "Yair Netanyahu יאיר נתניהו"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/501433",
+            "https://t.me/yairnetan",
+            "https://t.me/yairnetan/14823"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "The Seventh Eye analyzed output on Yair Netanyahu’s channel. The native verified account names him.",
+          "date": "2023-11-05, 2026-11-01, 2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/501433",
+            "https://t.me/yairnetan",
+            "https://t.me/yairnetan/14823"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2023-11-05, 2026-11-01, 2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/501433",
+            "https://t.me/yairnetan",
+            "https://t.me/yairnetan/14823"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/501433",
+            "https://t.me/yairnetan",
+            "https://t.me/yairnetan/14823"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/yairnetan"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The Seventh Eye separately documents the father–son relationship and the son’s re-publication of posts originating on Eliasi’s channel. Reposting does not establish operation of that channel. No formal party enrollment claimed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://www.the7eye.org.il/501433",
+            "https://www.the7eye.org.il/588079"
+          ]
+        }
+      }
+    },
+    {
       "id": "Yated",
       "name": "Yated Ne'eman",
       "aliases": [],
@@ -3313,6 +4731,66 @@
       }
     },
     {
+      "id": "FinkWhatsApp",
+      "name": "Yaya Fink · WhatsApp update groups",
+      "medium": "Political and civic publishing on WhatsApp",
+      "aliases": [
+        "יאיא פינק",
+        "שותפים לדרך"
+      ],
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "Fink’s official website invites readers to his personal quiet WhatsApp groups. The listing identifies the publisher of the updates.",
+          "date": "Website observed December 10, 2026",
+          "sources": [
+            "https://yayafink.co.il/"
+          ]
+        },
+        "leadership": {
+          "status": "no-record",
+          "finding": "A separate editorial leadership position was not identified for these personal update groups.",
+          "date": "December 10, 2026",
+          "sources": [
+            "https://yayafink.co.il/"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "No appointing body is identified on the operator’s public landing page.",
+          "date": "December 10, 2026",
+          "sources": [
+            "https://yayafink.co.il/"
+          ]
+        },
+        "funding": {
+          "status": "not-searched",
+          "finding": "Grant and advertising records for these groups have not been reviewed.",
+          "date": "December 10, 2026",
+          "sources": []
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Yair (Yaya) Fink advertises and distributes his own public updates via a set of quiet WhatsApp groups linked from his website.",
+          "date": "December 10, 2026",
+          "sources": [
+            "https://yayafink.co.il/"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Calcalist identifies Fink as a 2019 Labor candidate and a former chief of staff to Shelly Yachimovich. His site links the groups. Fink entered the Knesset with The Democrats in November 2026.",
+          "date": "2019 and December 2026",
+          "sources": [
+            "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html",
+            "https://yayafink.co.il/about-me/",
+            "https://yayafink.co.il/",
+            "https://oknesset.org/members/30929.html"
+          ]
+        }
+      }
+    },
+    {
       "id": "Yedioth",
       "name": "Yedioth Ahronoth",
       "aliases": [],
@@ -3353,22 +4831,160 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Yair Lapid — Wrote a weekly column for the weekend edition of Yedioth Ahronoth. Worked as a journalist at Yedioth Ahronoth. Worked as Yedioth Ahronoth’s military correspondent, later returned to the newspaper and retired in September 2019. Hila Shay-Vazan — Worked as a producer for Yedioth Ahronoth. She subsequently reported for its local-newspaper group.",
+          "finding": "Yair Lapid — Wrote a weekly column for the weekend edition of Yedioth Ahronoth. Worked as a journalist at Yedioth Ahronoth. Worked as Yedioth Ahronoth’s military correspondent, later returned to the newspaper and retired in September 2019. Hila Shay-Vazan — Worked as a producer for Yedioth Ahronoth. She subsequently reported for its local-newspaper group. Wrote a regular column for Yedioth Ahronoth, as documented by a contemporaneous profile.",
           "date": "2012-10 · 2000–2007 · 1960–1985 · 1990–1992 · 1995–2019-09",
           "sources": [
             "https://en.wikipedia.org/wiki/Yair_Lapid",
             "https://en.wikipedia.org/wiki/Ofer_Shelah",
             "https://www.ynet.co.il/news/article/BkfUPrj8P",
             "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%9C%D7%94_%D7%A9%D7%99-%D7%95%D7%96%D7%90%D7%9F",
-            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/"
+            "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+            "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Nir Hefetz — Edited the 7 Days weekend supplement of Yedioth Ahronoth. Served as Netanyahu’s media adviser. These are the individual’s documented roles.",
+          "finding": "Nir Hefetz — Edited the 7 Days weekend supplement of Yedioth Ahronoth. Served as Netanyahu’s media adviser. These are the individual’s documented roles. Wrote a regular column for Yedioth Ahronoth, as documented by a contemporaneous profile.",
           "date": "2009-06–2017",
           "sources": [
-            "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+            "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+            "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
+          ]
+        }
+      }
+    },
+    {
+      "id": "YeshAtidFieldWhatsApp",
+      "name": "Yesh Atid · campaign activist WhatsApp groups",
+      "aliases": [
+        "יש עתיד",
+        "Yesh Atid campaign distribution"
+      ],
+      "medium": "Social publishing",
+      "cells": {
+        "ownership": {
+          "status": "verified",
+          "finding": "Yesh Atid identified the initial distribution list as groups of its own activists. The arrangements for other groups receiving forwarded items are unknown.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967",
+            "https://yeshatid.org.il/"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The party’s briefing and website did not document individual group-administrator appointments.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967",
+            "https://yeshatid.org.il/"
+          ]
+        },
+        "funding": {
+          "status": "no-record",
+          "finding": "The report provides no budget or payment for operating the 52-group network.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Lapid presented the election-day plan to activists and local headquarters leaders.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Under the announced plan, the operations room would check disputed claims, distribute its findings to activist groups and rely on activists to forward them. Actual deliveries were not measured.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "The operation was explicitly presented as a Yesh Atid campaign project. The party also links WhatsApp recruitment on its own site.",
+          "date": "2026-10-26",
+          "sources": [
+            "https://www.walla.co.il/news/politics/383958967",
+            "https://yeshatid.org.il/"
+          ]
+        }
+      }
+    },
+    {
+      "id": "YinonewsTelegram",
+      "name": "YINONEWS · Telegram",
+      "aliases": [
+        "yinonews",
+        "YINONEWS - ינון מגל"
+      ],
+      "medium": "Telegram broadcast channel",
+      "cells": {
+        "ownership": {
+          "status": "unresolved",
+          "finding": "The public record identifies the channel or group. A legal owner has not been established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://yinonews.co.il/",
+            "https://t.me/yinonews",
+            "https://t.me/yinonews/19980",
+            "https://t.me/yinonews/66276"
+          ]
+        },
+        "leadership": {
+          "status": "verified",
+          "finding": "Magal’s site calls it his official Telegram channel. The public description names a YINONEWS editorial team. Individual post authorship is not established.",
+          "date": "2024-06-14, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://yinonews.co.il/",
+            "https://t.me/yinonews",
+            "https://t.me/yinonews/19980",
+            "https://t.me/yinonews/66276"
+          ]
+        },
+        "contributors": {
+          "status": "verified",
+          "finding": "Public posts on the channel are dated below. Individual authorship is established only when the source credits the author.",
+          "date": "2024-06-14, 2026-12-09, 2026-12-10",
+          "sources": [
+            "https://yinonews.co.il/",
+            "https://t.me/yinonews",
+            "https://t.me/yinonews/19980",
+            "https://t.me/yinonews/66276"
+          ]
+        },
+        "appointments": {
+          "status": "no-record",
+          "finding": "The reviewed feed and organizational or news sources do not document a formal appointment process for these publishing roles.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://yinonews.co.il/",
+            "https://t.me/yinonews",
+            "https://t.me/yinonews/19980",
+            "https://t.me/yinonews/66276"
+          ]
+        },
+        "funding": {
+          "status": "unresolved",
+          "finding": "The reviewed sources do not establish a budget or specific party payment for this feed.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://t.me/yinonews"
+          ]
+        },
+        "political": {
+          "status": "verified",
+          "finding": "Magal was a Jewish Home MK from March 31 to December 3, 2015. No party control of YINONEWS was established.",
+          "date": "2026-12-10",
+          "sources": [
+            "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+            "https://yinonews.co.il/"
           ]
         }
       }
@@ -3417,19 +5033,23 @@
         },
         "contributors": {
           "status": "verified",
-          "finding": "Ofer Shelah — Was one of Ynet’s original columnists when it launched in 2000.",
+          "finding": "Ofer Shelah — Was one of Ynet’s original columnists when it launched in 2000. Published a signed exchange with President Reuven Rivlin on Ynet, drawn from his book of conversations.",
           "date": "2000-06",
           "sources": [
-            "https://www.globes.co.il/news/article.aspx?did=201459"
+            "https://www.globes.co.il/news/article.aspx?did=201459",
+            "https://www.ynet.co.il/articles/0,7340,L-5335027,00.html",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         },
         "political": {
           "status": "verified",
-          "finding": "Ofer Shelah — Was one of Ynet’s original columnists when it launched in 2000. Represented Yesh Atid in the Knesset from 2013 to 2020. These are the individual’s documented roles.",
+          "finding": "Ofer Shelah — Was one of Ynet’s original columnists when it launched in 2000. Represented Yesh Atid in the Knesset from 2013 to 2020. These are the individual’s documented roles. Published a signed exchange with President Reuven Rivlin on Ynet, drawn from his book of conversations.",
           "date": "2013-02-05–2020-12-29",
           "sources": [
             "https://www.globes.co.il/news/article.aspx?did=201459",
-            "https://en.wikipedia.org/wiki/Ofer_Shelah"
+            "https://en.wikipedia.org/wiki/Ofer_Shelah",
+            "https://www.ynet.co.il/articles/0,7340,L-5335027,00.html",
+            "https://www.ynet.co.il/news/article/s1bl1vbbgx"
           ]
         }
       }
@@ -3613,10 +5233,10 @@
     }
   ],
   "cellCounts": {
-    "verified": 258,
-    "unresolved": 34,
-    "no-record": 59,
-    "not-searched": 9
+    "verified": 331,
+    "unresolved": 67,
+    "no-record": 85,
+    "not-searched": 21
   },
   "registerScope": "These overlapping directories document the search boundary. A title can appear in more than one directory. A research candidate still needs the evidence specified in its record.",
   "registerGroups": [
@@ -19761,5 +21381,2439 @@
         "Jerusalem branch interview"
       ]
     }
-  ]
+  ],
+  "rosterCrosscheck": [
+    {
+      "title": "Newsroom search · 60 outlets and 1,077 roster records",
+      "finding": "All role entries were compared with the available source set for every outlet in the starting map. Of 296 distinct URLs attempted, 261 supplied searchable text. Complete-name searches produced leads for 113 roster records. Follow-up documented media roles for Haim Har-Zahav, Yitzhak Yosef and David Yosef. Short mastheads, titles mentioned in articles, and inaccessible archives limit this search.",
+      "date": "December 10, 2026",
+      "sources": [
+        "https://github.com/dehyde/israeli-polarity/blob/8029449/data/map.json",
+        "https://www.inn.co.il/news/465678",
+        "https://www.ynet.co.il/news/article/hjhfvv4dgx",
+        "https://www.93fm.co.il/radio/643462/"
+      ]
+    },
+    {
+      "title": "Existing people · historical relationship paths",
+      "finding": "Twelve roster entries matched 11 of the 106 people in the starting map. Eight of those people had 19 documented relationships with another named person. Following the other person’s documented outlet roles yielded 23 two-step paths in the historical archive. Each step has its own date and source. For example, Netanyahu’s adviser Nir Hefetz had earlier edited the 7 Days supplement of Yedioth Ahronoth.",
+      "date": "Comparison with map revision 8029449, across all dates",
+      "sources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_person/kns_person.csv",
+        "https://production.oknesset.org/pipelines/data/members/kns_mksitecode/kns_mksitecode.csv",
+        "https://github.com/dehyde/israeli-polarity/blob/8029449/data/map.json",
+        "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+        "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5"
+      ]
+    },
+    {
+      "title": "Digital publishers and administrators · 23 existing listings",
+      "finding": "The comparison covered four Facebook groups, two Facebook pages, four WhatsApp channels, nine Telegram channels and four digital publishers, with 32 public source pages examined. It found newsroom work and personal WhatsApp publishing. It did not establish that a roster-listed person administered one of the 23 original listings. A contributor credit, a guest appearance and a group administrator have different responsibilities.",
+      "date": "December 10, 2026",
+      "sources": [
+        "https://13tv.co.il/item/mood/vacation-in-israel/tourism-news/b13yh-903738139/",
+        "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+        "https://www.ha-makom.co.il/about-us",
+        "https://politicallycorret.co.il/author/avirama-golan/",
+        "https://yayafink.co.il/"
+      ]
+    },
+    {
+      "title": "Family, staff and professional relationships",
+      "finding": "A second text search compared roster names with the sources already used for family, adviser and professional links. Of 51 source URLs, 34 supplied sufficient searchable text. Co-mentions were treated as leads. Named advisers such as Yoaz Hendel and Yair Fink have separately documented staff appointments and media roles.",
+      "date": "December 10, 2026",
+      "sources": [
+        "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+        "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html"
+      ]
+    }
+  ],
+  "rosterSourceLedger": [
+    {
+      "id": "Magazine972",
+      "name": "+972 Magazine",
+      "read": 4,
+      "attempted": 6,
+      "sources": [
+        {
+          "url": "https://www.972mag.com/about/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%2B972_Magazine",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%2B972_מגזין",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.972citizenjournalism.org/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.972citizenjournalism.org/en/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.972mag.com/how-we-are-funded/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Radio103",
+      "name": "103FM",
+      "read": 8,
+      "attempted": 12,
+      "sources": [
+        {
+          "url": "https://103fm.maariv.co.il/programs/media.aspx?ZrqvnVq=KHMFFF&c41t4nzVQ=FJF",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/politics/Article-620458",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/752.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://103fm.maariv.co.il/broadcasters/",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/%D7%99%D7%A0%D7%95%D7%9F-%D7%9E%D7%92%D7%9C-%D7%91%D7%9F-%D7%9B%D7%A1%D7%A4%D7%99%D7%AA.aspx",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/אראל-סגל.aspx",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://103fm.maariv.co.il/program/ינון-מגל-בן-כספית.aspx",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_103fm",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000281142",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001330431",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ice.co.il/research/news/article/1076966",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "AlIttihad",
+      "name": "Al-Ittihad",
+      "read": 5,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://alittihad44.com/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C_%D7%97%D7%91%D7%99%D7%91%D7%99",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=120",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://zoha.org.il/112113/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=17560",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "AmitSegalTelegram",
+      "name": "Amit Segal · Telegram",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://amitsegal.co.il/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://t.me/amitsegal",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "AmitSegalWhatsApp",
+      "name": "Amit Segal · WhatsApp Channel",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://amitsegal.co.il/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.whatsapp.com/channel/0029VaK2DLJEgGfPSYhs4u1Y",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Arutz",
+      "name": "Arutz Sheva / Israel National News · website",
+      "read": 4,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://www.the7eye.org.il/84534",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2013/11/yaakov-katz13102013.jpg",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_ערוץ_7",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.inn.co.il/terms",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.the7eye.org.il/294968",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "ArutzRadio",
+      "name": "Arutz Sheva · historical radio station",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.inn.co.il/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hagai_Segal",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=733466",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Besheva",
+      "name": "B’Sheva",
+      "read": 4,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://www.the7eye.org.il/84534",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2013/11/yaakov-katz13102013.jpg",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ya'akov_Katz_(politician_born_1951)",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.inn.co.il/news/241694",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_בשבע",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Calcalist",
+      "name": "Calcalist",
+      "read": 5,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%A1%D7%98",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_כלכליסט",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.calcalist.co.il/local_news/article/s17egvk0bx",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.the7eye.org.il/189138",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Ch12",
+      "name": "Channel 12",
+      "read": 6,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://www.mako.co.il/news-channel12?subChannelId=84ca7da9b1af0a10VgnVCM100000700a10acRCRD&vcmid=9e9452ab4f322a10VgnVCM200000650a10acRCRD",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A9%D7%A0%D7%99%D7%94_%D7%9C%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%95%D7%A8%D7%93%D7%99%D7%95#%D7%A1%D7%A2%D7%99%D7%A3_7",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A9%D7%A0%D7%99%D7%94_%D7%9C%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%95%D7%A8%D7%93%D7%99%D7%95#%D7%A1%D7%A2%D7%99%D7%A3_67",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://amitsegal.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001277785",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/culture/tv/Article-935009",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.mako.co.il/news-team",
+          "status": "unavailable"
+        }
+      ]
+    },
+    {
+      "id": "Ch13",
+      "name": "Channel 13",
+      "read": 8,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001340565",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yulia_Shamalov-Berkovich",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/entertainment/article/s1udv9qh0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://13tv.co.il/item/entertainment/gav-hauma/season-10/episodes/bfpu0-1009400/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://13tv.co.il/item/entertainment/gav-hauma/season-11/episodes/q-tmi-2005401/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/1130118",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Ch14",
+      "name": "Channel 14",
+      "read": 8,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1191507-0//",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ice.co.il/positions/news/article/932085",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/inside-netanyahus-sprawling-media-machine-and-how-it-might-impact-the-elections-chaotic-aftermath/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yinon_Magal",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://allisrael.com/looking-for-new-wartime-spokeswoman-israeli-prime-ministers-office",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.calcalist.co.il/local_news/article/bymrf11zm1l",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001557477",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/placed-on-likuds-slate-pro-netanyahu-pundit-jacob-bardugo-amps-up-political-clout-to-11/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Ch9",
+      "name": "Channel 9",
+      "read": 7,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yulia_Shamalov-Berkovich",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ksenia_Svetlova",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-2859017,00.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Channel_9_(Israel)",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://web.archive.org/web/20150603022001/http://www.haaretz.com/print-edition/business/russian-tv-channel-in-talks-to-buy-stake-in-israel-plus-1.115060",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=539860",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.rashut2.org.il/media/1859/%D7%A2%D7%A8%D7%95%D7%A5-9.png",
+          "status": "no usable text"
+        }
+      ]
+    },
+    {
+      "id": "CTech",
+      "name": "CTech",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://blogs.timesofisrael.com/tech-leaders-james-spiro-journalist-ctech/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctech/articles/0,7340,L-3724377,00.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://z.calcalist.co.il/mvc/long/2018/OrganizationalStructure/About/Terms.html",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Davar",
+      "name": "Davar",
+      "read": 1,
+      "attempted": 1,
+      "sources": [
+        {
+          "url": "https://www.davar1.co.il/about/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "GaleiIsrael",
+      "name": "Galei Israel",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.gly.co.il",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharon_Gal",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Galatz",
+      "name": "Galei Tzahal",
+      "read": 6,
+      "attempted": 7,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uri_Orbach",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nachman_Shai",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.calcalist.co.il/local_news/article/skskcylmbe",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/8/20/2025-12-61683-49-2&fileName=6de1f77747e04de8872637c155dd3031&type=4",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%92%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Globes",
+      "name": "Globes",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%9C%D7%95%D7%91%D7%A1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2021/08/the-7th-eye-israel-media-ownership-map92021-web.pdf",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_גלובס",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Haaretz",
+      "name": "Haaretz",
+      "read": 9,
+      "attempted": 9,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniel_Ben-Simon",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nitzan_Horowitz",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gershom_Schocken",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%90%D7%A8%D7%A5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/881.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.themarker.com/misc/terms-of-use",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%94%D7%90%D7%A8%D7%A5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.newyorker.com/magazine/2011/02/28/the-dissenters",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "HaDerech",
+      "name": "HaDerech",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://www.kikar.co.il/haredim-news/240760",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5001270,00.html",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "HalaTV",
+      "name": "Hala TV",
+      "read": 3,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/?lq=H,1,0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.hala-tv.com/",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://www.rashut2.org.il/media/1858/%D7%9C%D7%90%D7%98%D7%99%D7%95%D7%99.png",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001018301",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Hamodia",
+      "name": "Hamodia",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.davar1.co.il/408030/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://forward.com/news/165737/ruth-lichtenstein/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%94%D7%9E%D7%95%D7%93%D7%99%D7%A2",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "IamShulmanFB",
+      "name": "I Am Shulman · civic Facebook group",
+      "read": 6,
+      "attempted": 6,
+      "sources": [
+        {
+          "url": "https://www.zman.co.il/107651/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.facebook.com/groups/ani.shulman/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5627589,00.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/1065.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.mako.co.il/news-israel-elections/election_2022/Article-a5b26f943f8d281027.htm",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/359263",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "i24",
+      "name": "i24NEWS",
+      "read": 5,
+      "attempted": 6,
+      "sources": [
+        {
+          "url": "https://www.i24news.tv/en/news/international/artc-i24news-4th-channel-set-to-launch-in-hebrew-sunday-evening",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/I24NEWS",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-836626",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/tech-group-led-by-wiz-ceo-acquires-channel-13-israel-deserves-an-independent-news-channel/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/I24NEWS",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.i24news.tv/he",
+          "status": "redirected to home"
+        }
+      ]
+    },
+    {
+      "id": "IH",
+      "name": "Israel Hayom",
+      "read": 15,
+      "attempted": 20,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.com/writer/galit-distel-atbaryan/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%99%D7%9C%D7%99_%D7%A2%D7%9E%D7%A8%D7%95%D7%A1%D7%99",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.israelhayom.com/2021/03/21/we-will-foster-unity/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.com/2022/06/12/how-to-kill-a-democracy/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.com/2022/06/21/the-generals-marvelous-adventure-in-doha/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/opinion/604699",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/news/politics/article/6163501",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/opinions/article/7279553",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/opinion/553077",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/opinion/625293",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boaz_Bismuth",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://oknesset.org/members/30835.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://web.archive.org/web/20190916232728id_/https://www.likud.org.il/images/beitdin/psakdin1382-17.pdf#page=3",
+          "status": "PDF with no searchable text"
+        },
+        {
+          "url": "https://web.archive.org/web/20260725210221id_/https://www.likud.org.il/images/beitdin/2026/%D7%A2%D7%AA%D7%99%D7%A8%D7%95%D7%AA_1998-26_1999-26_2000-26_%D7%A4%D7%A1%D7%A7_%D7%93%D7%99%D7%9F_%D7%A1%D7%95%D7%A4%D7%99_%D7%9E%D7%99%D7%95%D7%9D_15.7.26_%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf#page=7",
+          "status": "document requires separate extraction"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%99%D7%95%D7%9D",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/writers",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.israelhayom.com/2020/02/05/the-right-is-about-to-miss-the-opportunity-of-a-lifetime/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.com/writer/caroline-b-glick/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.com/writer/dr-miriam-adelson/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Kan11",
+      "name": "Kan 11",
+      "read": 5,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%90%D7%91%D7%9F-%D7%A1%D7%A2%D7%A8",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kan.org.il/lobby/kan11/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "KanMoreshet",
+      "name": "Kan Moreshet",
+      "read": 7,
+      "attempted": 7,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.inn.co.il/news/661803",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/1050736",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-moreshet/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kikar.co.il/journalism/397783",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "KanReka",
+      "name": "Kan REKA",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-reka/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "KanBet",
+      "name": "Kan Reshet Bet",
+      "read": 9,
+      "attempted": 11,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%99_%D7%99%D7%97%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001214920",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/article/508681",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan-news/politic/229664/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan/kan-b/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kan.org.il/content/kan/podcasts/p-8820/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kikar.co.il/peoples/sea7bp",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/israel/Article-897010",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "KolBarama",
+      "name": "Kol Barama",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://kol-barama.co.il/show/%d7%94%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%94-%d7%94%d7%9e%d7%a8%d7%9b%d7%96%d7%99%d7%aa/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://kol-barama.co.il/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "KolChai",
+      "name": "Kol Chai",
+      "read": 6,
+      "attempted": 6,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/754.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001343032",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.inn.co.il/news/88069",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.the7eye.org.il/18073",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "LocalCall",
+      "name": "Local Call (Sikha Mekomit)",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.mekomit.co.il/about/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.972citizenjournalism.org/en/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.972mag.com/how-we-are-funded/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://justvision.org/localcall",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Maariv",
+      "name": "Maariv",
+      "read": 9,
+      "attempted": 12,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caroline_Glick",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%9C%D7%A4%D7%99%D7%93",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://jewishvirtuallibrary.org/tzipi-hotovely",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.walla.co.il/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-eli-azur-buying-walla-from-bezeq-1001342782",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%9E%D7%A2%D7%A8%D7%99%D7%91",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/journalists",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/journalists/Article-672153",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/journalists/michael-kleiner-5904",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.maariv.co.il/news/opinions/article-1395210",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Makan33",
+      "name": "Makan 33",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.makan.org.il/lobby-makan/mtv/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "MakanRadio",
+      "name": "Makan Radio",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/tv/article/13018175",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99#%D7%A1%D7%A2%D7%99%D7%A3_47",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001542816",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.makan.org.il/content/makan/mradio/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "MakorRishon",
+      "name": "Makor Rishon",
+      "read": 7,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caroline_Glick",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/caroline-b-glick",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.inn.co.il/news/489865",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000952988",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A7%D7%95%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%9E%D7%A7%D7%95%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.makorrishon.co.il/writer/73539",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.the7eye.org.il/263175",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Mida",
+      "name": "Mida",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mida_(website)",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://mida.org.il/about-mida/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%9F_%D7%91%D7%A8%D7%A5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_מידה",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Mishpacha",
+      "name": "Mishpacha",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%90%D7%99%D7%99%D7%9B%D7%9C%D7%A8",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/754.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://mishpacha.com/about/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://mishpacha.com/about-us/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Mynet",
+      "name": "mynet",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://modiin.mynet.co.il/blogs/article/m_316871",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.mynet.co.il/article/behzg4vh4",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001525874",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.mynet.co.il/article/r1luag1oizg",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "NewsRuIL",
+      "name": "NEWSru.co.il",
+      "read": 1,
+      "attempted": 1,
+      "sources": [
+        {
+          "url": "https://www.newsru.co.il/info/team",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Panet",
+      "name": "Panet",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://panet.com/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.walla.co.il/news/politics/3384301",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Panorama",
+      "name": "Panorama weekly",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001418665",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://panet.com/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://cdn.the7eye.org.il/uploads/2018/07/panorama2021-513633560.pdf",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://panet.com/story/4317637",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Ashams",
+      "name": "Radio Ashams",
+      "read": 4,
+      "attempted": 6,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://ashams.com/author/2525-زهير-بهلول",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Zouheir_Bahloul",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.rashut2.org.il/media/2173/shams.png",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://ashams.com/article/432366",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ice.co.il/media/news/article/758694",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "RadioHaifa",
+      "name": "Radio Haifa",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharon_Gal",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.1075.fm/shows/%D7%A9%D7%A8%D7%95%D7%9F-%D7%92%D7%9C",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "RadioNas",
+      "name": "Radio Nas",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://www.rashut2.org.il/%D7%92%D7%95%D7%A4%D7%99-%D7%94%D7%A9%D7%99%D7%93%D7%95%D7%A8/%D7%A8%D7%93%D7%99%D7%95-%D7%90%D7%96%D7%95%D7%A8%D7%99/?lq=H,1,1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.nasradio.fm/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Shakuf",
+      "name": "Shakuf",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://shakuf.co.il/team",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://shakuf.co.il/nopolitics",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://shakuf.co.il/terms",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "HottestPlace",
+      "name": "The Hottest Place in Hell",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://www.ha-makom.co.il/about-us",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ha-makom.co.il/about/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "JPost",
+      "name": "The Jerusalem Post",
+      "read": 25,
+      "attempted": 28,
+      "sources": [
+        {
+          "url": "https://www.jpost.com/author/caroline-b-glick",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/yohanan-plesner",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/yair-lapid",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-761886",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/the-knesset-needs-an-aliyah-committee-opinion-682179",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-823551",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-840742",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/column-one-do-election-results-matter-in-israel-575663",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/column-one-the-next-stop-on-my-zionist-journey-576312",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/landedpages/aboutus.aspx",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yohanan_Plesner",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-court-approves-maariv-sale-to-jerusalem-post-1000930058",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/ג%27רוזלם_פוסט",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/dov-lipman",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/gilad-sharon",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/author/mark-regev",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/israel-hamas-war/article-798257",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-780926",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/jpost-tech/writers",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/amid-protests-israel-needs-a-full-time-police-commissioner-637762",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-727976",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-780862",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-823764",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-857792",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-902641",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-912425",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/the-likud-is-a-party-in-paralysis-running-scared-645878",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/writers/david-horovitz/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "SeventhEye",
+      "name": "The Seventh Eye",
+      "read": 2,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://shakuf.co.il/team",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.the7eye.org.il/about",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "TimesIL",
+      "name": "The Times of Israel",
+      "read": 20,
+      "attempted": 20,
+      "sources": [
+        {
+          "url": "https://blogs.timesofisrael.com/author/yair-lapid/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/watch-without-secular-jews-there-would-be-no-israel-and-no-jews/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/the-power-of-kindness-a-wartime-message/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/i-grew-up-in-a-divided-jerusalem-id-like-to-live-in-a-shared-one/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/this-drive-toward-absolute-power-must-be-stopped/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/about/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/878.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://democrats.org.il/institutions/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://havoda.org.il/wp-content/uploads/2022/08/%D7%95%D7%A2%D7%93%D7%AA-%D7%97%D7%95%D7%A7%D7%94-10.01.2022.pdf#page=5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/author/dov-lipman/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/iran-declared-war-on-israel-long-ago-now-it-is-facing-the-consequences/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/its-not-about-me-its-about-us/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/only-the-center-can-hold-democracy-and-the-battle-of-ideas/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/so-now-were-not-allowed-to-eliminate-terrorists/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/the-deep-democratic-instinct-of-patriotic-israelis/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/the-netanyahu-failure-a-lockdown-instead-of-a-plan/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/this-is-your-country-and-we-will-not-let-the-violence-win/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/three-questions-for-the-global-far-left/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/what-makes-countries-successful/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/yitzhak-rabins-true-legacy-is-trust/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "TheMarker",
+      "name": "TheMarker",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/TheMarker",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_TheMarker",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001541101",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.themarker.com/misc/terms-of-use",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "VestyPrint",
+      "name": "Vesti newspaper (print, closed 2018)",
+      "read": 3,
+      "attempted": 3,
+      "sources": [
+        {
+          "url": "https://b.walla.co.il/item/2795899",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.davar1.co.il/168812/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001415344",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Vesty",
+      "name": "Vesty (Russian-language website)",
+      "read": 4,
+      "attempted": 4,
+      "sources": [
+        {
+          "url": "https://www.vesty.co.il/main/article/syjkh0pxxg",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.vesty.co.il/main/article/7ke7pjfao",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.vesty.co.il/main",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.vesty.co.il/main/article/bkozlj5sj",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Walla",
+      "name": "Walla",
+      "read": 7,
+      "attempted": 7,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yinon_Magal",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.walla.co.il/about",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/veteran-journalist-to-try-for-knesset-with-jewish-home/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_וואלה!",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1000937353",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/netanyahu-trial-day-four-former-walla-chief-to-throw-out-more-surprises-664879",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.timesofisrael.com/bezeq-ex-owner-elovitch-indicted-in-case-that-led-to-probe-against-netanyahu/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Yated",
+      "name": "Yated Ne'eman",
+      "read": 1,
+      "attempted": 2,
+      "sources": [
+        {
+          "url": "https://www.davar1.co.il/408030/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%99%D7%AA%D7%93_%D7%A0%D7%90%D7%9E%D7%9F",
+          "status": "unavailable"
+        }
+      ]
+    },
+    {
+      "id": "Yedioth",
+      "name": "Yedioth Ahronoth",
+      "read": 6,
+      "attempted": 9,
+      "sources": [
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A8_%D7%97%D7%A4%D7%A5",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yair_Lapid",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ofer_Shelah",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/BkfUPrj8P",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%9C%D7%94_%D7%A9%D7%99-%D7%95%D7%96%D7%90%D7%9F",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/%d7%90%d7%99%d7%96%d7%95%d7%a8-%d7%94%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%94%d7%9b%d7%99%d7%a8%d7%95-%d7%90%d7%aa-%d7%94%d7%99%d7%9c%d7%94-%d7%a9%d7%99-%d7%95%d7%96%d7%90%d7%9f-%d7%93%d7%95/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.walla.co.il/entertainment/ontheagenda/3584703",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A1%D7%92%D7%9C_%D7%99%D7%93%D7%99%D7%A2%D7%95%D7%AA_%D7%90%D7%97%D7%A8%D7%95%D7%A0%D7%95%D7%AA",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynetnews.com/articles/0,7340,L-3028645,00.html",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Ynet",
+      "name": "Ynet",
+      "read": 5,
+      "attempted": 8,
+      "sources": [
+        {
+          "url": "https://www.vesty.co.il/main/article/7ke7pjfao",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ofer_Shelah",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://www.walla.co.il/entertainment/ontheagenda/3584703",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=201459",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/Ynet",
+          "status": "unavailable"
+        },
+        {
+          "url": "https://he.wikipedia.org/wiki/קטגוריה:סגל_ynet",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-3316510,00.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/ourteam",
+          "status": "unavailable"
+        }
+      ]
+    },
+    {
+      "id": "YomLeYom",
+      "name": "Yom LeYom",
+      "read": 5,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://www.kikar.co.il/haredim-news/240760",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.kikar.co.il/journalism/242260",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.bhol.co.il/news/823956",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5010362,00.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/25.html",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "Zman",
+      "name": "Zman Yisrael",
+      "read": 1,
+      "attempted": 1,
+      "sources": [
+        {
+          "url": "https://www.zman.co.il/about/",
+          "status": "retrieved"
+        }
+      ]
+    },
+    {
+      "id": "ZoHaDerekh",
+      "name": "Zo HaDerekh",
+      "read": 4,
+      "attempted": 5,
+      "sources": [
+        {
+          "url": "https://zoha.org.il/about-us/",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://oknesset.org/members/31.html",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://maki.org.il/?p=88190",
+          "status": "no usable text"
+        },
+        {
+          "url": "https://maki.org.il/en/?p=26460",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://zoha.org.il/author/אפרים-דוידי/",
+          "status": "retrieved"
+        }
+      ]
+    }
+  ],
+  "workbookReview": {
+    "summary": "The workbook contains 1,077 role records across 33 parties and groups, with 1,052 distinct name strings. The comparison used the 60 outlets, 23 social and digital listings, and 106 named people in the map at the start of the review. These sets overlap. An initial media-directory search returned 13 exact-name candidates. Six identities had corroborating evidence, and seven possible matches were withheld. Additional public records supplied the dated cases below. An electoral record and a byline can identify different people with the same name. Ordinary members and private messaging networks are only visible where public records identify them.",
+    "rows": [
+      {
+        "title": "Uzi Baram · party executive and Israel Hayom contributor",
+        "finding": "The party executive minutes and directory identify the former minister. The 2023 article names him as a contributor and credits his section. The affiliation and article are separately dated.",
+        "date": "2023–2026; earlier opinion in 2012",
+        "sources": [
+          "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf",
+          "https://democrats.org.il/institutions/",
+          "https://www.israelhayom.co.il/news/local/article/13621474",
+          "https://www.israelhayom.co.il/opinion/16843"
+        ]
+      },
+      {
+        "title": "Haim Shorer · Mapai and the original Davar",
+        "finding": "The Golda Meir Memorial Institute identifies the joint party secretary. The publisher records his later editorial service. Both roles are historical.",
+        "date": "1930–1931; 1949–1966",
+        "sources": [
+          "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content",
+          "https://www.davar1.co.il/about/"
+        ]
+      },
+      {
+        "title": "Jafar Farah · Maki and Al-Ittihad",
+        "finding": "The 29th congress election report names Farah. The outlet identifies his signed work in its author archive.",
+        "date": "February and August 2026",
+        "sources": [
+          "https://maki.org.il/?p=88190",
+          "https://alittihad44.com/writer/297313",
+          "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-08-16-6gzqjd"
+        ]
+      },
+      {
+        "title": "Avirama Golan · historical Meretz candidacy and media work",
+        "finding": "Ynet identified the journalist by profession on the 2015 Meretz slate. Her later Israel Hayom byline documents an outlet contribution. The 2024 Labor delegate with a matching name remains an unresolved identity.",
+        "date": "2015 candidacy; 2024 essay",
+        "sources": [
+          "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+          "https://www.israelhayom.co.il/culture/books/article/15546562",
+          "https://www.the7eye.org.il/30402",
+          "https://b.walla.co.il/item/2532501"
+        ]
+      },
+      {
+        "title": "Yoaz Hendel · party leader, media contributor and former adviser",
+        "finding": "Hendel’s political leadership and outlet work are separately dated. A contemporary appointment report also identifies his historical communications advisory role for Benjamin Netanyahu.",
+        "date": "2011–2012 advisory role; 2026 party and outlet records",
+        "sources": [
+          "https://www.ynet.co.il/news/article/s1bl1vbbgx",
+          "https://www.jpost.com/opinion/article-750405",
+          "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336"
+        ]
+      },
+      {
+        "title": "Yair Lapid · Yesh Atid chair and signed commentary",
+        "finding": "Walla identifies Lapid as party chair on September 5. The Jerusalem Post published his signed opinion on October 23.",
+        "date": "September–October 2026",
+        "sources": [
+          "https://www.walla.co.il/news/israel/3865742",
+          "https://yeshatid.org.il/members/yair-lapid",
+          "https://www.jpost.com/opinion/article-912425"
+        ]
+      },
+      {
+        "title": "Merav Michaeli · Labor chair",
+        "finding": "Merav Michaeli was elected Labor chair in 2021 and re-elected in 2022. Her term ended in May 2024. Signed Times of Israel community video commentary on July 4, 2017; contributor description also identifies past journalism and broadcasting.",
+        "date": "2021-01-24–2024-05-28",
+        "sources": [
+          "https://en.idi.org.il/articles/39344",
+          "https://blogs.timesofisrael.com/watch-without-secular-jews-there-would-be-no-israel-and-no-jews/",
+          "https://en.wikipedia.org/wiki/Merav_Michaeli"
+        ]
+      },
+      {
+        "title": "Shelly Yachimovich · Labor chair",
+        "finding": "Shelly Yachimovich won the Labor chair election in 2011. Isaac Herzog defeated her in 2013. Interview and statement on February 9, 2022 announcing her impending departure from the show with Yigal Guetta.",
+        "date": "2011–2013",
+        "sources": [
+          "https://en.idi.org.il/articles/39344",
+          "https://www.maariv.co.il/culture/article-897010",
+          "https://en.wikipedia.org/wiki/Shelly_Yachimovich"
+        ]
+      },
+      {
+        "title": "Haim Har-Zahav · Labor candidacy and newsroom roles",
+        "finding": "Har-Zahav announced a Labor primary run in 2021. The Hottest Place credits his editing, and contemporaneous reporting identifies him as a deputy editor of News 13 in 2025.",
+        "date": "2017, 2021 and 2025",
+        "sources": [
+          "https://www.inn.co.il/news/465678",
+          "https://www.ha-makom.co.il/about-us",
+          "https://www.the7eye.org.il/556492",
+          "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%94%D7%A8-%D7%96%D7%94%D7%91"
+        ]
+      },
+      {
+        "title": "Avirama Golan · Politically Corret contributor",
+        "finding": "The two publication dates refer to versions of one signed memoir. In it Golan recalls moving from the Davar newspaper to Haaretz in 1991.",
+        "date": "1991 career move, December 2020 and January 2021 publications",
+        "sources": [
+          "https://politicallycorret.co.il/special-press-aviramagolan/",
+          "https://politicallycorret.co.il/special-press-avirama/",
+          "https://politicallycorret.co.il/author/avirama-golan/"
+        ]
+      },
+      {
+        "title": "Yitzhak Yosef · Shas council and Kan Moreshet",
+        "finding": "Kan Moreshet credits Yitzhak Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2026-08-20.",
+        "date": "2026-08-20 and 2026-12-05",
+        "sources": [
+          "https://www.ynet.co.il/news/article/hjhfvv4dgx",
+          "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/"
+        ]
+      },
+      {
+        "title": "David Yosef · Shas council and Kol Barama",
+        "finding": "Kol Barama credits David Yosef for a recurring religious lesson. He was identified as a Shas Council of Torah Sages member on 2020-10-22.",
+        "date": "2020-10-22 and 2026-12-10",
+        "sources": [
+          "https://www.93fm.co.il/radio/643462/",
+          "https://kol-barama.co.il/show/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8-%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%A8%D7%9F-%D7%94%D7%A8%D7%90%D7%A9%D7%9C/"
+        ]
+      },
+      {
+        "title": "Yair (Yaya) Fink · Labor candidacy, staff work and WhatsApp updates",
+        "finding": "A June 2019 account identifies the Labor candidate and former chief of staff to Shelly Yachimovich. His website links the WhatsApp group network. The 2024 Labor delegate roster lists Yair Fink in the northern district and provides no individual identifier.",
+        "date": "2019 candidacy, 2024 roster and December 2026 public group link",
+        "sources": [
+          "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html",
+          "https://www.labor.org.il/downloads/veida11/labor-org-il_veida11-electors-elected-270624.xlsx",
+          "https://yayafink.co.il/about-me/",
+          "https://yayafink.co.il/"
+        ]
+      }
+    ]
+  },
+  "messagingInvestigation": {
+    "rows": [
+      {
+        "title": "Melukadim News · operators, customers and audience",
+        "finding": "Avi Rabina describes founding the first group with Haim Benedict in 2018 and running a private business. In August 2025 he estimated about 100,000 people across WhatsApp groups. September reporting described a WhatsApp and Telegram network of similar size. The totals have uncertain overlap. The public Telegram channel displayed 16.1K subscribers on December 10, 2026.",
+        "date": "2018; August–September 2025; December 10, 2026",
+        "sources": [
+          "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+          "https://t.me/s/melukadimnews"
+        ],
+        "mapId": "MelukadimNews"
+      },
+      {
+        "title": "Melukadim News · parliamentary purchases",
+        "finding": "Spending records show ₪214,254 from 27 Likud MKs’ public-contact budgets in the first half of 2025, including ₪19,824 from Boaz Bismuth’s budget. Tables in the public petition identify dates, amounts and suppliers. The election committee chair dismissed the petition about campaign disclosures without deciding its merits.",
+        "date": "2025–2026; ruling October 26, 2026",
+        "sources": [
+          "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+          "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+          "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchad-_-Decision.pdf"
+        ],
+        "mapId": "MelukadimNews"
+      },
+      {
+        "title": "Bitachon Shotef · a news channel and its discussion group",
+        "finding": "In three dated posts the Hebrew news channel invited readers to its own discussion group. On December 10, 2026, Telegram displayed 964 group members and 43,271 subscribers to the separate news channel. The figures describe different audiences and may overlap.",
+        "date": "June–August 2025 invitations; December 10, 2026 counters",
+        "sources": [
+          "https://t.me/BitachonShotefdyunim",
+          "https://t.me/NeWSnOw247",
+          "https://t.me/NeWSnOw247/110952",
+          "https://t.me/NeWSnOw247/113591",
+          "https://t.me/NeWSnOw247/115051"
+        ],
+        "mapId": "BitachonShotefDiscussion"
+      },
+      {
+        "title": "Yinonews · linked Telegram discussion group",
+        "finding": "The former MK’s news channel has an attached discussion group. The December 10 post inspected showed 75 comments at the time of review. Telegram documents that comments on a channel post also land in its linked discussion group. The group’s membership, moderators and number of distinct commenters were not established.",
+        "date": "December 10, 2026",
+        "sources": [
+          "https://t.me/s/yinonews",
+          "https://t.me/yinonews/66296",
+          "https://t.me/yinonews/66296?embed=1&discussion=1",
+          "https://core.telegram.org/api/discussion",
+          "https://telegram.org/blog/filters-anonymous-admins-comments"
+        ],
+        "mapId": "YinonewsTelegram"
+      },
+      {
+        "title": "Yaya Fink · WhatsApp update groups",
+        "finding": "His own website links a network of quiet groups. The public invitation identifies a numbered group. An audience count is unavailable.",
+        "date": "December 10, 2026",
+        "sources": [
+          "https://yayafink.co.il/",
+          "https://yayafink.co.il/about-me/"
+        ],
+        "mapId": "FinkWhatsApp"
+      },
+      {
+        "title": "The Democrats · local organizing groups",
+        "finding": "The party directory lists 80 distinct WhatsApp group links. The count describes public entry points. Member counts, open discussion and activity inside the groups were not verified.",
+        "date": "2026-12-10",
+        "sources": [
+          "https://democrats.org.il/local-headquarters/",
+          "https://democrats.org.il/"
+        ],
+        "mapId": "DemocratsLocalWhatsApp"
+      },
+      {
+        "title": "Yesh Atid · election activist distribution",
+        "finding": "Yair Lapid described a campaign plan to send fact checks to 52 activist WhatsApp groups. The published briefing documents the plan. No recipient count or delivery log was public.",
+        "date": "2026-10-26",
+        "sources": [
+          "https://www.walla.co.il/news/politics/383958967",
+          "https://yeshatid.org.il/"
+        ],
+        "mapId": "YeshAtidFieldWhatsApp"
+      },
+      {
+        "title": "Channel 9 · Russian-language Telegram discussion",
+        "finding": "Channel 9 links its Telegram feed from the newsroom website. The December 9 post inspected had two comments in its public discussion on December 10. This documents participation in a linked discussion group. The audience of the chat and the identities of its administrators remain unknown.",
+        "date": "December 10, 2026",
+        "sources": [
+          "https://www.9tv.co.il/",
+          "https://t.me/israel_9/146838",
+          "https://t.me/israel_9/146838?embed=1&discussion=1",
+          "https://core.telegram.org/api/discussion"
+        ],
+        "mapId": "Ch9"
+      },
+      {
+        "title": "Politically Corret · newsroom and Facebook Page",
+        "finding": "The publisher describes publishing across its website and Facebook Page. Golan’s signed articles document her contribution to the website. No personal Page-administration role is attributed to her.",
+        "date": "2020–2021 byline, publisher profile reviewed December 2026",
+        "sources": [
+          "https://politicallycorret.co.il/about/",
+          "https://politicallycorret.co.il/special-press-aviramagolan/",
+          "https://politicallycorret.co.il/special-press-avirama/"
+        ],
+        "mapId": "PoliticallyCorret"
+      },
+      {
+        "title": "Likud Tigers and Daniela Hermon’s groups",
+        "finding": "Calcalist interviewed Shai Johnny, who co-founded Likud Tigers with former Likud MK Osnat Mark. Johnny’s wider operation spanned dozens of groups. In the same report Daniela Hermon identifies herself as a Likud activist and describes founding her own network. The reporter counted its scale as nearly 100 groups with thousands of activists.",
+        "date": "September 30, 2025",
+        "sources": [
+          "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        ],
+        "mapId": "LikudTigersWA"
+      },
+      {
+        "title": "Likud regional outreach and the Bar Association election",
+        "finding": "The Seventh Eye recorded nine groups opened by Likud with roughly 1,400 joins in March 2023. In June, Ynet identified two Likud MKs, Avichai Buaron and Nissim Vaturi, as the main leaders of a separate campaign for the Bar Association election. No group audience was reported for that campaign.",
+        "date": "March 14 and June 15, 2023",
+        "sources": [
+          "https://www.the7eye.org.il/481258",
+          "https://www.ynet.co.il/news/article/ryz7knud2"
+        ],
+        "mapId": "LikudRegionalWA2023"
+      },
+      {
+        "title": "HaPargod · campaign-sponsored distribution",
+        "finding": "Ynet documented Bennett campaign poll distribution and interviewed editor Yaakov Katzburg. The network reported about 70,000 subscriptions. Katzburg separately said two other political approaches did not proceed.",
+        "date": "2026-06-05",
+        "sources": [
+          "https://www.ynet.co.il/news/article/yokra14790509",
+          "https://www.inn.co.il/news/709007",
+          "https://www.israelhayom.co.il/news/local/article/19453499"
+        ],
+        "mapId": "HaPargodWhatsApp"
+      },
+      {
+        "title": "HaMoked · political PR approaches",
+        "finding": "Yehoshua Rudnik described political PR representatives seeking particular framing. The network reported about 100,000 subscriptions. No named party payment to HaMoked was verified.",
+        "date": "2026-06-05",
+        "sources": [
+          "https://www.ynet.co.il/news/article/yokra14790509"
+        ],
+        "mapId": "HaMokedWhatsApp"
+      },
+      {
+        "title": "Standing Together · Jewish–Arab discussion and campaigning",
+        "finding": "+972 documented the movement using WhatsApp groups and phone banking for its anti-deportation campaign. JTA reporting republished by the Times of Israel described an internal Tel Aviv area group in which members discussed a public boycott call. The thousands in the 2018 report refers to banners, not subscribers. No party control or Arabic-party affiliation was established. The cited discussion was already described publicly; no private material was accessed.",
+        "date": "2018-04-09 campaign report; 2024-02-03 discussion report",
+        "sources": [
+          "https://www.972mag.com/the-new-jewish-arab-movement-that-plans-to-save-the-israeli-left/",
+          "https://www.timesofisrael.com/israeli-peace-group-standing-together-says-calls-to-boycott-its-work-are-infuriating/",
+          "https://www.standing-together.org/en"
+        ]
+      },
+      {
+        "title": "Kaplan Force · announcement feeds",
+        "finding": "The movement’s own site calls its WhatsApp groups and Telegram presence quiet spaces for updates on its activities. WhatsApp size is unknown. The 429 belongs only to the Telegram channel; protest attendance and WhatsApp membership are different measures.",
+        "date": "Public organizer pages checked 2026-12-10",
+        "sources": [
+          "https://www.kaplanforce.com/",
+          "https://t.me/TheKaplanForce"
+        ]
+      },
+      {
+        "title": "Bennett · visits to family and friends’ chats",
+        "finding": "Ynetnews reported that Bennett was joining family and friends’ WhatsApp groups to speak directly to potential supporters during the final day of campaigning. A visit is not ownership or administration. No chat identities, participation records or scale are asserted.",
+        "date": "2026-10-26",
+        "sources": [
+          "https://www.ynetnews.com/article/rjztupnngx"
+        ]
+      },
+      {
+        "title": "Expatriate organizers · voter mobilization",
+        "finding": "The Times of Israel reported activists organizing protests, hostage-related action and later election phone banking and voter travel through US-local groups. Separate diaspora domain. The article describes a heterogeneous movement and does not make UnXeptable or a single political party the operator of every chat.",
+        "date": "Organizing dating to the judicial-overhaul protests; report 2026-10-21",
+        "sources": [
+          "https://www.timesofisrael.com/israelis-flying-from-us-to-vote-leaning-on-network-built-during-judicial-overhaul-protests/"
+        ]
+      },
+      {
+        "title": "ZAP Magazine · Haredi news groups",
+        "finding": "A profile of the transition to the ZAP News app names the owner and describes the flagship WhatsApp news community separately from local information groups. Large community-news comparator. No named party owner, campaign payment or party-appointed operator was established.",
+        "date": "2026-04-08",
+        "sources": [
+          "https://www.bhol.co.il/news/1723880"
+        ]
+      },
+      {
+        "title": "Arab48 · Arabic Telegram news feed",
+        "finding": "The publisher links its own Telegram channel from its site and Arabic-language reporting. Audience language and a report about election campaigning supply no evidence of Hadash, Ra’am, Balad or other party ownership.",
+        "date": "Publisher link and public preview checked 2026-12-10",
+        "sources": [
+          "https://www.arab48.com/",
+          "https://www.arab48.com/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/2026/12/10/%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B6-%D8%B6%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+          "https://t.me/arab48official"
+        ]
+      },
+      {
+        "title": "Arabic political-party WhatsApp networks · unresolved",
+        "finding": "Reviewed the official bilingual Hadash site, Arabic local-press queries and an IDI analysis of young Arab voters. Hadash’s site links its Facebook presence; the reviewed items do not establish a named WhatsApp administrator, dated membership or number of groups for Hadash, Ra’am or Balad. Jewish–Arab civic organizing and a major Arabic public Telegram feed are documented separately.",
+        "date": "Public sources reviewed December 10, 2026",
+        "sources": [
+          "https://hadash.org.il/",
+          "https://www.idi.org.il/articles/27126",
+          "https://www.arab48.com/"
+        ]
+      },
+      {
+        "title": "The Shadow · Telegram",
+        "finding": "The Seventh Eye identifies this Hebrew-language feed as Eliasi’s own channel. Telegram displayed 287,855 channel subscribers on December 10, 2026. Ynet photographed and reported Eliasi signing an official Likud registration form on August 3, 2016. His 2022 post recalls that registration. Neither source dates an ongoing membership. Forwarding by Yair Netanyahu documents circulation only. Earlier published counts: 2024-01-24 · 306,000 subscribers (rounded, Hebrew press ranking, fifth place). 2026-06-29 · More than 300,000 subscribers at publication.",
+        "date": "2022-11-17, 2026-06-29, 2026-12-09",
+        "sources": [
+          "https://www.the7eye.org.il/588079",
+          "https://t.me/TheBigBadShadow/46976",
+          "https://t.me/TheBigBadShadow/190402",
+          "https://t.me/TheBigBadShadow",
+          "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+          "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html"
+        ],
+        "mapId": "ShadowTelegram"
+      },
+      {
+        "title": "YINONEWS · Telegram",
+        "finding": "Magal’s site calls it his official Telegram channel. The public description names a YINONEWS editorial team. Individual post authorship is not established. Telegram displayed 140,762 channel subscribers on December 10, 2026. Magal was a Jewish Home MK from March 31 to December 3, 2015. No party control of YINONEWS was established.",
+        "date": "2024-06-14, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://yinonews.co.il/",
+          "https://t.me/yinonews",
+          "https://t.me/yinonews/19980",
+          "https://t.me/yinonews/66276",
+          "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        ],
+        "mapId": "YinonewsTelegram"
+      },
+      {
+        "title": "Benjamin Netanyahu · Telegram",
+        "finding": "The verified feed identifies itself as the official channel of Benjamin Netanyahu, described as prime minister and Likud chair. Telegram displayed 59,023 channel subscribers on December 10, 2026. Netanyahu’s Likud affiliation is independently documented. His branded official communications and contributions on other people’s channels are different relationships.",
+        "date": "2020-12-28, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://t.me/bnetanyahu",
+          "https://t.me/bnetanyahu/1982",
+          "https://t.me/bnetanyahu/7619",
+          "https://oknesset.org/members/90.html"
+        ],
+        "mapId": "NetanyahuTelegram"
+      },
+      {
+        "title": "Itamar Ben-Gvir · Telegram",
+        "finding": "Telegram verifies the named account, which describes itself as the minister’s official feed. Telegram displayed 27,199 channel subscribers on December 10, 2026. IDI identifies him as Otzma Yehudit chair. Knesset records confirm faction and government spells. Neither source establishes ministry ownership of this personal channel.",
+        "date": "2022-07-22, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://t.me/bengvir",
+          "https://t.me/bengvir/1981",
+          "https://t.me/bengvir/7360",
+          "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        ],
+        "mapId": "BenGvirTelegram"
+      },
+      {
+        "title": "Moshe Feiglin · Telegram",
+        "finding": "Zehut’s site lists the channel among its and Feiglin’s official accounts. The verified account is named for Feiglin and explicitly recruits for Zehut’s campaign. Telegram displayed 10,979 channel subscribers on December 10, 2026. IDI identifies Feiglin as Zehut’s founder in 2015. The Times of Israel dates his joint run with Religious Zionism to September 1, 2026. The website identifies him as Zehut leader.",
+        "date": "2023-10-07, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://zehut.org.il/",
+          "https://t.me/m_feiglin",
+          "https://t.me/m_feiglin/1980",
+          "https://t.me/m_feiglin/4541",
+          "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+          "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+          "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        ],
+        "mapId": "FeiglinTelegram"
+      },
+      {
+        "title": "Yair Netanyahu · Telegram",
+        "finding": "The Seventh Eye analyzed output on Yair Netanyahu’s channel. The native verified account names him. Telegram displayed 14,385 channel subscribers on December 10, 2026. The Seventh Eye separately documents the father–son relationship and the son’s re-publication of posts originating on Eliasi’s channel. Reposting does not establish operation of that channel. No formal party enrollment claimed.",
+        "date": "2023-11-05, 2026-11-01, 2026-12-10",
+        "sources": [
+          "https://www.the7eye.org.il/501433",
+          "https://t.me/yairnetan",
+          "https://t.me/yairnetan/14823",
+          "https://www.the7eye.org.il/588079"
+        ],
+        "mapId": "YairNetanyahuTelegram"
+      },
+      {
+        "title": "Amit Segal · Telegram",
+        "finding": "Personal news channel of a named journalist; the existing graph record is retained. Telegram displayed 372,531 channel subscribers on December 10, 2026. No formal party enrollment or management of this channel by a party was established in this pass. Earlier published counts: 2024-01-24 · 224,000 subscribers, rounded, ninth place.",
+        "date": "2024-01-24, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+          "https://amitsegal.co.il/",
+          "https://t.me/amitsegal/68348",
+          "https://t.me/amitsegal"
+        ],
+        "mapId": "AmitSegalTelegram"
+      },
+      {
+        "title": "Daniel Amram Uncensored · Telegram",
+        "finding": "Independent Hebrew-language news and commentary feed. Geektime documented published advertising rates in 2024. Telegram displayed 649,573 channel subscribers on December 10, 2026. No formal party role or party management established in this review. Earlier published counts: 2024-01-24 · 351,000 subscribers, rounded, third place. 2024-05-27 · 380,000 followers, rounded.",
+        "date": "2024-01-24, 2024-05-27, 2026-12-09",
+        "sources": [
+          "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+          "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+          "https://t.me/danielamram3/44195",
+          "https://t.me/Danielamram3"
+        ],
+        "mapId": "AmramTelegram"
+      },
+      {
+        "title": "Standing Together · Telegram",
+        "finding": "The Hebrew/Arabic movement’s site identifies this account. Telegram displayed 776 channel subscribers on December 10, 2026. Civic movement communications. The linked website does not identify a party as the channel’s operator.",
+        "date": "2024-01-29, 2026-11-17, 2026-12-10",
+        "sources": [
+          "https://www.standing-together.org",
+          "https://t.me/standingtogether/1125",
+          "https://t.me/standingtogether/1145",
+          "https://t.me/standingtogether"
+        ],
+        "mapId": "StandingTogetherTelegram"
+      },
+      {
+        "title": "Kaplan Force · Telegram",
+        "finding": "The protest organization links this feed for one-way movement updates. Telegram identifies its audience as subscribers, even though the organization’s Hebrew link calls it a quiet group. Telegram displayed 429 channel subscribers on December 10, 2026. This is the protest organization’s channel. No specific party operator or named private administrator was established.",
+        "date": "2026-07-20, 2026-12-09, 2026-12-10",
+        "sources": [
+          "https://kaplanforce.com/",
+          "https://t.me/TheKaplanForce/261",
+          "https://t.me/TheKaplanForce/280",
+          "https://t.me/TheKaplanForce"
+        ],
+        "mapId": "KaplanForceTelegram"
+      },
+      {
+        "title": "Security news updates · @israelnewsi",
+        "finding": "Small independent Hebrew news feed with a reciprocal link to its discussion group. The original post also separates the link to the news channel from the link to discussion. Telegram displayed 10 channel subscribers on December 10, 2026. No named publisher, political operator or party tie verified. This handle has no demonstrated connection to the similarly titled high-reach feed in Kipa’s ranking.",
+        "date": "2024-11-14, 2026-11-30, 2026-12-10",
+        "sources": [
+          "https://t.me/israelnewsi",
+          "https://t.me/israelnewsi/106",
+          "https://t.me/israelnewsi/8235",
+          "https://t.me/israelnews_chat"
+        ],
+        "mapId": "SecurityNewsSmallTelegram"
+      },
+      {
+        "title": "Security news discussion · @israelnews_chat",
+        "finding": "The original channel’s dated post solicits discussion in this separate, publicly listed group; the group directs readers back to the channel. Telegram shows members. Legal ownership, individual posting frequency and administrator identities were not determined. Telegram displayed 6 group members on December 10, 2026. No verified participation or administration by a politician or party. Neither channel subscribers nor group members are assumed to be the same people.",
+        "date": "2024-11-14, 2026-12-10",
+        "sources": [
+          "https://t.me/israelnews_chat",
+          "https://t.me/israelnewsi/106",
+          "https://t.me/israelnewsi"
+        ],
+        "mapId": "SecurityNewsDiscussionTelegram"
+      },
+      {
+        "title": "Discussion groups and broadcast audiences",
+        "finding": "Two Hebrew news publishers linked their discussion groups in dated posts. Telegram showed 964 members for Bitachon Shotef and six for @israelnews_chat. Individual group administrators and their party affiliations were not established. A third case, Yinonews, has an active public discussion attached to its broadcast channel. The size of that discussion remains unknown. Subscribers, group members and comments on a post measure different things.",
+        "date": "November 2024 invitation and December 2026 public review",
+        "sources": [
+          "https://t.me/BitachonShotefdyunim",
+          "https://t.me/NeWSnOw247/115051",
+          "https://t.me/israelnews_chat",
+          "https://t.me/israelnewsi/106",
+          "https://t.me/yinonews/66296?embed=1&discussion=1",
+          "https://telegram.org/blog/filters-anonymous-admins-comments"
+        ],
+        "mapId": "BitachonShotefDiscussion"
+      }
+    ],
+    "date": "2026-12-10"
+  }
 }

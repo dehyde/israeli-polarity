@@ -4087,7 +4087,18 @@
       "na": true,
       "audience": null,
       "servicePeriods": [],
-      "placementPeriods": []
+      "placementPeriods": [],
+      "linkedDiscussion": {
+        "title": "Channel 9 · Russian-language Telegram discussion",
+        "finding": "Channel 9 links its Telegram feed from the newsroom website. The December 9 post inspected had two comments in its public discussion on December 10. This documents participation in a linked discussion group. The audience of the chat and the identities of its administrators remain unknown.",
+        "date": "December 10, 2026",
+        "sources": [
+          "https://www.9tv.co.il/",
+          "https://t.me/israel_9/146838",
+          "https://t.me/israel_9/146838?embed=1&discussion=1",
+          "https://core.telegram.org/api/discussion"
+        ]
+      }
     },
     {
       "id": "IH",
@@ -9033,20 +9044,21 @@
       "y": 0.13,
       "ring": null,
       "na": false,
-      "metric": "372 529 subscribers · 2026-12-10",
+      "metric": "372,531 channel subscribers · 2026-12-10",
       "audience": {
-        "value": 372529,
+        "value": 372531,
         "medium": "Telegram",
         "source": "https://t.me/amitsegal",
-        "unit": "Telegram subscribers",
+        "unit": "Telegram channel subscribers",
         "period": "2026-12-10",
-        "population": "Accounts subscribed to this public channel; no geographic restriction established.",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
         "estimate": false,
-        "excerpt": "372 529 subscribers"
+        "excerpt": "372,531 subscribers"
       },
-      "audienceNote": "Platform-reported Telegram subscribers observed December 10, 2026. Users may subscribe to multiple feeds.",
+      "audienceNote": "Telegram displayed this count on December 10, 2026. 2024-01-24 · 224,000 subscribers, rounded, ninth place.",
       "servicePeriods": [],
-      "placementPeriods": []
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel"
     },
     {
       "id": "AmitSegalWhatsApp",
@@ -9272,6 +9284,1573 @@
         }
       ],
       "placementContext": "p_likud"
+    },
+    {
+      "id": "uzi_baram",
+      "name": "Uzi Baram",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "The Democrats’ institutions page lists Baram among the approved members of the party executive.",
+      "placementSource": "https://democrats.org.il/institutions/",
+      "placementPeriods": [
+        {
+          "from": "2025-11-16",
+          "to": "2025-11-16",
+          "label": "Listed in the board-member column in executive minutes archived by the Democrats on Labor letterhead.",
+          "src": "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf",
+          "camp": "L"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "The Democrats’ institutions page lists Baram among the approved members of the party executive.",
+          "src": "https://democrats.org.il/institutions/",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "1977-06-13",
+          "to": "1981-07-20",
+          "label": "MK, Knesset 9",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1981-07-20",
+          "to": "1984-08-13",
+          "label": "MK, Knesset 10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1984-08-13",
+          "to": "1988-11-21",
+          "label": "MK, Knesset 11",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1988-11-21",
+          "to": "1992-07-13",
+          "label": "MK, Knesset 12",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1996-06-17",
+          "label": "MK, Knesset 13",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1992-07-13",
+          "to": "1995-11-22",
+          "label": "Minister in government 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1995-02-27",
+          "to": "1995-06-19",
+          "label": "Minister in government 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1995-11-22",
+          "to": "1996-06-17",
+          "label": "Minister in government 26",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1999-06-07",
+          "label": "MK, Knesset 14",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1996-06-17",
+          "to": "1996-06-18",
+          "label": "Minister in government 26",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "1999-06-07",
+          "to": "2001-02-15",
+          "label": "MK, Knesset 15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_democrats"
+    },
+    {
+      "id": "p_mapai",
+      "name": "Mapai",
+      "kind": "party",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Historical labor movement party, established in 1930 and merged into Labor in 1968.",
+      "placementSource": "https://www.idi.org.il/policy/parties-and-elections/parties/mapai/",
+      "placementPeriods": [
+        {
+          "from": "1930",
+          "to": "1968",
+          "label": "Historical labor movement party, established in 1930 and merged into Labor in 1968.",
+          "src": "https://www.idi.org.il/policy/parties-and-elections/parties/mapai/",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "haim_shorer",
+      "name": "Haim Shorer",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Joint secretary of Mapai with Golda Meir.",
+      "placementSource": "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content",
+      "placementPeriods": [
+        {
+          "from": "1930-11",
+          "to": "1931-09",
+          "label": "Joint secretary of Mapai with Golda Meir.",
+          "src": "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_mapai"
+    },
+    {
+      "id": "DavarPrint",
+      "name": "Davar · historical print newspaper",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.72,
+      "y": 0.24,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "jafar_farah",
+      "name": "Jafar Farah",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Maki published its list of elected central committee members.",
+      "placementSource": "https://maki.org.il/?p=88190",
+      "placementPeriods": [
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "label": "Maki published its list of elected central committee members.",
+          "src": "https://maki.org.il/?p=88190",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_maki"
+    },
+    {
+      "id": "avirama_golan",
+      "name": "Avirama Golan",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Identified as a journalist and writer on the submitted 2015 Meretz electoral list.",
+      "placementSource": "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+      "placementPeriods": [
+        {
+          "from": "2015-01-30",
+          "to": "2015-01-30",
+          "label": "Identified as a journalist and writer on the submitted 2015 Meretz electoral list.",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_meretz"
+    },
+    {
+      "id": "yoaz_hendel",
+      "name": "Yoaz Hendel",
+      "kind": "person",
+      "camp": "R",
+      "ring": 1,
+      "x": 1.423,
+      "y": 0.8,
+      "placement": "Led the center-right Reservists. He earlier represented Blue and White, Derekh Eretz and New Hope, and served as communications minister through December 29, 2022.",
+      "placementSource": "https://www.timesofisrael.com/liveblog_entry/ditched-by-partner-center-right-hendel-joins-forces-with-economist-yaron-zelekha/",
+      "placementContext": "p_reservists",
+      "coreService": {
+        "text": "Served as communications minister through December 29, 2022. His last Knesset seat ended on June 15, 2021.",
+        "url": "https://oknesset.org/members/30680.html"
+      },
+      "servicePeriods": [
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 23"
+        },
+        {
+          "from": "2020-05-17",
+          "to": "2020-12-16",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Communications minister in government 35"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2021-06-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "MK in Knesset 24"
+        },
+        {
+          "from": "2021-06-13",
+          "to": "2022-11-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Communications minister in government 36"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2022-12-29",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Communications minister in government 36"
+        }
+      ],
+      "placementPeriods": [
+        {
+          "from": "2011-08",
+          "to": "2012-02-21",
+          "src": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+          "label": "Netanyahu’s chief media adviser and head of the national information directorate; appointment reported in August 2011 and resignation announced Tuesday, February 21, 2012",
+          "camp": "R",
+          "basis": "association"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 21",
+          "camp": "C"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 22",
+          "camp": "C"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-03-29",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 23",
+          "camp": "C"
+        },
+        {
+          "from": "2020-03-29",
+          "to": "2021-04-06",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Derekh Eretz parliamentary faction, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2020-03-29",
+          "to": "2020-03-29",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Telem parliamentary faction, Knesset 23",
+          "camp": "R"
+        },
+        {
+          "from": "2021-04-06",
+          "to": "2021-06-15",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "New Hope parliamentary faction, Knesset 24",
+          "camp": "R"
+        },
+        {
+          "from": "2025-09-18",
+          "to": "2025-09-18",
+          "src": "https://www.timesofisrael.com/former-center-right-minister-yoaz-hendel-forms-new-reservists-party/",
+          "label": "Announced registration of the Reservists party",
+          "camp": "R"
+        },
+        {
+          "from": "2026-06-09",
+          "to": "2026-06-09",
+          "src": "https://www.ynet.co.il/news/article/s1bl1vbbgx",
+          "label": "Elected in primaries to continue leading the Reservists party",
+          "camp": "R"
+        },
+        {
+          "from": "2026-09-06",
+          "to": "2026-09-06",
+          "src": "https://www.walla.co.il/news/politics/3866017",
+          "label": "Led the Reservists into a joint electoral list with Yaron Zelekha",
+          "camp": "R"
+        }
+      ]
+    },
+    {
+      "id": "p_reservists",
+      "name": "Reservists (HaMiluimnikim)",
+      "kind": "party",
+      "camp": "R",
+      "ring": null,
+      "x": 1.38,
+      "y": 0.84,
+      "placement": "Yoaz Hendel founded the center-right Reservists party and ran in the 2026 election on a joint slate with the Economic Party.",
+      "placementSource": "https://www.timesofisrael.com/former-center-right-minister-yoaz-hendel-forms-new-reservists-party/",
+      "servicePeriods": [],
+      "placementPeriods": [
+        {
+          "from": "2025-09-18",
+          "to": "2026-10-27",
+          "src": "https://www.timesofisrael.com/former-center-right-minister-yoaz-hendel-forms-new-reservists-party/",
+          "label": "Reservists from the announced registration through the 2026 national election",
+          "camp": "R"
+        }
+      ]
+    },
+    {
+      "id": "haim_har_zahav",
+      "name": "Haim Har-Zahav",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Announced his candidacy in the Labor Knesset-list primary.",
+      "placementSource": "https://www.inn.co.il/news/465678",
+      "placementPeriods": [
+        {
+          "from": "2021-01-26",
+          "to": "2021-01-26",
+          "label": "Announced his candidacy in the Labor Knesset-list primary.",
+          "src": "https://www.inn.co.il/news/465678",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_labor"
+    },
+    {
+      "id": "PoliticallyCorret",
+      "name": "Politically Corret",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.89,
+      "y": 0.18,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": []
+    },
+    {
+      "id": "yitzhak_yosef",
+      "name": "Yitzhak Yosef",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Identified as a member of Shas’s Council of Torah Sages.",
+      "placementSource": "https://www.ynet.co.il/news/article/hjhfvv4dgx",
+      "placementPeriods": [
+        {
+          "from": "2026-08-20",
+          "to": "2026-08-20",
+          "label": "Identified as a member of Shas’s Council of Torah Sages.",
+          "src": "https://www.ynet.co.il/news/article/hjhfvv4dgx",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_shas"
+    },
+    {
+      "id": "david_yosef",
+      "name": "David Yosef",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Identified as a member of Shas’s Council of Torah Sages.",
+      "placementSource": "https://www.93fm.co.il/radio/643462/",
+      "placementPeriods": [
+        {
+          "from": "2020-10-22",
+          "to": "2020-10-22",
+          "label": "Identified as a member of Shas’s Council of Torah Sages.",
+          "src": "https://www.93fm.co.il/radio/643462/",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_shas"
+    },
+    {
+      "id": "yaya_fink",
+      "name": "Yair (Yaya) Fink",
+      "kind": "person",
+      "camp": "L",
+      "x": 0.32,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Represents The Democrats in the 26th Knesset. Previously stood on Labor’s list in 2019.",
+      "placementSource": "https://oknesset.org/members/30929.html",
+      "placementPeriods": [
+        {
+          "from": "2019-04",
+          "to": "2019-04",
+          "label": "Candidate on the Labor list for the 21st Knesset.",
+          "src": "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html",
+          "camp": "L"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "The Democrats parliamentary faction in the 26th Knesset.",
+          "src": "https://oknesset.org/members/30929.html",
+          "camp": "L"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-10",
+          "label": "MK, Knesset 26",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_democrats"
+    },
+    {
+      "id": "FinkWhatsApp",
+      "name": "Yaya Fink · WhatsApp update groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.89,
+      "y": 0.18,
+      "na": true,
+      "metric": "n/a",
+      "audience": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Political and civic publishing on WhatsApp"
+    },
+    {
+      "id": "MelukadimNews",
+      "name": "Melukadim News",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.3,
+      "y": 0.35,
+      "na": true,
+      "metric": "≈100,000 across WhatsApp groups · operator estimate, August 2025",
+      "audience": null,
+      "placement": "Rabina describes a private, Likud-oriented news operation. He and Haim Benedict started the original group in 2018.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "metricSource": "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+      "platformFormat": "Private WhatsApp news network with a Telegram channel"
+    },
+    {
+      "id": "LikudTigersWA",
+      "name": "Likud Tigers",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.49,
+      "y": 0.38,
+      "na": true,
+      "metric": "Group audience unknown",
+      "audience": null,
+      "placement": "Named grassroots group co-founded by Shai Johnny and former Likud MK Osnat Mark.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "platformFormat": "Grassroots WhatsApp group"
+    },
+    {
+      "id": "HermonWA",
+      "name": "Daniela Hermon’s WhatsApp network",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.55,
+      "y": 0.4,
+      "na": true,
+      "metric": "Thousands of activists across nearly 100 groups · reported September 2025",
+      "audience": null,
+      "placement": "Descriptive title for the groups Hermon founded. Calcalist identifies one example as “אתה הראש איתך ננצח”.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "metricSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "platformFormat": "Grassroots WhatsApp groups"
+    },
+    {
+      "id": "LikudRegionalWA2023",
+      "name": "Likud’s regional WhatsApp groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.36,
+      "y": 0.41,
+      "na": true,
+      "metric": "≈1,400 joins across nine groups · March 14, 2023",
+      "audience": null,
+      "placement": "The party opened these nine regional groups during the judicial reform debate in March 2023.",
+      "placementSource": "https://www.the7eye.org.il/481258",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "metricSource": "https://www.the7eye.org.il/481258",
+      "platformFormat": "Party campaign WhatsApp groups · March 2023"
+    },
+    {
+      "id": "BarElectionWA2023",
+      "name": "Bar Association election WhatsApp groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 1.42,
+      "y": 0.45,
+      "na": true,
+      "metric": "Group audience unknown",
+      "audience": null,
+      "placement": "Descriptive title for the groups Buaron and Vaturi led during the June 2023 Bar Association election.",
+      "placementSource": "https://www.ynet.co.il/news/article/ryz7knud2",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "platformFormat": "Election mobilization on WhatsApp · June 2023"
+    },
+    {
+      "id": "avi_rabina",
+      "name": "Avi Rabina",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Operates Melukadim, which he described as a right-wing, Likud-oriented media business. His personal party enrollment is unverified.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "label": "Operates Melukadim, which he described as a right-wing, Likud-oriented media business. His personal party enrollment is unverified.",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "basis": "association",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "haim_benedict",
+      "name": "Haim Benedict",
+      "kind": "person",
+      "camp": "U",
+      "x": 0.82,
+      "y": 0.24,
+      "ring": null,
+      "placement": "Rabina names Benedict as co-founder of the original WhatsApp group. His personal political affiliation is unverified.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "shai_johnny",
+      "name": "Shai Johnny",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "In his interview about Likud Tigers, Johnny named Amir Ohana, Eli Cohen and Avi Dichter as his preferred Likud politicians.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "label": "In his interview about Likud Tigers, Johnny named Amir Ohana, Eli Cohen and Avi Dichter as his preferred Likud politicians.",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "daniela_hermon",
+      "name": "Daniela Hermon",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Hermon identified herself as a Likud activist and described her own network of groups. No formal party office was verified.",
+      "placementSource": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "placementPeriods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "label": "Hermon identified herself as a Likud activist and described her own network of groups. No formal party office was verified.",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "osnat_mark",
+      "name": "Osnat Mark",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Knesset faction membership record, position 54.",
+      "placementSource": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "placementPeriods": [
+        {
+          "from": "2018-11-18",
+          "to": "2019-04-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        },
+        {
+          "from": "2020-07-05",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "avichai_buaron",
+      "name": "Avichai Buaron",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Knesset faction membership record, position 54.",
+      "placementSource": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "placementPeriods": [
+        {
+          "from": "2023-03-31",
+          "to": "2023-10-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        },
+        {
+          "from": "2024-06-30",
+          "to": "2026-11-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2023-03-31",
+          "to": "2023-10-14",
+          "label": "MK, Knesset 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2024-06-30",
+          "to": "2026-11-10",
+          "label": "MK, Knesset 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "nissim_vaturi",
+      "name": "Nissim Vaturi",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Knesset faction membership record, position 54.",
+      "placementSource": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "placementPeriods": [
+        {
+          "from": "2020-12-11",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54.",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2020-12-11",
+          "to": "2021-04-06",
+          "label": "MK, Knesset 23",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "label": "MK, Knesset 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "DemocratsLocalWhatsApp",
+      "name": "The Democrats · local WhatsApp groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.15,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audience": null,
+      "na": true,
+      "metric": "Audience not established",
+      "audienceNote": "The official directory listed 80 distinct WhatsApp group links on December 10, 2026. Group membership and delivery were not measured.",
+      "platformFormat": "WhatsApp group network"
+    },
+    {
+      "id": "YeshAtidFieldWhatsApp",
+      "name": "Yesh Atid · campaign activist WhatsApp groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.15,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audience": null,
+      "na": true,
+      "metric": "Audience not established",
+      "audienceNote": "The party announced a plan covering 52 activist groups in October 2026. Group sizes, deliveries and readership are unknown.",
+      "platformFormat": "WhatsApp group network"
+    },
+    {
+      "id": "yaakov_katzburg",
+      "name": "Yaakov (Yanki) Katzburg",
+      "kind": "person",
+      "camp": "U",
+      "x": 1,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Founder and editor of the Haredi news groups HaPargod. His interviews establish his editorial role.",
+      "placementSource": "https://www.ynet.co.il/news/article/yokra14790509",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "yehoshua_rudnik",
+      "name": "Yehoshua Rudnik",
+      "kind": "person",
+      "camp": "U",
+      "x": 1,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Ynet interviewed Rudnik as manager of the Haredi news network HaMoked.",
+      "placementSource": "https://www.ynet.co.il/news/article/yokra14790509",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "bennett_campaign_2026",
+      "name": "Naftali Bennett’s 2026 election campaign",
+      "kind": "organization",
+      "camp": "U",
+      "x": 1,
+      "y": 0.82,
+      "ring": null,
+      "placement": "The campaign reported to have purchased political messaging during the 2026 election. It is represented separately from individual candidates and from the newsrooms that carried the material.",
+      "placementSource": "https://www.ynet.co.il/news/article/yokra14790509",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "HaPargodWhatsApp",
+      "name": "HaPargod · Haredi WhatsApp news groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.15,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audience": {
+        "value": 70000,
+        "medium": "WhatsApp group network",
+        "unit": "reported subscriptions across groups",
+        "population": "Subscriptions across the named Haredi news network; geographic coverage and overlap unknown.",
+        "source": "https://www.ynet.co.il/news/article/yokra14790509",
+        "period": "June 5, 2026",
+        "excerpt": "about 70,000 claimed subscriptions",
+        "estimate": true
+      },
+      "na": false,
+      "metric": "about 70,000 claimed subscriptions · June 2026",
+      "audienceNote": "Ynet reported about 70,000 subscriptions across the network. The June 2026 figure was not independently audited or deduplicated.",
+      "platformFormat": "WhatsApp group network"
+    },
+    {
+      "id": "HaMokedWhatsApp",
+      "name": "HaMoked · Haredi WhatsApp news groups",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.15,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "audience": {
+        "value": 100000,
+        "medium": "WhatsApp group network",
+        "unit": "reported subscriptions across groups",
+        "population": "Subscriptions across the named Haredi news network; geographic coverage and overlap unknown.",
+        "source": "https://www.ynet.co.il/news/article/yokra14790509",
+        "period": "June 5, 2026",
+        "excerpt": "about 100,000 claimed subscriptions",
+        "estimate": true
+      },
+      "na": false,
+      "metric": "about 100,000 claimed subscriptions · June 2026",
+      "audienceNote": "Ynet reported around 100,000 subscriptions for this Haredi news group network in June 2026. The figure is a reported network estimate, without independent deduplication.",
+      "platformFormat": "WhatsApp group network"
+    },
+    {
+      "id": "p_otzma",
+      "name": "Otzma Yehudit",
+      "kind": "party",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Otzma Yehudit contested the 2015 election. IDI describes it as far right.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+      "placementPeriods": [
+        {
+          "from": "2015",
+          "to": "2015",
+          "label": "Otzma Yehudit contested the 2015 election. IDI describes it as far right.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "camp": "R"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "label": "Right-wing Otzma Yehudit electoral participation documented by IDI.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "camp": "R"
+        },
+        {
+          "from": "2020",
+          "to": "2020",
+          "label": "Right-wing Otzma Yehudit electoral participation documented by IDI.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "camp": "R"
+        },
+        {
+          "from": "2021",
+          "to": "2021",
+          "label": "Right-wing Otzma Yehudit electoral participation documented by IDI.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "camp": "R"
+        },
+        {
+          "from": "2022",
+          "to": "2022",
+          "label": "Right-wing Otzma Yehudit electoral participation documented by IDI.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-20",
+          "to": "2026-12-09",
+          "label": "Knesset records identify the Otzma Yehudit parliamentary faction chaired by Itamar Ben-Gvir.",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "p_zehut",
+      "name": "Zehut",
+      "kind": "party",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Feiglin established Zehut in 2015.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+      "placementPeriods": [
+        {
+          "from": "2015",
+          "to": "2015",
+          "label": "Feiglin established Zehut in 2015.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+          "camp": "R"
+        },
+        {
+          "from": "2019",
+          "to": "2019",
+          "label": "Zehut participated in the April 2019 national election.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+          "camp": "R"
+        },
+        {
+          "from": "2026-09-01",
+          "to": "2026-09-01",
+          "label": "The Times of Israel identifies right-wing libertarian Zehut.",
+          "src": "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+          "camp": "R"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Official Zehut party site identifies its leader and political agenda.",
+          "src": "https://zehut.org.il/",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": []
+    },
+    {
+      "id": "yoav_eliasi",
+      "name": "Yoav Eliasi (The Shadow)",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Ynet reported and photographed Eliasi’s formal Likud registration.",
+      "placementSource": "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html",
+      "placementPeriods": [
+        {
+          "from": "2016-08-03",
+          "to": "2016-08-03",
+          "label": "Ynet reported and photographed Eliasi’s formal Likud registration.",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_likud"
+    },
+    {
+      "id": "itamar_ben_gvir",
+      "name": "Itamar Ben-Gvir",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Otzma Yehudit parliamentary faction headed by Itamar Ben-Gvir.",
+      "placementSource": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "placementPeriods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-07-03",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2022-11-20",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2022-07-03",
+          "to": "2022-11-15",
+          "label": "Otzma Yehudit parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2022-11-20",
+          "to": "2026-11-10",
+          "label": "Otzma Yehudit faction headed by Itamar Ben-Gvir",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "Otzma Yehudit faction headed by Itamar Ben-Gvir",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-11-15",
+          "label": "MK, Knesset 24",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "label": "MK, Knesset 25",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2022-12-29",
+          "to": "2025-01-21",
+          "label": "Minister in government 37",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2025-03-19",
+          "to": "2026-11-10",
+          "label": "Minister in government 37",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "Minister in government 37 (through checked record)",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "MK, Knesset 26 (through checked record)",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_otzma"
+    },
+    {
+      "id": "moshe_feiglin",
+      "name": "Moshe Feiglin",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 2,
+      "placement": "Founder of Zehut.",
+      "placementSource": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+      "placementPeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2014-07-09",
+          "label": "Joint Likud–Yisrael Beitenu parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2014-07-09",
+          "to": "2015-03-31",
+          "label": "Likud parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "camp": "R"
+        },
+        {
+          "from": "2015",
+          "to": "2015",
+          "label": "Founded Zehut.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+          "camp": "R"
+        },
+        {
+          "from": "2026-09-01",
+          "to": "2026-09-01",
+          "label": "Zehut leader announcing a joint campaign with Religious Zionism.",
+          "src": "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+          "camp": "R"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Party identifies Feiglin as its leader.",
+          "src": "https://zehut.org.il/",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [
+        {
+          "from": "2013-02-05",
+          "to": "2015-03-31",
+          "label": "MK, Knesset 19",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "MK, Knesset 26 (through checked record)",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "placementContext": "p_zehut"
+    },
+    {
+      "id": "yair_netanyahu",
+      "name": "Yair Netanyahu",
+      "kind": "person",
+      "camp": "R",
+      "x": 1.43,
+      "y": 0.82,
+      "ring": 4,
+      "placement": "The Seventh Eye identifies Yair as Benjamin Netanyahu’s son.",
+      "placementSource": "https://www.the7eye.org.il/501433",
+      "placementPeriods": [
+        {
+          "from": "2023-11-05",
+          "to": "2023-11-05",
+          "label": "The Seventh Eye identifies Yair as Benjamin Netanyahu’s son.",
+          "src": "https://www.the7eye.org.il/501433",
+          "camp": "R"
+        },
+        {
+          "from": "2026-06-29",
+          "to": "2026-06-29",
+          "label": "The Seventh Eye again identifies the father–son relationship.",
+          "src": "https://www.the7eye.org.il/588079",
+          "camp": "R"
+        }
+      ],
+      "servicePeriods": [],
+      "placementContext": "p_likud",
+      "associationOnly": true,
+      "indirectPlacement": {
+        "via": "netanyahu",
+        "party": "p_likud",
+        "relationshipSource": "https://www.the7eye.org.il/501433",
+        "partySource": "https://oknesset.org/members/90.html",
+        "period": "The family relationship was reported in November 2023 and June 2026.",
+        "note": "His father belonged to the Likud parliamentary faction. No direct party enrollment is asserted for Yair.",
+        "ring": 4
+      }
+    },
+    {
+      "id": "daniel_amram",
+      "name": "Daniel Amram",
+      "kind": "person",
+      "camp": "",
+      "x": 0.87,
+      "y": 0.8,
+      "placement": "Named publisher or civic organization. The cited evidence establishes an outlet relationship.",
+      "placementSource": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+      "placementPeriods": [],
+      "servicePeriods": [],
+      "ring": 3
+    },
+    {
+      "id": "standing_together",
+      "name": "Standing Together",
+      "kind": "organization",
+      "camp": "",
+      "x": 0.87,
+      "y": 0.8,
+      "placement": "Named publisher or civic organization. The cited evidence establishes an outlet relationship.",
+      "placementSource": "https://www.standing-together.org",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "kaplan_force",
+      "name": "Kaplan Force",
+      "kind": "organization",
+      "camp": "",
+      "x": 0.87,
+      "y": 0.8,
+      "placement": "Named publisher or civic organization. The cited evidence establishes an outlet relationship.",
+      "placementSource": "https://kaplanforce.com/",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "ShadowTelegram",
+      "name": "The Shadow · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "287,855 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 287855,
+        "medium": "Telegram",
+        "source": "https://t.me/TheBigBadShadow",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "287,855 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. 2024-01-24 · 306,000 subscribers (rounded, Hebrew press ranking, fifth place). 2026-06-29 · More than 300,000 subscribers at publication."
+    },
+    {
+      "id": "YinonewsTelegram",
+      "name": "YINONEWS · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "140,762 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 140762,
+        "medium": "Telegram",
+        "source": "https://t.me/yinonews",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "140,762 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. ",
+      "linkedDiscussion": {
+        "title": "Yinonews · linked Telegram discussion group",
+        "finding": "The former MK’s news channel has an attached discussion group. The December 10 post inspected showed 75 comments at the time of review. Telegram documents that comments on a channel post also land in its linked discussion group. The group’s membership, moderators and number of distinct commenters were not established.",
+        "date": "December 10, 2026",
+        "sources": [
+          "https://t.me/s/yinonews",
+          "https://t.me/yinonews/66296",
+          "https://t.me/yinonews/66296?embed=1&discussion=1",
+          "https://core.telegram.org/api/discussion",
+          "https://telegram.org/blog/filters-anonymous-admins-comments"
+        ]
+      }
+    },
+    {
+      "id": "NetanyahuTelegram",
+      "name": "Benjamin Netanyahu · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "59,023 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 59023,
+        "medium": "Telegram",
+        "source": "https://t.me/bnetanyahu",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "59,023 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "BenGvirTelegram",
+      "name": "Itamar Ben-Gvir · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "27,199 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 27199,
+        "medium": "Telegram",
+        "source": "https://t.me/bengvir",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "27,199 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "FeiglinTelegram",
+      "name": "Moshe Feiglin · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "10,979 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 10979,
+        "medium": "Telegram",
+        "source": "https://t.me/m_feiglin",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "10,979 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "YairNetanyahuTelegram",
+      "name": "Yair Netanyahu · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "14,385 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 14385,
+        "medium": "Telegram",
+        "source": "https://t.me/yairnetan",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "14,385 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "AmramTelegram",
+      "name": "Daniel Amram Uncensored · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "649,573 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 649573,
+        "medium": "Telegram",
+        "source": "https://t.me/Danielamram3",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "649,573 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. 2024-01-24 · 351,000 subscribers, rounded, third place. 2024-05-27 · 380,000 followers, rounded."
+    },
+    {
+      "id": "StandingTogetherTelegram",
+      "name": "Standing Together · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "776 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 776,
+        "medium": "Telegram",
+        "source": "https://t.me/standingtogether",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "776 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "KaplanForceTelegram",
+      "name": "Kaplan Force · Telegram",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "429 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 429,
+        "medium": "Telegram",
+        "source": "https://t.me/TheKaplanForce",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "429 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "SecurityNewsSmallTelegram",
+      "name": "Security news updates · @israelnewsi",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram broadcast channel",
+      "na": false,
+      "metric": "10 channel subscribers · 2026-12-10",
+      "audience": {
+        "value": 10,
+        "medium": "Telegram",
+        "source": "https://t.me/israelnewsi",
+        "unit": "Telegram channel subscribers",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "10 subscribers"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "SecurityNewsDiscussionTelegram",
+      "name": "Security news discussion · @israelnews_chat",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.81,
+      "y": 0.18,
+      "ring": null,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "platformFormat": "Telegram discussion group",
+      "na": false,
+      "metric": "6 group members · 2026-12-10",
+      "audience": {
+        "value": 6,
+        "medium": "Telegram discussion group",
+        "source": "https://t.me/israelnews_chat",
+        "unit": "Telegram group members",
+        "period": "2026-12-10",
+        "population": "Public Telegram account count on this surface; location and unique people unverified.",
+        "estimate": false,
+        "excerpt": "6 members"
+      },
+      "audienceNote": "Telegram displayed this count on December 10, 2026. "
+    },
+    {
+      "id": "bitachon_shotef_news",
+      "name": "Bitachon Shotef · Hebrew news channel",
+      "kind": "organization",
+      "camp": "U",
+      "x": 1,
+      "y": 0.82,
+      "ring": null,
+      "placement": "Hebrew-language news channel covering Israeli and international security affairs. The public brand is named in the channel and group profiles.",
+      "placementSource": "https://t.me/NeWSnOw247/110952",
+      "placementPeriods": [],
+      "servicePeriods": []
+    },
+    {
+      "id": "BitachonShotefDiscussion",
+      "name": "Bitachon Shotef · Telegram discussion group",
+      "kind": "outlet",
+      "camp": "",
+      "x": 0.8,
+      "y": 0.14,
+      "servicePeriods": [],
+      "placementPeriods": [],
+      "na": false,
+      "metric": "964 Telegram group members · Dec 10, 2026",
+      "audience": {
+        "value": 964,
+        "medium": "Telegram discussion group",
+        "source": "https://t.me/BitachonShotefdyunim",
+        "unit": "Telegram group members",
+        "period": "December 10, 2026",
+        "population": "Accounts in the public discussion group; locations unknown.",
+        "estimate": false,
+        "excerpt": "964 members"
+      },
+      "audienceNote": "The native public group preview displayed 964 members. The parent news channel’s separate preview displayed 43,271 subscribers. The group count does not measure readership or individual post exposure.",
+      "platformFormat": "Telegram discussion group"
+    },
+    {
+      "id": "israelnewsi_newsdesk",
+      "name": "Security news updates · @israelnewsi publishing identity",
+      "kind": "organization",
+      "camp": "U",
+      "x": 1,
+      "y": 0.82,
+      "ring": null,
+      "placement": "The public news account identifies the associated chat. The human operator and political affiliation remain undocumented.",
+      "placementSource": "https://t.me/israelnewsi/106",
+      "placementPeriods": [],
+      "servicePeriods": []
     }
   ],
   "links": [
@@ -11314,8 +12893,8 @@
       "s": "yachimovich",
       "t": "p_labor",
       "type": "party",
-      "word": "Led the Israeli Labor Party from 2011 to 2013.",
-      "src": "https://en.wikipedia.org/wiki/Shelly_Yachimovich",
+      "word": "Shelly Yachimovich represented Labor in the Knesset, including within joint parliamentary factions.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
       "periods": [
         {
           "from": "2006-04-17",
@@ -11334,12 +12913,6 @@
           "to": "2011-01-17",
           "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
           "label": "Labor parliamentary faction, Knesset 18"
-        },
-        {
-          "from": "2011",
-          "to": "2013",
-          "src": "https://en.wikipedia.org/wiki/Shelly_Yachimovich",
-          "label": "Labor leader"
         },
         {
           "from": "2011-01-17",
@@ -11460,12 +13033,6 @@
           "to": "2021-04-06",
           "src": "https://oknesset.org/members/881.html",
           "label": "Labor parliamentary faction, Knesset 23"
-        },
-        {
-          "from": "2021-01-24",
-          "to": "2024-05-28",
-          "src": "https://en.wikipedia.org/wiki/Merav_Michaeli",
-          "label": "Labor leader"
         },
         {
           "from": "2021-04-06",
@@ -12025,13 +13592,6 @@
       ],
       "periods": [
         {
-          "from": "1925-06-01",
-          "to": "1996-05",
-          "src": "https://en.wikipedia.org/wiki/Davar",
-          "label": "The original print edition was the Histadrut newspaper.",
-          "strokeClass": "terms"
-        },
-        {
           "from": "2016",
           "to": "2016",
           "src": "https://en.wikipedia.org/wiki/Davar",
@@ -12051,7 +13611,6 @@
           "label": "Histadrut listed as shareholder from May 22, 2017; all 872 issued shares of Davar’s digital publishing company on April 7, 2021."
         }
       ],
-      "archiveNote": "Keep independently sourced original 1925–1996 and 2016 digital launch history. This is modern-corporation evidence only.",
       "strokeClass": "authority"
     },
     {
@@ -18372,7 +19931,10 @@
         }
       ],
       "evidenceSources": [
-        "https://t.me/amitsegal"
+        "https://t.me/amitsegal",
+        "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+        "https://amitsegal.co.il/",
+        "https://t.me/amitsegal/68348"
       ],
       "periods": [
         {
@@ -18380,6 +19942,18 @@
           "to": "2026-12-10",
           "src": "https://amitsegal.co.il/",
           "label": "Observed personal channel listing; publication tenure not inferred."
+        },
+        {
+          "from": "2024-01-24",
+          "to": "2024-01-24",
+          "label": "עמוד הטלגרם של עמית סגל",
+          "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Dated political news dispatch.",
+          "src": "https://t.me/amitsegal/68348"
         }
       ]
     },
@@ -18792,6 +20366,2160 @@
       "strokeClass": "political",
       "evidenceSources": [
         "https://democrats.org.il/?p=20945"
+      ]
+    },
+    {
+      "s": "uzi_baram",
+      "t": "p_democrats",
+      "type": "partyoffice",
+      "relationshipLabel": "Party executive member",
+      "word": "The executive minutes list Uzi Baram as a board member in November 2025. The party’s directory also lists him among its approved executive members.",
+      "src": "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf",
+      "periods": [
+        {
+          "from": "2025-11-16",
+          "to": "2025-11-16",
+          "label": "Listed in the board-member column in executive minutes archived by the Democrats on Labor letterhead.",
+          "src": "https://democrats.org.il/wp-content/uploads/2026/02/%D7%99%D7%A9%D7%99%D7%91%D7%94-16.11.25.pdf"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "The Democrats’ institutions page lists Baram among the approved members of the party executive.",
+          "src": "https://democrats.org.il/institutions/"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://democrats.org.il/institutions/"
+      ]
+    },
+    {
+      "s": "uzi_baram",
+      "t": "IH",
+      "type": "role",
+      "relationshipLabel": "Signed opinion and historical commentary",
+      "word": "Israel Hayom published Baram’s signed opinion in October 2012 and a separately credited section of a January 2023 retrospective alongside Muki Tsur.",
+      "src": "https://www.israelhayom.co.il/opinion/16843",
+      "periods": [
+        {
+          "from": "2012-10-03",
+          "to": "2012-10-03",
+          "label": "Signed opinion, “McCarthy is already here.”",
+          "src": "https://www.israelhayom.co.il/opinion/16843"
+        },
+        {
+          "from": "2023-01-25",
+          "to": "2023-01-25",
+          "label": "The article separately credits Baram’s reflections on election campaigning.",
+          "src": "https://www.israelhayom.co.il/news/local/article/13621474"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://www.israelhayom.co.il/news/local/article/13621474"
+      ]
+    },
+    {
+      "s": "haim_shorer",
+      "t": "p_mapai",
+      "type": "partyoffice",
+      "relationshipLabel": "Joint party secretary",
+      "word": "The Golda Meir Memorial Institute dates Shorer’s joint Mapai secretaryship with Meir from November 1930 to September 1931.",
+      "src": "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content",
+      "periods": [
+        {
+          "from": "1930-11",
+          "to": "1931-09",
+          "label": "Joint secretary of Mapai with Golda Meir.",
+          "src": "https://www.goldameir.org.il/index.php?cs=5189&dir=site&langpage=heb&page=content"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://www.idi.org.il/policy/parties-and-elections/parties/mapai/"
+      ]
+    },
+    {
+      "s": "haim_shorer",
+      "t": "DavarPrint",
+      "type": "role",
+      "relationshipLabel": "Joint editorial team, then editor",
+      "word": "Davar records Shorer on its joint editorial team in 1949–1953 and as editor of the newspaper in 1954–1966.",
+      "src": "https://www.davar1.co.il/about/",
+      "periods": [
+        {
+          "from": "1949",
+          "to": "1953",
+          "label": "Member of the joint editorial team.",
+          "src": "https://www.davar1.co.il/about/",
+          "strokeClass": "leadership"
+        },
+        {
+          "from": "1954",
+          "to": "1966",
+          "label": "Editor of the print newspaper.",
+          "src": "https://www.davar1.co.il/about/"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://www.davar1.co.il/about/"
+      ]
+    },
+    {
+      "s": "histadrut",
+      "t": "DavarPrint",
+      "type": "publisher",
+      "relationshipLabel": "Histadrut newspaper",
+      "word": "Published as the Histadrut’s newspaper from 1925 until closure in 1996.",
+      "src": "https://www.davar1.co.il/about/",
+      "periods": [
+        {
+          "from": "1925-06-01",
+          "to": "1996-05",
+          "label": "The original Histadrut print daily; publication ended in 1996.",
+          "src": "https://www.davar1.co.il/about/"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://en.wikipedia.org/wiki/Davar"
+      ]
+    },
+    {
+      "s": "jafar_farah",
+      "t": "p_maki",
+      "type": "partyoffice",
+      "relationshipLabel": "Central committee member",
+      "word": "Maki lists Jafar Farah among those elected to the central committee at its 29th congress.",
+      "src": "https://maki.org.il/?p=88190",
+      "periods": [
+        {
+          "from": "2026-02-15",
+          "to": "2026-02-15",
+          "label": "Maki published its list of elected central committee members.",
+          "src": "https://maki.org.il/?p=88190"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "jafar_farah",
+      "t": "AlIttihad",
+      "type": "role",
+      "relationshipLabel": "Opinion contributor",
+      "word": "Al-Ittihad published signed commentary by Jafar Farah, identified in its author archive.",
+      "src": "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-08-16-6gzqjd",
+      "periods": [
+        {
+          "from": "2026-06-09",
+          "to": "2026-06-09",
+          "label": "Signed opinion contribution to Al-Ittihad.",
+          "src": "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-06-09-vxwuvv"
+        },
+        {
+          "from": "2026-06-26",
+          "to": "2026-06-26",
+          "label": "Signed opinion contribution to Al-Ittihad.",
+          "src": "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-06-26-761yq0"
+        },
+        {
+          "from": "2026-08-16",
+          "to": "2026-08-16",
+          "label": "Signed opinion contribution to Al-Ittihad.",
+          "src": "https://alittihad44.com/mulhaq/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/news-2026-08-16-6gzqjd"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://alittihad44.com/writer/297313",
+        "https://www.mossawa.org/?mod=staff"
+      ]
+    },
+    {
+      "s": "jafar_farah",
+      "t": "HalaTV",
+      "type": "role",
+      "relationshipLabel": "Launch contributor",
+      "word": "Contemporary launch coverage names Farah among those who helped establish Hala TV. A later profile identifies him as Mossawa’s Jafar Farah.",
+      "src": "https://www.kul-alarab.com/Article/470969",
+      "periods": [
+        {
+          "from": "2012-07-12",
+          "to": "2012-07-12",
+          "label": "Credited for contributing to the establishment of the channel.",
+          "src": "https://www.kul-alarab.com/Article/470969"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://www.ha-makom.co.il/article/einar-jafer-farah"
+      ]
+    },
+    {
+      "s": "avirama_golan",
+      "t": "p_meretz",
+      "type": "candidacy",
+      "relationshipLabel": "Electoral candidate",
+      "word": "Ynet named journalist and writer Avirama Golan on Meretz’s 2015 Knesset slate.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html",
+      "periods": [
+        {
+          "from": "2015-01-30",
+          "to": "2015-01-30",
+          "label": "Identified as a journalist and writer on the submitted 2015 Meretz electoral list.",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4621065,00.html"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "avirama_golan",
+      "t": "IH",
+      "type": "role",
+      "relationshipLabel": "Signed essay",
+      "word": "In April 2024, Israel Hayom published Golan’s signed essay remembering writer Sami Michael.",
+      "src": "https://www.israelhayom.co.il/culture/books/article/15546562",
+      "periods": [
+        {
+          "from": "2024-04-04",
+          "to": "2024-04-04",
+          "label": "Signed literary essay.",
+          "src": "https://www.israelhayom.co.il/culture/books/article/15546562"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": []
+    },
+    {
+      "s": "avirama_golan",
+      "t": "SeventhEye",
+      "type": "role",
+      "relationshipLabel": "Signed contribution",
+      "word": "The Seventh Eye published Golan’s signed article in January 2013.",
+      "src": "https://www.the7eye.org.il/30402",
+      "periods": [
+        {
+          "from": "2013-01-06",
+          "to": "2013-01-06",
+          "label": "Signed contribution.",
+          "src": "https://www.the7eye.org.il/30402"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": []
+    },
+    {
+      "s": "avirama_golan",
+      "t": "Haaretz",
+      "type": "role",
+      "relationshipLabel": "Journalist and columnist",
+      "word": "Walla reported that Golan worked for Haaretz from 1991 and the publication decided to end her employment in May 2012. The report also describes an earlier management role.",
+      "src": "https://b.walla.co.il/item/2532501",
+      "periods": [
+        {
+          "from": "1991",
+          "to": "2012-05-13",
+          "label": "Reported newsroom service through the 2012 decision.",
+          "src": "https://b.walla.co.il/item/2532501"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": []
+    },
+    {
+      "s": "avirama_golan",
+      "t": "DavarPrint",
+      "type": "role",
+      "relationshipLabel": "Newsroom work",
+      "word": "Golan recalls leaving the original Davar newspaper for Haaretz in 1991.",
+      "src": "https://politicallycorret.co.il/special-press-aviramagolan/",
+      "periods": [
+        {
+          "from": "1991",
+          "to": "1991",
+          "label": "Left the original Davar newspaper for Haaretz.",
+          "src": "https://politicallycorret.co.il/special-press-aviramagolan/"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://politicallycorret.co.il/special-press-avirama/"
+      ]
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "p_reservists",
+      "type": "partyoffice",
+      "strokeClass": "political",
+      "word": "Announced the Reservists party in September 2025 and was elected to continue as chair in June 2026.",
+      "periods": [
+        {
+          "from": "2025-09-18",
+          "to": "2025-09-18",
+          "src": "https://www.timesofisrael.com/former-center-right-minister-yoaz-hendel-forms-new-reservists-party/",
+          "label": "Announced registration of the Reservists party"
+        },
+        {
+          "from": "2026-06-09",
+          "to": "2026-06-09",
+          "src": "https://www.ynet.co.il/news/article/s1bl1vbbgx",
+          "label": "Elected in primaries to continue leading the Reservists party"
+        },
+        {
+          "from": "2026-09-06",
+          "to": "2026-09-06",
+          "src": "https://www.walla.co.il/news/politics/3866017",
+          "label": "Led the Reservists into a joint electoral list with Yaron Zelekha"
+        }
+      ],
+      "src": "https://www.ynet.co.il/news/article/s1bl1vbbgx",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/s1bl1vbbgx",
+          "excerpt": "יועז הנדל נבחר בפריימריז לראשות \"המילואימניקים\""
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/ditched-by-partner-center-right-hendel-joins-forces-with-economist-yaron-zelekha/",
+          "excerpt": "Center-right politician Yoaz Hendel"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "p_bw",
+      "type": "party",
+      "strokeClass": "political",
+      "word": "Represented the Blue and White parliamentary alliance before its March 2020 split.",
+      "periods": [
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 21"
+        },
+        {
+          "from": "2019-10-03",
+          "to": "2020-03-16",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 22"
+        },
+        {
+          "from": "2020-03-16",
+          "to": "2020-03-29",
+          "src": "https://oknesset.org/members/30680.html",
+          "label": "Blue and White parliamentary faction, Knesset 23"
+        }
+      ],
+      "src": "https://oknesset.org/members/30680.html",
+      "evidence": [
+        {
+          "url": "https://oknesset.org/members/30680.html",
+          "excerpt": "כחול לבן"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "JPost",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote signed opinion columns for The Jerusalem Post.",
+      "periods": [
+        {
+          "from": "2023-07-18",
+          "to": "2023-07-18",
+          "src": "https://www.jpost.com/opinion/article-750405",
+          "label": "Wrote signed opinion columns for The Jerusalem Post."
+        },
+        {
+          "from": "2026-10-23",
+          "to": "2026-10-23",
+          "src": "https://www.jpost.com/opinion/article-912499",
+          "label": "Wrote signed opinion columns for The Jerusalem Post."
+        }
+      ],
+      "src": "https://www.jpost.com/opinion/article-750405",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/opinion/article-750405",
+          "excerpt": "YOAZ HENDEL"
+        },
+        {
+          "url": "https://www.jpost.com/opinion/article-912499",
+          "excerpt": "YOAZ HENDEL"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "IH",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote signed commentary for Israel Hayom.",
+      "periods": [
+        {
+          "from": "2025-06-27",
+          "to": "2025-06-27",
+          "src": "https://www.israelhayom.co.il/news/defense/article/18290723",
+          "label": "Wrote signed commentary for Israel Hayom."
+        },
+        {
+          "from": "2026-11-06",
+          "to": "2026-11-06",
+          "src": "https://www.israelhayom.co.il/news/local/article/21795047",
+          "label": "Wrote signed commentary for Israel Hayom."
+        }
+      ],
+      "src": "https://www.israelhayom.co.il/news/defense/article/18290723",
+      "evidence": [
+        {
+          "url": "https://www.israelhayom.co.il/news/defense/article/18290723",
+          "excerpt": "יועז הנדל"
+        },
+        {
+          "url": "https://www.israelhayom.co.il/news/local/article/21795047",
+          "excerpt": "יועז הנדל"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "MakorRishon",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Contributed signed articles to Makor Rishon.",
+      "periods": [
+        {
+          "from": "2019-04-24",
+          "to": "2019-04-24",
+          "src": "https://www.makorrishon.co.il/opinions/article/238071",
+          "label": "Contributed signed articles to Makor Rishon."
+        },
+        {
+          "from": "2024-10-06",
+          "to": "2024-10-06",
+          "src": "https://www.makorrishon.co.il/judaism/article/253419",
+          "label": "Contributed signed articles to Makor Rishon."
+        }
+      ],
+      "src": "https://www.makorrishon.co.il/opinions/article/238071",
+      "evidence": [
+        {
+          "url": "https://www.makorrishon.co.il/opinions/article/238071",
+          "excerpt": "יועז הנדל"
+        },
+        {
+          "url": "https://www.makorrishon.co.il/judaism/article/253419",
+          "excerpt": "יועז הנדל"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "Ynet",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published a signed exchange with President Reuven Rivlin on Ynet, drawn from his book of conversations.",
+      "periods": [
+        {
+          "from": "2018-08-26",
+          "to": "2018-08-26",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-5335027,00.html",
+          "label": "Published a signed exchange with President Reuven Rivlin on Ynet, drawn from his book of conversations."
+        }
+      ],
+      "src": "https://www.ynet.co.il/articles/0,7340,L-5335027,00.html",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5335027,00.html",
+          "excerpt": "יועז הנדל | צילום: אלכס קולומויסקי"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "TimesIL",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Published a signed contribution to The Times of Israel’s community blog platform.",
+      "periods": [
+        {
+          "from": "2023-08-14",
+          "to": "2023-08-14",
+          "src": "https://blogs.timesofisrael.com/a-national-zionist-emergency-government-can-save-israel-now/",
+          "label": "Published a signed contribution to The Times of Israel’s community blog platform."
+        }
+      ],
+      "src": "https://blogs.timesofisrael.com/a-national-zionist-emergency-government-can-save-israel-now/",
+      "evidence": [
+        {
+          "url": "https://blogs.timesofisrael.com/a-national-zionist-emergency-government-can-save-israel-now/",
+          "excerpt": "Yoaz Hendel"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "Yedioth",
+      "type": "role",
+      "strokeClass": "contribution",
+      "word": "Wrote a regular column for Yedioth Ahronoth, as documented by a contemporaneous profile.",
+      "periods": [
+        {
+          "from": "2018-01-08",
+          "to": "2018-01-08",
+          "src": "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+          "label": "Wrote a regular column for Yedioth Ahronoth, as documented by a contemporaneous profile."
+        }
+      ],
+      "src": "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+      "evidence": [
+        {
+          "url": "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+          "excerpt": "writes a regular column for the Yedioth Ahronoth newspaper"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "netanyahu",
+      "type": "staff",
+      "strokeClass": "political",
+      "word": "Became Benjamin Netanyahu’s chief media adviser in August 2011 and resigned as head of the national information directorate in February 2012.",
+      "periods": [
+        {
+          "from": "2011-08",
+          "to": "2012-02-21",
+          "src": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+          "label": "Netanyahu’s chief media adviser and head of the national information directorate; appointment reported in August 2011 and resignation announced Tuesday, February 21, 2012"
+        }
+      ],
+      "src": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+          "excerpt": "Yoaz Hendel named chief media adviser to PM"
+        },
+        {
+          "url": "https://www.ynet.co.il/articles/0,7340,L-4193014,00.html",
+          "excerpt": "ראש מערך ההסברה, ד\"ר יועז הנדל, התפטר אמש"
+        },
+        {
+          "url": "https://www.jns.org/feature/israels-emerging-liberal-nationalist-figure",
+          "excerpt": "a former director of public diplomacy for Israeli Prime Minister Benjamin Netanyahu"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "yoaz_hendel",
+      "t": "Galatz",
+      "type": "role",
+      "strokeClass": "role",
+      "word": "Hosted an Army Radio talk show on security affairs in August 2011.",
+      "periods": [
+        {
+          "from": "2011-08-11",
+          "to": "2011-08-11",
+          "src": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+          "label": "Identified as an Army Radio talk-show host on security affairs"
+        }
+      ],
+      "src": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+      "evidence": [
+        {
+          "url": "https://www.jpost.com/diplomacy-and-politics/yoaz-hendel-named-chief-media-adviser-to-pm/article-233336",
+          "excerpt": "a talk show host dealing with security affairs on Army Radio"
+        }
+      ],
+      "evidenceSources": []
+    },
+    {
+      "s": "ylapid",
+      "t": "p_ya",
+      "type": "partyoffice",
+      "relationshipLabel": "Party chair",
+      "word": "Yair Lapid chaired Yesh Atid when he announced its electoral list on September 5, 2026.",
+      "src": "https://www.walla.co.il/news/israel/3865742",
+      "periods": [
+        {
+          "from": "2026-09-05",
+          "to": "2026-09-05",
+          "label": "Identified as Yesh Atid chair at the announcement of the party list.",
+          "src": "https://www.walla.co.il/news/israel/3865742"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://yeshatid.org.il/members/yair-lapid"
+      ]
+    },
+    {
+      "s": "michaeli",
+      "t": "p_labor",
+      "type": "partyoffice",
+      "relationshipLabel": "Party chair",
+      "word": "Merav Michaeli was elected Labor chair in 2021 and re-elected in 2022. Her term ended in May 2024.",
+      "src": "https://en.idi.org.il/articles/39344",
+      "periods": [
+        {
+          "from": "2021-01-24",
+          "to": "2024-05-28",
+          "src": "https://en.wikipedia.org/wiki/Merav_Michaeli",
+          "label": "Chair of the Israeli Labor Party."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://en.idi.org.il/articles/39344"
+      ]
+    },
+    {
+      "s": "yachimovich",
+      "t": "p_labor",
+      "type": "partyoffice",
+      "relationshipLabel": "Party chair",
+      "word": "Shelly Yachimovich won the Labor chair election in 2011. Isaac Herzog defeated her in 2013.",
+      "src": "https://en.idi.org.il/articles/39344",
+      "periods": [
+        {
+          "from": "2011",
+          "to": "2013",
+          "src": "https://en.wikipedia.org/wiki/Shelly_Yachimovich",
+          "label": "Chair of the Israeli Labor Party."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://en.idi.org.il/articles/39344"
+      ]
+    },
+    {
+      "s": "haim_har_zahav",
+      "t": "p_labor",
+      "type": "candidacy",
+      "relationshipLabel": "Primary candidate",
+      "word": "Journalist Haim Har-Zahav announced on January 26, 2021 that he would contest the Labor Party primary for the Knesset list.",
+      "src": "https://www.inn.co.il/news/465678",
+      "periods": [
+        {
+          "from": "2021-01-26",
+          "to": "2021-01-26",
+          "label": "Announced his candidacy in the Labor Knesset-list primary.",
+          "src": "https://www.inn.co.il/news/465678"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "haim_har_zahav",
+      "t": "HottestPlace",
+      "type": "role",
+      "relationshipLabel": "Editor",
+      "word": "The Hottest Place in Hell credits Har-Zahav with editing. A later statement by the journalists’ organization also identifies his former editing work there. The publisher also credits his July 19, 2017 article.",
+      "src": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%94%D7%A8-%D7%96%D7%94%D7%91",
+      "periods": [
+        {
+          "from": "2017-06",
+          "to": "2017-06",
+          "label": "His biographical record dates the start of his editing work to June 2017.",
+          "src": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%94%D7%A8-%D7%96%D7%94%D7%91"
+        },
+        {
+          "from": "2017-07-19",
+          "to": "2017-07-19",
+          "label": "Signed article credited to Har-Zahav.",
+          "src": "https://www.ha-makom.co.il/zehaim",
+          "strokeClass": "contribution"
+        }
+      ],
+      "strokeClass": "leadership",
+      "evidenceSources": [
+        "https://www.ha-makom.co.il/about-us",
+        "https://www.the7eye.org.il/556492",
+        "https://www.ha-makom.co.il/zehaim"
+      ]
+    },
+    {
+      "s": "haim_har_zahav",
+      "t": "Ch13",
+      "type": "role",
+      "relationshipLabel": "Deputy editor at News 13",
+      "word": "The Seventh Eye identified Har-Zahav as a deputy editor of the News 13 newsroom in July 2025.",
+      "src": "https://www.the7eye.org.il/556492",
+      "periods": [
+        {
+          "from": "2025-07-01",
+          "to": "2025-07-01",
+          "label": "Identified as deputy editor at News 13.",
+          "src": "https://www.the7eye.org.il/556492"
+        }
+      ],
+      "strokeClass": "leadership",
+      "evidenceSources": []
+    },
+    {
+      "s": "avirama_golan",
+      "t": "PoliticallyCorret",
+      "type": "role",
+      "relationshipLabel": "Signed contributor",
+      "word": "Politically Corret published Avirama Golan’s account of her journalism career in December 2020 and published a version of the same account in January 2021.",
+      "src": "https://politicallycorret.co.il/special-press-aviramagolan/",
+      "periods": [
+        {
+          "from": "2020-12-27",
+          "to": "2020-12-27",
+          "label": "Signed career memoir, “On a Tightrope.”",
+          "src": "https://politicallycorret.co.il/special-press-aviramagolan/"
+        },
+        {
+          "from": "2021-01-17",
+          "to": "2021-01-17",
+          "label": "Republication of the same memoir.",
+          "src": "https://politicallycorret.co.il/special-press-avirama/"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://politicallycorret.co.il/special-press-avirama/",
+        "https://politicallycorret.co.il/author/avirama-golan/"
+      ]
+    },
+    {
+      "s": "yitzhak_yosef",
+      "t": "p_shas",
+      "type": "partyoffice",
+      "relationshipLabel": "Council of Torah Sages member",
+      "word": "Yitzhak Yosef was identified as a member of Shas’s Council of Torah Sages.",
+      "src": "https://www.ynet.co.il/news/article/hjhfvv4dgx",
+      "periods": [
+        {
+          "from": "2026-08-20",
+          "to": "2026-08-20",
+          "label": "Identified as a member of Shas’s Council of Torah Sages.",
+          "src": "https://www.ynet.co.il/news/article/hjhfvv4dgx"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "yitzhak_yosef",
+      "t": "KanMoreshet",
+      "type": "role",
+      "relationshipLabel": "Recurring broadcast lesson",
+      "word": "Kan Moreshet credits Yitzhak Yosef as the teacher of a weekly religious lesson.",
+      "src": "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/",
+      "periods": [
+        {
+          "from": "2026-11-21",
+          "to": "2026-11-21",
+          "label": "Dated episode credit for the weekly religious lesson.",
+          "src": "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/"
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-11-28",
+          "label": "Dated episode credit for the weekly religious lesson.",
+          "src": "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "label": "Dated episode credit for the weekly religious lesson.",
+          "src": "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": [
+        "https://www.kan.org.il/content/kan/kan-moreshet/p-10177/"
+      ]
+    },
+    {
+      "s": "david_yosef",
+      "t": "p_shas",
+      "type": "partyoffice",
+      "relationshipLabel": "Council of Torah Sages member",
+      "word": "David Yosef was identified as a member of Shas’s Council of Torah Sages.",
+      "src": "https://www.93fm.co.il/radio/643462/",
+      "periods": [
+        {
+          "from": "2020-10-22",
+          "to": "2020-10-22",
+          "label": "Identified as a member of Shas’s Council of Torah Sages.",
+          "src": "https://www.93fm.co.il/radio/643462/"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "david_yosef",
+      "t": "KolBarama",
+      "type": "role",
+      "relationshipLabel": "Recurring broadcast lesson",
+      "word": "Kol Barama credits David Yosef as the teacher of a weekly religious lesson.",
+      "src": "https://kol-barama.co.il/show/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8-%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%A8%D7%9F-%D7%94%D7%A8%D7%90%D7%A9%D7%9C/",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "The station’s program listing identifies David Yosef as the teacher. The date records a schedule observation.",
+          "src": "https://kol-barama.co.il/show/%D7%94%D7%A9%D7%99%D7%A2%D7%95%D7%A8-%D7%94%D7%A9%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%A8%D7%9F-%D7%94%D7%A8%D7%90%D7%A9%D7%9C/"
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": []
+    },
+    {
+      "s": "yaya_fink",
+      "t": "p_labor",
+      "type": "candidacy",
+      "relationshipLabel": "Knesset-list candidate",
+      "word": "Yair (Yaya) Fink ran on Labor’s list for the 21st Knesset in 2019. Calcalist reported in June that he had joined Ehud Barak’s new party.",
+      "src": "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html",
+      "periods": [
+        {
+          "from": "2019-04",
+          "to": "2019-04",
+          "label": "Candidate on the Labor list for the 21st Knesset.",
+          "src": "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "yaya_fink",
+      "t": "yachimovich",
+      "type": "staff",
+      "relationshipLabel": "Former chief of staff",
+      "word": "Fink served as chief of staff to Shelly Yachimovich. A June 2019 report describes his service as past. His own biography confirms the role.",
+      "src": "https://www.calcalist.co.il/articles/0,7340,L-3765300,00.html",
+      "periods": [],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://yayafink.co.il/about-me/"
+      ],
+      "archiveNote": "Term dates have not been established. The 2019 report describes a previous job."
+    },
+    {
+      "s": "yaya_fink",
+      "t": "FinkWhatsApp",
+      "type": "role",
+      "relationshipLabel": "Personal update publisher",
+      "word": "Fink links his own quiet WhatsApp update groups from his website. The public invitation identifies a numbered group in that network.",
+      "src": "https://yayafink.co.il/",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Official group-directory link observed.",
+          "src": "https://yayafink.co.il/"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": []
+    },
+    {
+      "s": "yaya_fink",
+      "t": "p_democrats",
+      "type": "party",
+      "relationshipLabel": "Parliamentary faction",
+      "word": "Yair (Yaya) Fink entered the 26th Knesset on November 10, 2026 with The Democrats.",
+      "src": "https://oknesset.org/members/30929.html",
+      "periods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "The Democrats parliamentary faction in the 26th Knesset.",
+          "src": "https://oknesset.org/members/30929.html"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "osnat_mark",
+      "t": "p_likud",
+      "type": "party",
+      "relationshipLabel": "Likud MK",
+      "word": "Parliamentary records identify these terms of Likud faction membership.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2018-11-18",
+          "to": "2019-04-30",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        },
+        {
+          "from": "2019-04-30",
+          "to": "2019-10-03",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        },
+        {
+          "from": "2020-07-05",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "avichai_buaron",
+      "t": "p_likud",
+      "type": "party",
+      "relationshipLabel": "Likud MK",
+      "word": "Parliamentary records identify these terms of Likud faction membership.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2023-03-31",
+          "to": "2023-10-15",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        },
+        {
+          "from": "2024-06-30",
+          "to": "2026-11-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "nissim_vaturi",
+      "t": "p_likud",
+      "type": "party",
+      "relationshipLabel": "Likud MK",
+      "word": "Parliamentary records identify these terms of Likud faction membership.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2020-12-11",
+          "to": "2021-04-06",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2026-11-10",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+          "label": "Knesset faction membership record, position 54."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "avi_rabina",
+      "t": "MelukadimNews",
+      "type": "own",
+      "relationshipLabel": "Co-founder and operator",
+      "word": "Rabina describes launching the network with Haim Benedict and later operating it as a private business. Calcalist identifies him as owner. The sources give no ownership percentages.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2018",
+          "to": "2018",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Rabina says he and Haim Benedict opened the original Likud News WhatsApp group in 2018."
+        },
+        {
+          "from": "2025-08-19",
+          "to": "2025-08-19",
+          "src": "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+          "label": "Calcalist identifies Rabina as owner; he explains the audience and clients."
+        },
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Interview identifies him as operator. He confirms monthly retainers and describes the outlet as private."
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://www.calcalist.co.il/local_news/article/rkk0wi11tee",
+        "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=4"
+      ]
+    },
+    {
+      "s": "haim_benedict",
+      "t": "MelukadimNews",
+      "type": "role",
+      "relationshipLabel": "Co-founded the original group",
+      "word": "In a 2025 interview Rabina identifies Haim Benedict as his partner in starting the 2018 WhatsApp group then called Likud News. His later ownership or management is unverified.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2018",
+          "to": "2018",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Avi Rabina names Haim Benedict as the partner with whom he started the original WhatsApp group; date recalled in 2025."
+        }
+      ],
+      "strokeClass": "contribution",
+      "evidenceSources": []
+    },
+    {
+      "s": "avi_rabina",
+      "t": "KolChai",
+      "type": "role",
+      "relationshipLabel": "Political reporter and commentator",
+      "word": "The 2025 profile describes four years of political reporting ending in July 2023. Kol Chai separately identifies Rabina as a commentator on its December 2026 evening edition.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2019",
+          "to": "2023-07",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Profile reports four years with the station, ending July 2023; start year approximate."
+        },
+        {
+          "from": "2026-12-07",
+          "to": "2026-12-07",
+          "src": "https://www.emess.co.il/radio/1977503",
+          "label": "As a later, separate observation, Kol Chai credits Rabina with political commentary on its main edition."
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://www.emess.co.il/radio/1977503"
+      ]
+    },
+    {
+      "s": "shai_johnny",
+      "t": "LikudTigersWA",
+      "type": "role",
+      "relationshipLabel": "Co-founder and operator",
+      "word": "Calcalist names Johnny as co-founder and interviews him about his continuing WhatsApp operation. He describes a wider operation spanning dozens of groups.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Co-founded Likud Tigers about a decade before the interview and described operating WhatsApp groups at the time of the interview."
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": []
+    },
+    {
+      "s": "osnat_mark",
+      "t": "LikudTigersWA",
+      "type": "role",
+      "relationshipLabel": "Historical co-founder",
+      "word": "Calcalist names former MK Osnat Mark as co-founder with Shai Johnny about a decade before its September 2025 interview. The article gives no precise launch date or later administrative role for Mark.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [],
+      "strokeClass": "contribution",
+      "evidenceSources": []
+    },
+    {
+      "s": "daniela_hermon",
+      "t": "HermonWA",
+      "type": "role",
+      "relationshipLabel": "Founder and operator",
+      "word": "Hermon says she started and ran the groups. In September 2025 Calcalist described nearly 100 groups with thousands of activists.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "Named operator describes establishing her own groups; the reporter describes nearly 100 groups after almost a decade."
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": []
+    },
+    {
+      "s": "daniela_hermon",
+      "t": "p_likud",
+      "type": "group",
+      "relationshipLabel": "Self-described Likud activist",
+      "word": "Hermon publicly identified herself with Likud while discussing her independent political activism. The interview establishes no formal party office or enrollment date.",
+      "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+      "periods": [
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "src": "https://www.calcalist.co.il/magazine/article/mpdxexwzl",
+          "label": "“אני בליכוד” (I am in Likud), in the operator’s account of her activism. No office or independently verified enrollment."
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": []
+    },
+    {
+      "s": "p_likud",
+      "t": "LikudRegionalWA2023",
+      "type": "publisher",
+      "relationshipLabel": "Party launched regional groups",
+      "word": "The Seventh Eye attributes the nine regional groups to Likud and reports about 1,400 joins as of March 14, 2023. The individual administrators have not been identified.",
+      "src": "https://www.the7eye.org.il/481258",
+      "periods": [
+        {
+          "from": "2023-03-14",
+          "to": "2023-03-14",
+          "src": "https://www.the7eye.org.il/481258",
+          "label": "The Seventh Eye reports nine WhatsApp groups opened by Likud; around 1,400 joined across them as of that date."
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": []
+    },
+    {
+      "s": "avichai_buaron",
+      "t": "BarElectionWA2023",
+      "type": "role",
+      "relationshipLabel": "Led election mobilization",
+      "word": "Ynet names Likud MKs Avichai Buaron and Nissim Vaturi as the main leaders of groups mobilizing right-wing activists for the Bar Association election. Specific technical administrator permissions are undocumented.",
+      "src": "https://www.ynet.co.il/news/article/ryz7knud2",
+      "periods": [
+        {
+          "from": "2023-06-15",
+          "to": "2023-06-15",
+          "src": "https://www.ynet.co.il/news/article/ryz7knud2",
+          "label": "Ynet names Buaron and Vaturi as principal leaders, quotes Buaron addressing activists and reproduces a screenshot."
+        }
+      ],
+      "strokeClass": "leadership",
+      "evidenceSources": []
+    },
+    {
+      "s": "nissim_vaturi",
+      "t": "BarElectionWA2023",
+      "type": "role",
+      "relationshipLabel": "Led election mobilization",
+      "word": "Ynet names Likud MKs Avichai Buaron and Nissim Vaturi as the main leaders of groups mobilizing right-wing activists for the Bar Association election. Specific technical administrator permissions are undocumented.",
+      "src": "https://www.ynet.co.il/news/article/ryz7knud2",
+      "periods": [
+        {
+          "from": "2023-06-15",
+          "to": "2023-06-15",
+          "src": "https://www.ynet.co.il/news/article/ryz7knud2",
+          "label": "Ynet identifies Vaturi and Buaron as principal leaders; it does not identify technical admin permissions."
+        }
+      ],
+      "strokeClass": "leadership",
+      "evidenceSources": []
+    },
+    {
+      "s": "bismuth",
+      "t": "MelukadimNews",
+      "type": "procurement",
+      "relationshipLabel": "Public-budget purchase",
+      "word": "The expenditure table names the MK as buyer and Melukadim as supplier. Each observation gives the date, amount in shekels and recorded expense category. The purchase carries no operational authority.",
+      "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+      "periods": [
+        {
+          "from": "2025-02-06",
+          "to": "2025-02-06",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪16,284. Expense category: publications.",
+          "amount": 16284,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-05-19",
+          "to": "2025-05-19",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪3,540. Expense category: publications.",
+          "amount": 3540,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-07-29",
+          "to": "2025-07-29",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪7,000. Expense category: publications.",
+          "amount": 7000,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-09-21",
+          "to": "2025-09-21",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪9,284. Expense category: publications.",
+          "amount": 9284,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2026-02-04",
+          "to": "2026-02-04",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+          "label": "MK public-contact budget payment to Melukadim, ₪16,284. Expense category: publications.",
+          "amount": 16284,
+          "currency": "ILS",
+          "category": "publications"
+        }
+      ],
+      "strokeClass": "terms",
+      "evidenceSources": [
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+        "https://www.calcalist.co.il/local_news/article/rkk0wi11tee"
+      ]
+    },
+    {
+      "s": "distel",
+      "t": "MelukadimNews",
+      "type": "procurement",
+      "relationshipLabel": "Public-budget purchase",
+      "word": "The expenditure table names the MK as buyer and Melukadim as supplier. Each observation gives the date, amount in shekels and recorded expense category. The purchase carries no operational authority.",
+      "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+      "periods": [
+        {
+          "from": "2025-02-18",
+          "to": "2025-02-18",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪14,160. Expense category: publications.",
+          "amount": 14160,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2026-01-08",
+          "to": "2026-01-08",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+          "label": "MK public-contact budget payment to Melukadim, ₪12,744. Expense category: publications.",
+          "amount": 12744,
+          "currency": "ILS",
+          "category": "publications"
+        }
+      ],
+      "strokeClass": "terms",
+      "evidenceSources": [
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+        "https://www.calcalist.co.il/local_news/article/rkk0wi11tee"
+      ]
+    },
+    {
+      "s": "saar",
+      "t": "MelukadimNews",
+      "type": "procurement",
+      "relationshipLabel": "Public-budget purchase",
+      "word": "The expenditure table names the MK as buyer and Melukadim as supplier. Each observation gives the date, amount in shekels and recorded expense category. The purchase carries no operational authority.",
+      "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+      "periods": [
+        {
+          "from": "2025-06-06",
+          "to": "2025-06-06",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪2,714. Expense category: publications.",
+          "amount": 2714,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-07-28",
+          "to": "2025-07-28",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪5,428. Expense category: publications.",
+          "amount": 5428,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-09-30",
+          "to": "2025-09-30",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪4,720. Expense category: publications.",
+          "amount": 4720,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2025-12-10",
+          "to": "2025-12-10",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+          "label": "MK public-contact budget payment to Melukadim, ₪5,428. Expense category: publications.",
+          "amount": 5428,
+          "currency": "ILS",
+          "category": "publications"
+        },
+        {
+          "from": "2026-03-22",
+          "to": "2026-03-22",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+          "label": "MK public-contact budget payment to Melukadim, ₪5,428. Expense category: publications.",
+          "amount": 5428,
+          "currency": "ILS",
+          "category": "publications"
+        }
+      ],
+      "strokeClass": "terms",
+      "evidenceSources": [
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=80",
+        "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+        "https://www.calcalist.co.il/local_news/article/rkk0wi11tee"
+      ]
+    },
+    {
+      "s": "karhi",
+      "t": "MelukadimNews",
+      "type": "procurement",
+      "relationshipLabel": "Public-budget purchase",
+      "word": "The expenditure table names the MK as buyer and Melukadim as supplier. Each observation gives the date, amount in shekels and recorded expense category. The purchase carries no operational authority.",
+      "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+      "periods": [
+        {
+          "from": "2026-01-18",
+          "to": "2026-01-18",
+          "src": "https://www.meida.org.il/wp-content/uploads/2026/10/Petition_Meluchadim.pdf#page=47",
+          "label": "MK public-contact budget payment to Melukadim, ₪4,720. Expense category: information services.",
+          "amount": 4720,
+          "currency": "ILS",
+          "category": "information services"
+        }
+      ],
+      "strokeClass": "terms",
+      "evidenceSources": []
+    },
+    {
+      "s": "p_democrats",
+      "t": "DemocratsLocalWhatsApp",
+      "type": "publisher",
+      "relationshipLabel": "Local organizing network",
+      "word": "The Democrats published an official branch directory with 80 distinct WhatsApp group links by locality or neighborhood.",
+      "src": "https://democrats.org.il/local-headquarters/",
+      "periods": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Count of the distinct group entry points in the local-headquarters directory.",
+          "src": "https://democrats.org.il/local-headquarters/"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://democrats.org.il/"
+      ],
+      "timeDomain": "outlet"
+    },
+    {
+      "s": "p_ya",
+      "t": "YeshAtidFieldWhatsApp",
+      "type": "publisher",
+      "relationshipLabel": "Campaign distribution network",
+      "word": "Yesh Atid announced a plan to send fact checks from its election operations room to 52 activist WhatsApp groups for further distribution.",
+      "src": "https://www.walla.co.il/news/politics/383958967",
+      "periods": [
+        {
+          "from": "2026-10-26",
+          "to": "2026-10-26",
+          "label": "Planned election distribution through 52 activist groups.",
+          "src": "https://www.walla.co.il/news/politics/383958967"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://yeshatid.org.il/"
+      ],
+      "timeDomain": "outlet",
+      "evidence": [
+        {
+          "url": "https://www.walla.co.il/news/politics/383958967",
+          "excerpt": "ל-52 קבוצות וואטסאפ של פעילי המפלגה"
+        }
+      ]
+    },
+    {
+      "s": "ylapid",
+      "t": "YeshAtidFieldWhatsApp",
+      "type": "role",
+      "relationshipLabel": "Presented distribution plan",
+      "word": "Yair Lapid presented the campaign plan to activists and local organizers. The report identifies him as the presenter of the plan.",
+      "src": "https://www.walla.co.il/news/politics/383958967",
+      "periods": [
+        {
+          "from": "2026-10-26",
+          "to": "2026-10-26",
+          "label": "Campaign briefing about the operations room and activist WhatsApp groups.",
+          "src": "https://www.walla.co.il/news/politics/383958967"
+        }
+      ],
+      "strokeClass": "leadership",
+      "evidenceSources": [],
+      "timeDomain": "outlet"
+    },
+    {
+      "s": "bennett",
+      "t": "bennett_campaign_2026",
+      "type": "partyoffice",
+      "relationshipLabel": "Campaign candidate",
+      "word": "Bennett campaigned in the 2026 election. Ynet identified his party as the sponsor of an example of political poll distribution; the October report separately documents his personal campaigning.",
+      "src": "https://www.ynet.co.il/news/article/yokra14790509",
+      "periods": [
+        {
+          "from": "2026-06-05",
+          "to": "2026-06-05",
+          "label": "Candidate associated with the reported campaign.",
+          "src": "https://www.ynet.co.il/news/article/yokra14790509"
+        },
+        {
+          "from": "2026-10-26",
+          "to": "2026-10-26",
+          "label": "Documented campaigning on the final day before the vote.",
+          "src": "https://www.ynetnews.com/article/rjztupnngx"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://www.ynetnews.com/article/rjztupnngx"
+      ]
+    },
+    {
+      "s": "yaakov_katzburg",
+      "t": "HaPargodWhatsApp",
+      "type": "role",
+      "relationshipLabel": "Founder and editor",
+      "word": "Ynet interviewed Katzburg as HaPargod’s manager. In an October interview he described founding the first group and deciding what to publish.",
+      "src": "https://www.ynet.co.il/news/article/yokra14790509",
+      "periods": [
+        {
+          "from": "2026-06-05",
+          "to": "2026-06-05",
+          "label": "Identified as the news-group manager.",
+          "src": "https://www.ynet.co.il/news/article/yokra14790509"
+        },
+        {
+          "from": "2026-10-22",
+          "to": "2026-10-22",
+          "label": "Interview with the founder and editor.",
+          "src": "https://www.inn.co.il/news/709007"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://www.inn.co.il/news/709007",
+        "https://www.israelhayom.co.il/news/local/article/19453499"
+      ],
+      "timeDomain": "outlet",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/yokra14790509",
+          "excerpt": "יעקב קצבורג, מנהל קבוצת \"הפרגוד\""
+        }
+      ]
+    },
+    {
+      "s": "bennett_campaign_2026",
+      "t": "HaPargodWhatsApp",
+      "type": "procurement",
+      "relationshipLabel": "Reported paid poll distribution",
+      "word": "Ynet reported a political poll message funded by Bennett’s campaign. HaPargod’s manager acknowledged that the campaign approached him to publish poll results for payment and described the sign he used for sponsored content.",
+      "src": "https://www.ynet.co.il/news/article/yokra14790509",
+      "periods": [
+        {
+          "from": "2026-06-05",
+          "to": "2026-06-05",
+          "label": "Documented paid campaign distribution and an on-record explanation by the manager.",
+          "src": "https://www.ynet.co.il/news/article/yokra14790509"
+        }
+      ],
+      "strokeClass": "terms",
+      "evidenceSources": [],
+      "timeDomain": "outlet",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/yokra14790509",
+          "excerpt": "פנו אליי מהמפלגה של בנט שאני אפרסם את הסקרים שלו בתשלום."
+        }
+      ]
+    },
+    {
+      "s": "yehoshua_rudnik",
+      "t": "HaMokedWhatsApp",
+      "type": "role",
+      "relationshipLabel": "News-group manager",
+      "word": "Ynet interviewed Yehoshua Rudnik as HaMoked’s group manager. He described setting editorial limits, reviewing framing requested by political representatives and receiving paid-content requests.",
+      "src": "https://www.ynet.co.il/news/article/yokra14790509",
+      "periods": [
+        {
+          "from": "2026-06-05",
+          "to": "2026-06-05",
+          "label": "The manager was identified and interviewed.",
+          "src": "https://www.ynet.co.il/news/article/yokra14790509"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [],
+      "timeDomain": "outlet",
+      "evidence": [
+        {
+          "url": "https://www.ynet.co.il/news/article/yokra14790509",
+          "excerpt": "יהושע רודניק, מנהל קבוצת \"המוקד\""
+        }
+      ]
+    },
+    {
+      "s": "yoav_eliasi",
+      "t": "p_likud",
+      "type": "enrolled",
+      "relationshipLabel": "Documented enrollment",
+      "word": "Ynet reported that Eliasi signed the official enrollment form. He recalled joining in a 2022 post. The end date of his membership is unknown.",
+      "src": "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html",
+      "periods": [
+        {
+          "from": "2016-08-03",
+          "to": "2016-08-03",
+          "label": "Ynet reported and photographed Eliasi’s formal Likud registration.",
+          "src": "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://t.me/TheBigBadShadow/46976"
+      ]
+    },
+    {
+      "s": "itamar_ben_gvir",
+      "t": "p_rz",
+      "type": "party",
+      "relationshipLabel": "Parliamentary faction",
+      "word": "The Knesset position records list the named parliamentary faction. A joint list alone does not prove enrollment in every constituent party.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2021-04-06",
+          "to": "2022-07-03",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2022-11-15",
+          "to": "2022-11-20",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+        "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/"
+      ]
+    },
+    {
+      "s": "itamar_ben_gvir",
+      "t": "p_otzma",
+      "type": "party",
+      "relationshipLabel": "Parliamentary faction",
+      "word": "The Knesset position records list the named parliamentary faction. A joint list alone does not prove enrollment in every constituent party.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2022-07-03",
+          "to": "2022-11-15",
+          "label": "Otzma Yehudit parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2022-11-20",
+          "to": "2026-11-10",
+          "label": "Otzma Yehudit faction headed by Itamar Ben-Gvir",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "Otzma Yehudit faction headed by Itamar Ben-Gvir",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+        "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/"
+      ]
+    },
+    {
+      "s": "moshe_feiglin",
+      "t": "p_likud",
+      "type": "party",
+      "relationshipLabel": "Parliamentary faction",
+      "word": "The Knesset position records list the named parliamentary faction. A joint list alone does not prove enrollment in every constituent party.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2013-02-05",
+          "to": "2014-07-09",
+          "label": "Joint Likud–Yisrael Beitenu parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        },
+        {
+          "from": "2014-07-09",
+          "to": "2015-03-31",
+          "label": "Likud parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+        "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/"
+      ]
+    },
+    {
+      "s": "moshe_feiglin",
+      "t": "p_rz",
+      "type": "party",
+      "relationshipLabel": "Parliamentary faction",
+      "word": "The Knesset position records list the named parliamentary faction. A joint list alone does not prove enrollment in every constituent party.",
+      "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv",
+      "periods": [
+        {
+          "from": "2026-11-10",
+          "to": "2026-12-09",
+          "label": "Religious Zionism parliamentary faction",
+          "src": "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/"
+      ]
+    },
+    {
+      "s": "moshe_feiglin",
+      "t": "p_zehut",
+      "type": "partyoffice",
+      "relationshipLabel": "Party founder and leader",
+      "word": "IDI identifies Feiglin as Zehut’s founder. The 2026 joint-slate report and the party’s own site identify his leadership.",
+      "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+      "periods": [
+        {
+          "from": "2015",
+          "to": "2015",
+          "label": "Founded Zehut.",
+          "src": "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/"
+        },
+        {
+          "from": "2026-09-01",
+          "to": "2026-09-01",
+          "label": "Zehut leader announcing a joint campaign with Religious Zionism.",
+          "src": "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Party identifies Feiglin as its leader.",
+          "src": "https://zehut.org.il/"
+        }
+      ],
+      "strokeClass": "political",
+      "evidenceSources": [
+        "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+        "https://zehut.org.il/"
+      ]
+    },
+    {
+      "s": "yair_netanyahu",
+      "t": "netanyahu",
+      "type": "personal",
+      "relationshipLabel": "Father and son",
+      "word": "The Seventh Eye identifies Yair as Benjamin Netanyahu’s son in separate reports.",
+      "src": "https://www.the7eye.org.il/501433",
+      "periods": [
+        {
+          "from": "2023-11-05",
+          "to": "2023-11-05",
+          "label": "The Seventh Eye identifies Yair as Benjamin Netanyahu’s son.",
+          "src": "https://www.the7eye.org.il/501433"
+        },
+        {
+          "from": "2026-06-29",
+          "to": "2026-06-29",
+          "label": "The Seventh Eye again identifies the father–son relationship.",
+          "src": "https://www.the7eye.org.il/588079"
+        }
+      ],
+      "strokeClass": "family",
+      "evidenceSources": [
+        "https://www.the7eye.org.il/588079",
+        "https://oknesset.org/members/90.html"
+      ]
+    },
+    {
+      "s": "yoav_eliasi",
+      "t": "ShadowTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "The Seventh Eye identifies this Hebrew-language feed as Eliasi’s own channel.",
+      "src": "https://t.me/TheBigBadShadow/46976",
+      "periods": [
+        {
+          "from": "2022-11-17",
+          "to": "2022-11-17",
+          "label": "Eliasi writes in the first person about his historical Likud registration.",
+          "src": "https://t.me/TheBigBadShadow/46976"
+        },
+        {
+          "from": "2026-06-29",
+          "to": "2026-06-29",
+          "label": "ערוץ הטלגרם שלו, \"הימין הלא מתנצל של הצל\"",
+          "src": "https://www.the7eye.org.il/588079"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Dated post on Eliasi’s political news and commentary channel.",
+          "src": "https://t.me/TheBigBadShadow/190402"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://www.the7eye.org.il/588079",
+        "https://t.me/TheBigBadShadow/190402",
+        "https://t.me/TheBigBadShadow/46976",
+        "https://t.me/TheBigBadShadow",
+        "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+        "https://www.ynet.co.il/articles/0,7340,L-4836688,00.html"
+      ]
+    },
+    {
+      "s": "magal",
+      "t": "YinonewsTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "Magal’s site calls it his official Telegram channel. The public description names a YINONEWS editorial team. Individual post authorship is not established.",
+      "src": "https://t.me/yinonews/19980",
+      "periods": [
+        {
+          "from": "2024-06-14",
+          "to": "2024-06-14",
+          "label": "Published item from the branded YINONEWS channel.",
+          "src": "https://t.me/yinonews/19980"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Dated post on the verified YINONEWS feed.",
+          "src": "https://t.me/yinonews/66276"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "ינון מגל - ינוניוז / ערוץ הטלגרם הרשמי",
+          "src": "https://yinonews.co.il/"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "YINONEWS - ינון מגל; מערכת ינוניוז 24/6",
+          "src": "https://t.me/yinonews"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/yinonews/66276",
+        "https://yinonews.co.il/",
+        "https://t.me/yinonews",
+        "https://t.me/yinonews/19980",
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "netanyahu",
+      "t": "NetanyahuTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "The verified feed identifies itself as the official channel of Benjamin Netanyahu, described as prime minister and Likud chair.",
+      "src": "https://t.me/bnetanyahu/1982",
+      "periods": [
+        {
+          "from": "2020-12-28",
+          "to": "2020-12-28",
+          "label": "Public vaccination update on Netanyahu’s verified account.",
+          "src": "https://t.me/bnetanyahu/1982"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Statement on the verified account.",
+          "src": "https://t.me/bnetanyahu/7619"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "ערוץ הטלגרם הרשמי של ראש הממשלה ויו״ר הליכוד בנימין נתניהו",
+          "src": "https://t.me/bnetanyahu"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/bnetanyahu/7619",
+        "https://t.me/bnetanyahu",
+        "https://t.me/bnetanyahu/1982",
+        "https://oknesset.org/members/90.html"
+      ]
+    },
+    {
+      "s": "itamar_ben_gvir",
+      "t": "BenGvirTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "Telegram verifies the named account, which describes itself as the minister’s official feed.",
+      "src": "https://t.me/bengvir/1981",
+      "periods": [
+        {
+          "from": "2022-07-22",
+          "to": "2022-07-22",
+          "label": "Verified political channel announces a public meeting.",
+          "src": "https://t.me/bengvir/1981"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Ministerial decision announced through the named account.",
+          "src": "https://t.me/bengvir/7360"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "איתמר בן גביר / ערוץ הטלגרם הרשמי של השר לביטחון לאומי",
+          "src": "https://t.me/bengvir"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/bengvir/7360",
+        "https://t.me/bengvir",
+        "https://t.me/bengvir/1981",
+        "https://en.idi.org.il/israeli-elections-and-parties/parties/otzma-yehudit/",
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "moshe_feiglin",
+      "t": "FeiglinTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "Zehut’s site lists the channel among its and Feiglin’s official accounts. The verified account is named for Feiglin and explicitly recruits for Zehut’s campaign.",
+      "src": "https://t.me/m_feiglin/1980",
+      "periods": [
+        {
+          "from": "2023-10-07",
+          "to": "2023-10-07",
+          "label": "Dated political commentary on Feiglin’s verified channel.",
+          "src": "https://t.me/m_feiglin/1980"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Dated post on the Feiglin account.",
+          "src": "https://t.me/m_feiglin/4541"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "כל הנוכחות הרשמית של זהות ומשה פייגלין ברשת; Telegram link points to @m_feiglin.",
+          "src": "https://zehut.org.il/"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "הצטרפו לקמפיין של מפלגת זהות!",
+          "src": "https://t.me/m_feiglin"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/m_feiglin/4541",
+        "https://zehut.org.il/",
+        "https://t.me/m_feiglin",
+        "https://t.me/m_feiglin/1980",
+        "https://en.idi.org.il/israeli-elections-and-parties/parties/zehut/",
+        "https://www.timesofisrael.com/smotrich-feiglin-announce-joint-election-run-urge-other-right-wing-parties-to-join/",
+        "https://production.oknesset.org/pipelines/data/members/kns_persontoposition/kns_persontoposition.csv"
+      ]
+    },
+    {
+      "s": "yair_netanyahu",
+      "t": "YairNetanyahuTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "The Seventh Eye analyzed output on Yair Netanyahu’s channel. The native verified account names him.",
+      "src": "https://www.the7eye.org.il/501433",
+      "periods": [
+        {
+          "from": "2023-11-05",
+          "to": "2023-11-05",
+          "label": "סקירת התוכן שפִרסם נתניהו הבן מאז 7 באוקטובר; first paragraphs identify him as Benjamin Netanyahu’s son.",
+          "src": "https://www.the7eye.org.il/501433"
+        },
+        {
+          "from": "2026-11-01",
+          "to": "2026-11-01",
+          "label": "Dated public post on his own account.",
+          "src": "https://t.me/yairnetan/14823"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Official Account / הערוץ הרשמי",
+          "src": "https://t.me/yairnetan"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/yairnetan/14823",
+        "https://t.me/yairnetan",
+        "https://www.the7eye.org.il/501433",
+        "https://www.the7eye.org.il/588079"
+      ]
+    },
+    {
+      "s": "daniel_amram",
+      "t": "AmramTelegram",
+      "type": "role",
+      "relationshipLabel": "Named publishing account",
+      "word": "Independent Hebrew-language news and commentary feed. Geektime documented published advertising rates in 2024.",
+      "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+      "periods": [
+        {
+          "from": "2024-01-24",
+          "to": "2024-01-24",
+          "label": "העיתונאי העצמאי דניאל עמרם; ranking names his “uncensored” channel.",
+          "src": "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/"
+        },
+        {
+          "from": "2024-05-27",
+          "to": "2024-05-27",
+          "label": "ערוץ \"דניאל עמרם ללא צנזורה\" שמפרסם בדרך כלל תכנים חדשותיים",
+          "src": "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "A news item on the named account.",
+          "src": "https://t.me/danielamram3/44195"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://www.geektime.co.il/can-you-make-money-out-of-telegram-channels/",
+        "https://t.me/danielamram3/44195",
+        "https://www.kipa.co.il/%D7%91%D7%A8%D7%A0%D7%96%D7%94/1175021-0/",
+        "https://t.me/Danielamram3"
+      ]
+    },
+    {
+      "s": "standing_together",
+      "t": "StandingTogetherTelegram",
+      "type": "role",
+      "relationshipLabel": "Official movement channel",
+      "word": "The Hebrew/Arabic movement’s site identifies this account.",
+      "src": "https://t.me/standingtogether/1125",
+      "periods": [
+        {
+          "from": "2024-01-29",
+          "to": "2024-01-29",
+          "label": "Dated movement-channel publication.",
+          "src": "https://t.me/standingtogether/1125"
+        },
+        {
+          "from": "2026-11-17",
+          "to": "2026-11-17",
+          "label": "Dated movement-channel publication.",
+          "src": "https://t.me/standingtogether/1145"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "The Hebrew/Arabic civic movement’s official site links @standingtogether.",
+          "src": "https://www.standing-together.org"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/standingtogether/1145",
+        "https://www.standing-together.org",
+        "https://t.me/standingtogether/1125",
+        "https://t.me/standingtogether"
+      ]
+    },
+    {
+      "s": "kaplan_force",
+      "t": "KaplanForceTelegram",
+      "type": "role",
+      "relationshipLabel": "Official movement channel",
+      "word": "The protest organization links this feed for one-way movement updates. Telegram identifies its audience as subscribers, even though the organization’s Hebrew link calls it a quiet group.",
+      "src": "https://t.me/TheKaplanForce/261",
+      "periods": [
+        {
+          "from": "2026-07-20",
+          "to": "2026-07-20",
+          "label": "Movement updates on the feed.",
+          "src": "https://t.me/TheKaplanForce/261"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-09",
+          "label": "Dated movement communication.",
+          "src": "https://t.me/TheKaplanForce/280"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "לקבוצת הטלגרם השקטה לקבלת עדכונים על פעילויות כוח קפלן בלבד",
+          "src": "https://kaplanforce.com/"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/TheKaplanForce/280",
+        "https://kaplanforce.com/",
+        "https://t.me/TheKaplanForce/261",
+        "https://t.me/TheKaplanForce"
+      ]
+    },
+    {
+      "s": "israelnewsi_newsdesk",
+      "t": "SecurityNewsDiscussionTelegram",
+      "type": "role",
+      "relationshipLabel": "Linked discussion group",
+      "word": "The original channel’s dated post solicits discussion in this separate, publicly listed group; the group directs readers back to the channel. Telegram shows members. Legal ownership, individual posting frequency and administrator identities were not determined.",
+      "src": "https://t.me/israelnewsi/106",
+      "periods": [
+        {
+          "from": "2024-11-14",
+          "to": "2024-11-14",
+          "label": "Channel’s post explicitly directs readers to @israelnews_chat for discussions (לדיונים).",
+          "src": "https://t.me/israelnewsi/106"
+        },
+        {
+          "from": "2024-11-14",
+          "to": "2024-11-14",
+          "label": "Channel’s post explicitly directs readers to @israelnews_chat for discussions (לדיונים).",
+          "src": "https://t.me/israelnewsi/106"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "חדשות ביטחוניות - דיונים 24/7; refers to material participants share and links back to @israelnewsi.",
+          "src": "https://t.me/israelnews_chat"
+        }
+      ],
+      "strokeClass": "role",
+      "evidenceSources": [
+        "https://t.me/israelnewsi/106",
+        "https://t.me/israelnews_chat",
+        "https://t.me/israelnewsi"
+      ]
+    },
+    {
+      "s": "bitachon_shotef_news",
+      "t": "BitachonShotefDiscussion",
+      "type": "publisher",
+      "relationshipLabel": "News channel’s discussion forum",
+      "word": "The channel repeatedly invited readers to “our discussion group.” The linked group describes itself as the forum for discussing subjects raised on the channel.",
+      "src": "https://t.me/NeWSnOw247/110952",
+      "periods": [
+        {
+          "from": "2025-06-23",
+          "to": "2025-06-23",
+          "label": "The Hebrew news channel published a direct link to its discussion group.",
+          "src": "https://t.me/NeWSnOw247/110952"
+        },
+        {
+          "from": "2025-07-28",
+          "to": "2025-07-28",
+          "label": "The Hebrew news channel published a direct link to its discussion group.",
+          "src": "https://t.me/NeWSnOw247/113591"
+        },
+        {
+          "from": "2025-08-21",
+          "to": "2025-08-21",
+          "label": "The Hebrew news channel published a direct link to its discussion group.",
+          "src": "https://t.me/NeWSnOw247/115051"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "The public group profile identified Bitachon Shotef as its parent and displayed 964 members.",
+          "src": "https://t.me/BitachonShotefdyunim"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://t.me/NeWSnOw247/113591",
+        "https://t.me/NeWSnOw247/115051",
+        "https://t.me/BitachonShotefdyunim",
+        "https://t.me/NeWSnOw247"
+      ],
+      "timeDomain": "outlet",
+      "evidence": [
+        {
+          "url": "https://t.me/NeWSnOw247/110952",
+          "date": "2025-06-23",
+          "excerpt": "מוזמנים להצטרף לקבוצת הדיונים שלנו."
+        },
+        {
+          "url": "https://t.me/BitachonShotefdyunim",
+          "excerpt": "ברוכים הבאים לקבוצת הדיונים של ביטחון שוטף"
+        }
+      ]
+    },
+    {
+      "s": "israelnewsi_newsdesk",
+      "t": "SecurityNewsSmallTelegram",
+      "type": "publisher",
+      "relationshipLabel": "Public news feed",
+      "word": "The publishing name appears on the news feed and on its dated invitation to the discussion.",
+      "src": "https://t.me/israelnewsi/106",
+      "periods": [
+        {
+          "from": "2024-11-14",
+          "to": "2024-11-14",
+          "label": "The account published a link to its associated discussion group.",
+          "src": "https://t.me/israelnewsi/106"
+        },
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10",
+          "label": "Feed observed under its public username.",
+          "src": "https://t.me/israelnewsi"
+        }
+      ],
+      "strokeClass": "authority",
+      "evidenceSources": [
+        "https://t.me/israelnewsi"
       ]
     }
   ],

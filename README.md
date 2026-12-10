@@ -22,6 +22,10 @@ The optional **Show work-only links** control includes pairs explicitly credited
 
 Open [coverage.html](coverage.html) to search the six research questions by outlet. The [coverage dataset](data/coverage.json) includes the external outlet register, reverse search of political records, membership evidence, second review and research queue. Public party enrollment, party staff and internal party office have separate labels.
 
+The messaging investigation identifies channel publishers, discussion groups, campaign organizers and buyers of paid placements. The relationship type `procurement` identifies a purchase. The dated record names the buyer and supplier where the source identifies them. Audience observations distinguish broadcast subscribers, discussion-group members, reported network subscriptions and the number of groups in a directory. [WhatsApp and Telegram findings](coverage.html#messaging-networks)
+
+The roster cross-check records which outlet sources were searchable, the date of each accepted role and the limits of matching people by name. [Roster results and source ledger](coverage.html#roster-matches)
+
 ## Original CSV map
 
 Open `static.html` for the original CSV visualization. It is a static app built with HTML, SVG, CSS and JavaScript. The app loads its four CSVs on each visit and fetches no external resources to draw the map. Citation links open on selection.
